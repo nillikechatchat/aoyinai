@@ -6,12 +6,6 @@ const nextConfig = {
   images: { unoptimized: true },
   trailingSlash: false,
   allowedDevOrigins: ['.monkeycode-ai.online'],
-  experimental: {
-    allowedHosts: ['.monkeycode-ai.online']
-  },
-  typescript: {
-    ignoreBuildErrors: true,
-  },
   eslint: {
     ignoreDuringBuilds: true,
   },

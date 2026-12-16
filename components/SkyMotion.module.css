@@ -1,0 +1,147 @@
+.layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* 桌面图 1536×1024。每个局部效果使用自己的小图层，不在每帧重绘背景。 */
+.layer i { position: absolute; display: block; }
+.portal {
+  left: 75.4%; top: 8%; width: 27%; height: 31%;
+  background: radial-gradient(ellipse closest-side, var(--sky-gold) 4%, var(--sky-peach) 35%, transparent 100%);
+  mix-blend-mode: screen;
+  animation: breathe 5.2s ease-in-out infinite alternate;
+}
+.starlight {
+  top: 8%; left: 28%; width: 31%; height: 36%;
+  background:
+    radial-gradient(circle at 19% 19%, var(--sky-text) .7px, transparent 1.6px),
+    radial-gradient(circle at 51% 42%, var(--sky-peach) 1px, transparent 1.8px),
+    radial-gradient(circle at 74% 15%, var(--sky-text) .7px, transparent 1.5px),
+    radial-gradient(circle at 32% 72%, var(--sky-water) .6px, transparent 1.4px);
+  background-size: 39% 57%, 93% 89%, 47% 71%, 72% 82%;
+  animation: shimmer 4s ease-in-out infinite alternate;
+}
+.mist, .spray {
+  left: 7%; top: 48%; width: 29%; height: 22%;
+  background: radial-gradient(ellipse 50% 24% at 50% 57%, var(--sky-secondary), transparent),
+              radial-gradient(ellipse 26% 35% at 60% 44%, var(--sky-muted), transparent);
+  animation: drift 12s ease-in-out infinite alternate;
+}
+.spray { left: 79%; top: 49%; width: 23%; height: 26%; animation-delay: -8s; }
+.falls i {
+  left: 84.05%; top: 14.9%; width: 1.8%; height: 14.4%;
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, transparent, currentColor 4%, currentColor 60%, transparent);
+}
+.falls i:nth-child(2) { left: 84.9%; top: 36.2%; width: 1.65%; height: 26%; }
+.falls i:nth-child(3) { left: 52.9%; top: 18.7%; width: .9%; height: 4%; }
+.falls i:nth-child(4) { left: 14.1%; top: 77.5%; width: 3.15%; height: 7.9%; }
+.falls i::before, .falls i::after {
+  content: '';
+  position: absolute; inset: -100% 0 0;
+  background:
+    radial-gradient(ellipse 7% 44% at 16% 45%, var(--sky-text), transparent),
+    radial-gradient(ellipse 11% 30% at 70% 70%, var(--sky-water), transparent),
+    radial-gradient(ellipse 9% 33% at 84% 29%, var(--sky-text), transparent);
+  background-size: 100% 25%;
+  opacity: .7;
+  animation: cascade 1.6s linear infinite;
+}
+.falls i::after { left: 14%; right: 16%; opacity: .52; animation-duration: 1.15s; animation-delay: -.6s; }
+.falls i:nth-child(3)::before, .falls i:nth-child(4)::before { animation-duration: .94s; }
+.lanterns i {
+  left: 8.4%; top: 71.8%; width: 8.7%; aspect-ratio: 1;
+  background: radial-gradient(closest-side, var(--sky-text), var(--sky-gold) 13%, var(--sky-peach) 27%, transparent 76%);
+  mix-blend-mode: screen;
+  animation: flicker 3.7s ease-in-out infinite alternate;
+}
+.lanterns i:nth-child(2) { left: 35%; top: 39.85%; width: 5%; animation-delay: -1.1s; }
+.lanterns i:nth-child(3) { left: 82.25%; top: 88%; width: 10%; animation-delay: -2.6s; }
+.lanterns i:nth-child(4) { left: 81.45%; top: 30.45%; width: 5.5%; animation-delay: -3.2s; }
+.embers i {
+  left: 25%; bottom: 36%; width: 2.5px; height: 2.5px;
+  color: var(--sky-gold); border-radius: 50%; background: currentColor;
+  box-shadow: 0 0 6px currentColor, 24px -15px 2px, 32px 18px 1px, -60px 22px 1px, 72px -44px 0 -0.5px, -27px -53px 1px, 86px 23px 1px, -64px -14px 0 -.5px;
+  animation: ascend 9s ease-in-out infinite both;
+}
+.embers i:nth-child(2) { left: 85%; bottom: 16%; color: var(--sky-water); animation-delay: -4s; animation-duration: 7s; }
+.embers i:nth-child(3) { left: 63%; bottom: 82%; animation-delay: -7.8s; animation-duration: 11s; }
+
+@keyframes breathe {
+  from { transform: translate(-50%,-50%) scale(.83); opacity: .08; }
+  to { transform: translate(-50%,-50%) scale(1.16); opacity: .43; }
+}
+@keyframes shimmer {
+  from { opacity: .18; transform: translate3d(0,0,0); }
+  to { opacity: .85; transform: translate3d(3px,-4px,0); }
+}
+@keyframes drift {
+  from { opacity: .05; transform: translate3d(-12%,8%,0) scale(.88); }
+  to { opacity: .26; transform: translate3d(9%,-9%,0) scale(1.12); }
+}
+@keyframes cascade { to { transform: translateY(50%); } }
+@keyframes flicker {
+  0%, 58%, 83% { opacity: .29; transform: translate(-50%,-50%) scale(.82); }
+  35%, 70%, 100% { opacity: .72; transform: translate(-50%,-50%) scale(1.12); }
+}
+@keyframes ascend {
+  0% { transform: translate3d(-20px,34px,0); opacity: 0; }
+  32% { opacity: .86; }
+  65% { opacity: .52; transform: translate3d(18px,-35px,0); }
+  100% { transform: translate3d(3px,-96px,0); opacity: 0; }
+}
+
+:global(.sky-hero[data-still=true]) .layer i,
+:global(.sky-hero[data-still=true]) .layer i::before,
+:global(.sky-hero[data-still=true]) .layer i::after { animation-play-state: paused; }
+
+/* 手机端介绍区的透明内边距覆盖画面，按钮单独放在其上方。 */
+.toggle {
+  position: absolute;
+  z-index: 5;
+  right: 2%;
+  bottom: 2%;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--sky-gold);
+  pointer-events: auto;
+  border-radius: 50%;
+  transition: color .18s, transform .18s;
+}
+.toggle::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  z-index: -1;
+  border-radius: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 42%, transparent);
+  background: color-mix(in srgb, var(--sky-ink) 76%, transparent);
+}
+.toggle:is(:hover, :focus-visible) { color: var(--sky-text); transform: scale(1.07); }
+.toggle:active { transform: scale(.96); }
+
+@media (max-width: 999px) {
+  .layer { inset: 0 0 auto; height: var(--portrait, clamp(470px, 122.22vw, 720px)); }
+  .toggle { top: 70px; right: 16px; bottom: auto; }
+  .portal { left: 80.6%; top: 37%; width: 42%; height: 26%; }
+  .starlight { left: 32%; width: 62%; height: 27%; }
+  .mist { top: 67%; left: 16%; width: 56%; }
+  .spray { top: 57%; left: 75%; width: 33%; }
+  .falls i:first-child { left: 89%; top: 46%; width: 3%; height: 18%; }
+  .falls i:nth-child(2) { left: 14%; top: 80%; width: 2.5%; height: 11%; }
+  .falls i:nth-child(n+3), .lanterns i:nth-child(4), .embers i:nth-child(3) { display: none; }
+  .lanterns i:first-child { left: 81%; top: 80%; width: 17%; }
+  .lanterns i:nth-child(2) { left: 67%; top: 52%; width: 10%; }
+  .lanterns i:nth-child(3) { left: 92%; top: 67%; width: 14%; }
+  .embers i:first-child { left: 72%; bottom: 52%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layer, .toggle { display: none; }
+}

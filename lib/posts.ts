@@ -24,6 +24,22 @@ export interface Post {
   content: string
 }
 
+function availableImage(src?: string) {
+  if (!src || /^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(src)) return src
+  const file = src.split(/[?#]/, 1)[0]
+  return fs.existsSync(path.join(process.cwd(), 'public', file)) ? src : undefined
+}
+
+function resolvePostImages(image?: string, cover?: Post['cover']) {
+  const main = availableImage(image)
+  const featured = cover?.image === image ? main : availableImage(cover?.image)
+  const fallback = '/images/sky-cover-6.webp'
+  return {
+    image: image && !main ? featured || fallback : image,
+    cover: cover?.image && !featured ? { ...cover, image: main || fallback } : cover,
+  }
+}
+
 export function getSortedPosts(): Post[] {
   if (!fs.existsSync(postsDirectory)) return []
   const fileNames = fs.readdirSync(postsDirectory)
@@ -41,8 +57,7 @@ export function getSortedPosts(): Post[] {
         updated: data.updated,
         categories: data.categories || [],
         tags: data.tags || [],
-        image: data.image,
-        cover: data.cover,
+        ...resolvePostImages(data.image, data.cover),
         draft: data.draft || false,
         content
       }
@@ -63,8 +78,7 @@ export function getPostById(id: string): Post | null {
     updated: data.updated,
     categories: data.categories || [],
     tags: data.tags || [],
-    image: data.image,
-    cover: data.cover,
+    ...resolvePostImages(data.image, data.cover),
     draft: data.draft || false,
     content
   }

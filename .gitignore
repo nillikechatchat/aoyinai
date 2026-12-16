@@ -33,6 +33,11 @@ build/
 *.tsbuildinfo
 next-env.d.ts.bak
 
+# Local caches and downloads
+.cache/
+.download/
+.mrdayone/
+
 # Local quality reports and visual regression captures
 .lighthouseci/
 .monkeycode/lighthouse/
