@@ -126,9 +126,13 @@ export function getPostsByTag(tag: string): Post[] {
 }
 
 export function getPostsByYear(): Record<string, Post[]> {
+  const publishYear = new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric',
+  })
   const byYear: Record<string, Post[]> = {}
   getSortedPosts().forEach((p) => {
-    const y = new Date(p.date).getFullYear().toString()
+    const y = publishYear.format(new Date(p.date))
     if (!byYear[y]) byYear[y] = []
     byYear[y].push(p)
   })

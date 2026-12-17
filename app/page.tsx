@@ -1,8 +1,14 @@
-import '@fontsource-variable/noto-serif-sc'
 import { HomeEditorial } from '@/components/HomeEditorial'
 import { getSortedPosts } from '@/lib/posts'
 import { categoryMeta } from '@/lib/categories'
 import { calculateReadingTime } from '@/lib/reading'
+
+const publishDate = new Intl.DateTimeFormat('sv-SE', {
+  timeZone: 'Asia/Shanghai',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+})
 
 const highlights: Record<string, { shortTitle: string; description: string; tags: string[] }> = {
   'ai-aging-care-inspiration-nov-2026': {
@@ -41,7 +47,7 @@ export default function HomePage() {
     return {
       id,
       title,
-      date: new Date(date).toISOString().slice(0, 10),
+      date: publishDate.format(new Date(date)),
       categories,
       minutes: calculateReadingTime(content),
       ...(highlights[id] ?? {

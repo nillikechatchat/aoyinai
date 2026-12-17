@@ -15,8 +15,20 @@ function slugify(title: string) {
 export function extractTableOfContents(markdown: string): TableOfContentsItem[] {
   const counts = new Map<string, number>()
 
-  return markdown.split('\n').flatMap((line) => {
-    const match = /^(#{2,3})\s+(.+?)\s*#*\s*$/.exec(line)
+  let fence = ''
+  return markdown.split(/\r\n?|\n/).flatMap((line) => {
+    const marker = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line)
+    if (fence) {
+      // 只有同符号、长度不短于开头且没有尾随内容的围栏才能闭合。
+      if (marker?.[1].startsWith(fence) && /^[ \t]*$/.test(marker[2])) fence = ''
+      return []
+    }
+    if (marker && (marker[1][0] === '~' || !marker[2].includes('`'))) {
+      fence = marker[1]
+      return []
+    }
+
+    const match = /^ {0,3}(#{2,3})\s+(.+?)\s*#*\s*$/.exec(line)
     if (!match) return []
 
     const title = match[2].replace(/\[(.*?)\]\([^)]*\)/g, '$1')

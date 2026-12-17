@@ -1,8 +1,14 @@
 import Link from 'next/link'
-import { Calendar } from 'lucide-react'
 import { getPostsByYear } from '@/lib/posts'
 import { categoryMeta } from '@/lib/categories'
 import { siteConfig } from '@/lib/site'
+
+const archiveDate = new Intl.DateTimeFormat('sv-SE', {
+  timeZone: 'Asia/Shanghai',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+})
 
 export const metadata = {
   title: '归档',
@@ -32,8 +38,7 @@ export default function ArchivesPage() {
             </h2>
             <div className="relative border-l border-ink-200/30 pl-5 dark:border-ink-800/30">
               {byYear[year].map((post) => {
-                const d = new Date(post.date)
-                const md = `${(d.getMonth() + 1).toString().padStart(2, '0')}-${d.getDate().toString().padStart(2, '0')}`
+                const md = archiveDate.format(new Date(post.date)).slice(5)
                 return (
                   <div key={post.id} className="relative mb-4 last:mb-0">
                     {/* 时间轴节点 */}

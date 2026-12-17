@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { Github, GitBranch, Code2, BookOpen, Globe, MessageSquare, Mail, Rss } from 'lucide-react'
+import { Github, GitBranch, Code2, BookOpen, Globe, MessageSquare, Rss } from 'lucide-react'
+import { categoryMeta } from '@/lib/categories'
 import { siteConfig } from '@/lib/site'
 
 export const metadata = {
@@ -28,7 +29,7 @@ export default function AboutPage() {
           鸿渐Space
         </h1>
         <p className="text-ink-500 dark:text-ink-600 max-w-lg mx-auto">
-          一份聚焦人工智能的中文博客，覆盖入门实战、行业动态、竞赛与算力。
+          一份写给 AI 学习者和开发者的中文博客。这里讨论怎样核对知识库的回答、把课程作业做成作品集，以及模型降价后能省多少钱。
         </p>
       </div>
 
@@ -41,31 +42,24 @@ export default function AboutPage() {
           内容主题
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {[
-            { title: 'AI 入门实战', desc: '从零基础到大模型、RAG、Agent 开发全流程', color: '#c53d43' },
-            { title: '行业动态', desc: '大模型厂商竞争格局、投融资与价格趋势', color: '#b8860b' },
-            { title: '升学就业', desc: 'AI 强校专业选择、课程师资与求职路径', color: '#2e8b57' },
-            { title: '竞赛活动', desc: 'Kaggle、顶会赛题、算法大赛报名与攻略', color: '#c53d43' },
-            { title: '灵感', desc: 'AI 落地场景启发，用技术解决真实问题', color: '#b8860b' },
-            { title: '黑客松', desc: 'AI 黑客松最新资讯与获奖经验分享', color: '#b8860b' },
-            { title: '算力优惠', desc: 'GPU 云服务器、大模型 API 免费额度汇总', color: '#2e8b57' },
-            { title: 'T-agent', desc: '多智能体协作框架教程与落地案例', color: '#c53d43' },
-          ].map((item) => (
-            <div
-              key={item.title}
-              className="card p-4 flex items-start gap-3"
+          {Object.entries(categoryMeta).map(([slug, { label, desc, seal, color }]) => (
+            <Link
+              key={slug}
+              href={`/categories/${slug}`}
+              className="card group p-4 flex items-start gap-3"
             >
               <span
+                aria-hidden="true"
                 className="seal text-[10px] px-1.5 py-0.5 shrink-0"
-                style={{ borderColor: item.color, color: item.color }}
+                style={{ borderColor: color, color }}
               >
-                {item.title.slice(0, 2)}
+                {seal}
               </span>
               <div>
-                <h3 className="font-medium text-sm text-ink-800 dark:text-ink-200">{item.title}</h3>
-                <p className="text-xs text-ink-500 dark:text-ink-600 mt-1">{item.desc}</p>
+                <h3 className="font-medium text-sm text-ink-800 dark:text-ink-200 group-hover:underline">{label}</h3>
+                <p className="text-xs text-ink-500 dark:text-ink-600 mt-1">{desc}</p>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </section>
@@ -232,7 +226,7 @@ export default function AboutPage() {
                   </span>
                 </div>
                 <p className="text-xs text-ink-500 dark:text-ink-600 mb-2">
-                  墨色风格的 AI 中文博客引擎，基于 Next.js 构建，支撑本博客全部内容与栏目体系。
+                  本站使用的中文博客引擎，基于 Next.js 构建，支持按栏目浏览文章和全文搜索。
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   <span className="text-[9px] px-1.5 py-0.5 rounded-full border border-ink-200/30 dark:border-ink-800/30 text-ink-400">Next.js</span>

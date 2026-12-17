@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef } from 'react'
 
 export function getReadingProgress(scrollTop: number, scrollHeight: number, clientHeight: number) {
   const scrollableHeight = scrollHeight - clientHeight
@@ -9,28 +9,35 @@ export function getReadingProgress(scrollTop: number, scrollHeight: number, clie
 }
 
 export function ReadingProgress() {
-  const [progress, setProgress] = useState(0)
+  const barRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
+    const bar = barRef.current
+    if (!bar) return
+    const header = document.querySelector('.site-header')
     const updateProgress = () => {
-      setProgress(getReadingProgress(window.scrollY, document.documentElement.scrollHeight, window.innerHeight))
+      const value = getReadingProgress(window.scrollY, document.documentElement.scrollHeight, window.innerHeight)
+      bar.style.transform = 'scaleX(' + value / 100 + ')'
     }
 
+    // 顶栏高度随断点变化；展开目录、图片加载也会改变可滚动距离。
+    const resize = new ResizeObserver(() => {
+      if (header) bar.style.top = header.getBoundingClientRect().height + 'px'
+      updateProgress()
+    })
+    if (header) resize.observe(header)
+    resize.observe(document.body)
     updateProgress()
     window.addEventListener('scroll', updateProgress, { passive: true })
     window.addEventListener('resize', updateProgress)
     return () => {
+      resize.disconnect()
       window.removeEventListener('scroll', updateProgress)
       window.removeEventListener('resize', updateProgress)
     }
   }, [])
 
   return (
-    <div className="fixed inset-x-0 top-14 z-50 h-px bg-ink-900/5" aria-hidden="true">
-      <div
-        className="h-full origin-left bg-vermilion transition-transform duration-150"
-        style={{ transform: `scaleX(${progress / 100})` }}
-      />
-    </div>
+    <div ref={barRef} className="reader-progress" aria-hidden="true" style={{ transform: 'scaleX(0)' }} />
   )
 }

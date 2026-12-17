@@ -1,7 +1,11 @@
 import type { Metadata } from 'next'
+import '@fontsource-variable/noto-serif-sc'
 import './globals.css'
 import './home.css'
-import { Header, SiteFonts } from '@/components/Header'
+import './inner.css'
+import './library.css'
+import './reader.css'
+import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
 import { siteConfig } from '@/lib/site'
 
@@ -30,9 +34,6 @@ const busuanziFallback = `(function(){setTimeout(function(){var pv=document.getE
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="zh-CN">
-      <head>
-        <SiteFonts />
-      </head>
       <body className="min-h-screen min-h-dvh bg-rice text-ink-900">
         {/* 渐卦六爻背景 — 保留节点，视觉弱化 */}
         <div className="hexagram-scene" aria-hidden="true">

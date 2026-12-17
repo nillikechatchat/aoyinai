@@ -2,10 +2,16 @@
 
 import Link from 'next/link'
 import { useMemo, useState } from 'react'
-import { Search as SearchIcon, X, Calendar, Clock } from 'lucide-react'
+import { Search as SearchIcon, X } from 'lucide-react'
 import { categoryMeta } from '@/lib/categories'
-import { calculateReadingTime } from '@/lib/reading'
 import type { Post } from '@/lib/posts'
+
+const searchDate = new Intl.DateTimeFormat('zh-CN', {
+  timeZone: 'Asia/Shanghai',
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+})
 
 function highlight(text: string, q: string) {
   if (!q) return text
@@ -61,14 +67,20 @@ export function SearchClient({ posts }: { posts: Post[] }) {
           <SearchIcon className="size-4 text-ink-400" />
           <input
             type="text"
+            aria-label="搜索文章"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="搜索标题、描述、标签、正文…"
             autoFocus
-            className="flex-1 bg-transparent text-sm outline-none placeholder:text-ink-400/60"
+            className="min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-ink-400/60"
           />
           {query && (
-            <button onClick={() => setQuery('')} className="rounded p-1 text-ink-400 hover:text-vermilion">
+            <button
+              type="button"
+              aria-label="清空搜索"
+              onClick={() => setQuery('')}
+              className="rounded p-1 text-ink-400 hover:text-vermilion"
+            >
               <X className="size-3.5" />
             </button>
           )}
@@ -82,9 +94,8 @@ export function SearchClient({ posts }: { posts: Post[] }) {
       )}
 
       <div className="space-y-3">
-        {results.map((post, i) => {
-          const date = new Date(post.date).toLocaleDateString('zh-CN', { year: 'numeric', month: 'long', day: 'numeric' })
-          const rt = calculateReadingTime(post.content)
+        {results.map((post) => {
+          const date = searchDate.format(new Date(post.date))
           return (
             <Link
               key={post.id}

@@ -2,11 +2,12 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { createElement, type ComponentProps } from 'react'
 import { vi } from 'vitest'
 import { usePathname } from 'next/navigation'
+import RootLayout from '@/app/layout'
 import HomePage from '@/app/page'
+import BlogPage from '@/app/blog/page'
 import { getSortedPosts, type Post } from '@/lib/posts'
 import { categoryMeta } from '@/lib/categories'
 import { calculateReadingTime } from '@/lib/reading'
-import { Header, SiteFonts } from './Header'
 import { HomeEditorial } from './HomeEditorial'
 import { CategoryCard } from './CategoryCard'
 import { PostCard } from './PostCard'
@@ -70,17 +71,26 @@ describe('首页交互', () => {
     expect(html.includes('加载更多文章')).toBe(false)
   })
 
-  it('首页提供本机草稿和移动导航，其他路由仍使用原导航与字体', () => {
-    const home = renderToStaticMarkup(createElement(Header))
+  it('首页和文章列表保留各自的导航与阅读入口，根布局不请求 Google 字体', () => {
+    const home = renderToStaticMarkup(createElement(RootLayout, { children: createElement(HomePage) }))
     expect(home).toContain('aria-current="page"')
     expect(home).toContain('aria-controls="sky-nav"')
     expect(home).toContain('保存到本机')
     expect(home).toContain('仅保存于本浏览器')
-    expect(renderToStaticMarkup(createElement(SiteFonts))).toBe('')
+    expect(home).toContain('开始阅读')
+
     vi.mocked(usePathname).mockReturnValueOnce('/blog')
-    expect(renderToStaticMarkup(createElement(Header))).toContain('site-header')
-    vi.mocked(usePathname).mockReturnValueOnce('/blog')
-    expect(renderToStaticMarkup(createElement(SiteFonts))).toContain('fonts.googleapis.com/css2')
+    const blog = renderToStaticMarkup(createElement(RootLayout, { children: createElement(BlogPage) }))
+    expect(blog).toContain('site-header')
+    expect(blog).toContain('aria-current="page"')
+    expect(blog).toContain('href="/"')
+
+    for (const html of [home, blog]) {
+      expect(html).toContain('href="/blog"')
+      expect(html).toContain('href="/blog/')
+      expect(html.includes('fonts.googleapis.com')).toBe(false)
+      expect(html.includes('fonts.gstatic.com')).toBe(false)
+    }
   })
 
   it('滚动视差将进度限制在首屏范围内', () => {

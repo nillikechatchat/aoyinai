@@ -1,35 +1,48 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import { ArrowUpRight } from 'lucide-react'
 import { CategoryCard } from '@/components/CategoryCard'
 import { categoryMeta } from '@/lib/categories'
-import { getPostsByCategory } from '@/lib/posts'
+import { getSortedPosts, type Post } from '@/lib/posts'
+import { siteConfig } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: '探索主题',
-  description: '围绕鸿渐Space的八个主题路径，选择下一段学习与思考。',
+  description: '浏览各栏目的文章数量和最新一篇，从 AI 入门实战、模型计费、竞赛备赛到多智能体开发。',
+  alternates: { canonical: `${siteConfig.url}/explore` },
 }
 
 export default function ExplorePage() {
-  const items = Object.keys(categoryMeta)
+  const posts = getSortedPosts()
+  const topics = new Map<string, { count: number; latest: Pick<Post, 'id' | 'title'> }>()
+  for (const { id, title, categories } of posts) {
+    for (const slug of new Set(categories)) {
+      const topic = topics.get(slug)
+      if (topic) topic.count++
+      else topics.set(slug, { count: 1, latest: { id, title } })
+    }
+  }
 
   return (
-    <main className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
-      <p className="text-sm text-ink-500">主题探索</p>
-      <h1 className="mt-3 font-serif text-4xl font-semibold tracking-tight text-ink-900">
-        从一个方向，走向更远的理解。
-      </h1>
-      <p className="mt-4 max-w-xl text-sm leading-7 text-ink-500">
-        八条主题路径帮助你从当下的问题进入可持续的学习与实践。
-      </p>
-      <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {items.map((slug, i) => (
-          <CategoryCard
-            key={slug}
-            slug={slug}
-            index={i}
-            count={getPostsByCategory(slug).length}
-          />
-        ))}
+    <div className="journal">
+      <header className="journal-head">
+        <div>
+          <h1>探索主题</h1>
+          <p>从搭建知识库、核算模型成本到备赛求职，按栏目翻阅，也可以直接读每栏的最新文章。</p>
+        </div>
+        <Link href="/blog" className="journal-all">
+          全部文章 <ArrowUpRight size={17} aria-hidden="true" />
+        </Link>
+      </header>
+      <div className="journal-topics">
+        {Object.keys(categoryMeta).map((slug, index) => {
+          const topic = topics.get(slug)
+          return (
+            <CategoryCard key={slug} slug={slug} index={index}
+              count={topic?.count ?? 0} latest={topic?.latest} />
+          )
+        })}
       </div>
-    </main>
+    </div>
   )
 }

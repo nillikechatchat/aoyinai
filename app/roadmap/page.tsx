@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { siteConfig } from '@/lib/site'
+import { getSortedPosts } from '@/lib/posts'
 
 export const metadata = {
   title: 'AI 学习路线图',
@@ -12,7 +13,7 @@ const stages = [
     stage: '第一阶段',
     title: '编程与数学基础',
     seal: '基础',
-    color: '#2e8b57',
+    color: 'var(--sky-water)',
     weeks: '4-8 周',
     items: [
       { topic: 'Python 基础', desc: '变量、函数、面向对象、装饰器、生成器、异常处理' },
@@ -20,13 +21,13 @@ const stages = [
       { topic: '数学基础', desc: '线性代数（矩阵运算）、概率统计、微积分（梯度下降直觉）' },
       { topic: 'Git & 命令行', desc: '版本控制、分支管理、Linux 基本操作' },
     ],
-    related: ['llm-prompt-engineering']
+    related: ['ai-cross-major-guide']
   },
   {
     stage: '第二阶段',
     title: '机器学习入门',
     seal: 'ML',
-    color: '#b8860b',
+    color: 'var(--sky-gold)',
     weeks: '6-10 周',
     items: [
       { topic: '经典算法', desc: '线性回归、逻辑回归、决策树、随机森林、SVM、KNN' },
@@ -34,13 +35,13 @@ const stages = [
       { topic: '特征工程', desc: '缺失值处理、编码、归一化、特征选择、降维（PCA）' },
       { topic: 'Scikit-learn 实战', desc: 'Pipeline、GridSearch、模型持久化' },
     ],
-    related: ['ai-competitions-2026']
+    related: ['contest-validation', 'ai-competitions-2026']
   },
   {
     stage: '第三阶段',
     title: '深度学习与 CV/NLP',
     seal: 'DL',
-    color: '#c53d43',
+    color: 'var(--sky-peach)',
     weeks: '8-12 周',
     items: [
       { topic: '神经网络基础', desc: '前馈网络、反向传播、激活函数、BatchNorm、Dropout' },
@@ -48,13 +49,13 @@ const stages = [
       { topic: 'RNN/LSTM 与时序', desc: '序列建模、Attention 机制、Transformer 原理' },
       { topic: 'PyTorch 实战', desc: 'Dataset/DataLoader、自定义层、混合精度、多卡训练' },
     ],
-    related: ['ai-major-guide-2026']
+    related: ['ai-major-guide']
   },
   {
     stage: '第四阶段',
     title: '大模型与 Prompt 工程',
     seal: 'LLM',
-    color: '#b8860b',
+    color: 'var(--sky-gold)',
     weeks: '4-8 周',
     items: [
       { topic: 'Transformer 深入', desc: 'Self-Attention、Multi-Head、位置编码、KV Cache' },
@@ -62,13 +63,13 @@ const stages = [
       { topic: '主流大模型对比', desc: 'GPT-4o、Claude、Gemini、Qwen、DeepSeek、Kimi 等选型' },
       { topic: 'API 调用实战', desc: 'OpenAI/Anthropic/通义千问 SDK、Function Calling、流式输出' },
     ],
-    related: ['llm-prompt-engineering']
+    related: ['prompt-engineering-guide']
   },
   {
     stage: '第五阶段',
     title: 'RAG 与向量数据库',
     seal: 'RAG',
-    color: '#2e8b57',
+    color: 'var(--sky-water)',
     weeks: '4-6 周',
     items: [
       { topic: 'Embedding 原理', desc: '文本向量化、余弦相似度、语义搜索' },
@@ -76,13 +77,13 @@ const stages = [
       { topic: 'RAG Pipeline', desc: '文档解析→分块→Embedding→检索→重排→生成' },
       { topic: '进阶优化', desc: 'HyDE、多路召回、父子文档、Self-RAG、GraphRAG' },
     ],
-    related: ['rag-agent-trend-2026']
+    related: ['rag-hands-on', 'rag-evidence-check']
   },
   {
     stage: '第六阶段',
     title: 'Agent 与多智能体',
     seal: 'Agent',
-    color: '#c53d43',
+    color: 'var(--sky-peach)',
     weeks: '4-8 周',
     items: [
       { topic: 'Agent 框架', desc: 'LangChain、LlamaIndex、AutoGen、CrewAI、Dify' },
@@ -90,13 +91,13 @@ const stages = [
       { topic: '记忆与规划', desc: '短期记忆、长期记忆、任务分解、ReAct/Plan-and-Execute' },
       { topic: '多智能体协作', desc: '角色分工、通信协议、人机协同、T-agent 框架' },
     ],
-    related: ['t-agent-architecture', 'rag-agent-trend-2026']
+    related: ['t-agent-architecture', 'agent-handoff-receipt']
   },
   {
     stage: '第七阶段',
     title: '微调与部署实战',
     seal: '部署',
-    color: '#b8860b',
+    color: 'var(--sky-gold)',
     weeks: '4-8 周',
     items: [
       { topic: '模型微调', desc: 'LoRA、QLoRA、SFT、RLHF、DPO、数据集构建' },
@@ -108,7 +109,14 @@ const stages = [
   }
 ]
 
+/** 只展示仍在发布列表中的推荐，文章标题随原稿同步更新。 */
 export default function RoadmapPage() {
+  const titles = new Map(getSortedPosts().map(({ id, title }) => [id, title]))
+  const readingPlan = stages.map(stage => ({
+    ...stage,
+    related: stage.related.filter(id => titles.has(id)),
+  }))
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       {/* 头部 */}
@@ -126,7 +134,7 @@ export default function RoadmapPage() {
 
       {/* 时间轴 */}
       <div className="relative border-l-2 border-ink-200/30 pl-6 dark:border-ink-800/30 sm:pl-8">
-        {stages.map((s, i) => (
+        {readingPlan.map((s, i) => (
           <div key={s.stage} className="relative mb-10 last:mb-0">
             {/* 时间轴节点 */}
             <span
@@ -166,15 +174,15 @@ export default function RoadmapPage() {
               </div>
 
               {s.related.length > 0 && (
-                <div className="mt-4 flex flex-wrap gap-2">
-                  <span className="text-[11px] text-ink-400 dark:text-ink-600">相关文章：</span>
+                <div className="mt-4 flex flex-col items-start">
+                  <span className="text-xs text-ink-500 dark:text-ink-600">相关文章</span>
                   {s.related.map((id) => (
                     <Link
                       key={id}
                       href={`/blog/${id}`}
-                      className="text-[11px] text-vermilion hover:underline"
+                      className="max-w-full break-words py-2.5 text-sm leading-6 text-[var(--sky-gold)] underline-offset-4 hover:underline focus-visible:underline"
                     >
-                      {id}
+                      {titles.get(id)}
                     </Link>
                   ))}
                 </div>

@@ -4,27 +4,22 @@ import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { Feather, Menu, PenLine, X, Search, Rss } from 'lucide-react'
 import { usePathname } from 'next/navigation'
-import { HongjianLogo } from './HongjianLogo'
+import { categoryMeta } from '@/lib/categories'
+import { siteConfig } from '@/lib/site'
 
 const mainNav = [
   { href: '/', label: '首页' }, { href: '/explore', label: '探索' }, { href: '/blog', label: '文章' },
   { href: '/stats', label: '赛事统计' }, { href: '/archives', label: '归档' }, { href: '/tags', label: '标签' }, { href: '/about', label: '关于' },
 ]
-const subNav = [
-  { href: '/categories/tutorials', label: 'AI 入门实战' }, { href: '/categories/inspiration', label: '灵感' }, { href: '/categories/market', label: '行业动态' }, { href: '/categories/majors', label: '升学就业' },
-  { href: '/categories/events', label: '竞赛活动' }, { href: '/categories/hackathons', label: '黑客松' }, { href: '/categories/cloud-deals', label: '算力优惠' }, { href: '/categories/t-agent', label: 'T-agent' },
-]
+const subNav = Object.entries(categoryMeta).map(([slug, { label }]) => ({
+  href: `/categories/${slug}`, label,
+}))
 
-export function SiteFonts() {
-  if (usePathname() === '/') return null
+function Brand() {
   return (
     <>
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      <link
-        href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet"
-      />
+      <Feather aria-hidden="true" />
+      <span><b>{siteConfig.name}</b><small>记录 · 思考 · 创造</small></span>
     </>
   )
 }
@@ -82,14 +77,14 @@ function SkyHeader() {
       }}
     >
       <Link className="sky-brand" href="/" onClick={() => setOpen(false)}>
-        <Feather aria-hidden="true" />
-        <span><b>鸿渐Space</b><small>记录 · 思考 · 创造</small></span>
+        <Brand />
       </Link>
       <nav id="sky-nav" className="sky-nav" aria-label="主导航" onClick={() => setOpen(false)}>
         <Link href="/" aria-current="page" ref={firstLink}>首页</Link>
         <Link href="/blog">文章</Link>
         <Link href="/explore">分类</Link>
         <Link href="/about">关于</Link>
+        <Link href="/search">搜索</Link>
       </nav>
       <button type="button" className="sky-note" aria-label="写下此刻" aria-haspopup="dialog" onClick={openNote}>
         <PenLine aria-hidden="true" size={16} /><span>写下此刻</span>
@@ -113,33 +108,83 @@ function SkyHeader() {
 }
 
 export function Header() {
-  const [isOpen, setIsOpen] = useState(false)
-  const [columnsOpen, setColumnsOpen] = useState(false)
   const pathname = usePathname()
-  if (pathname === '/') return <SkyHeader />
+  return pathname === '/' ? <SkyHeader /> : <InnerHeader key={pathname} pathname={pathname} />
+}
+
+function InnerHeader({ pathname }: { pathname: string }) {
+  const [open, setOpen] = useState<'columns' | 'mobile' | null>(null)
+  const nav = useRef<HTMLElement>(null)
+  const mobileToggle = useRef<HTMLButtonElement>(null)
+  const columnsToggle = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    if (!open) return
+    if (open === 'mobile') nav.current?.querySelector('a')?.focus()
+
+    function closeOutside(event: Event) {
+      const target = event.target
+      if (target instanceof Node && !nav.current?.contains(target) && !mobileToggle.current?.contains(target)) {
+        setOpen(null)
+      }
+    }
+    const screen = window.matchMedia('(max-width: 999px)')
+    const close = () => setOpen(null)
+    screen.addEventListener('change', close)
+    document.addEventListener('pointerdown', closeOutside)
+    document.addEventListener('focusin', closeOutside)
+    return () => {
+      screen.removeEventListener('change', close)
+      document.removeEventListener('pointerdown', closeOutside)
+      document.removeEventListener('focusin', closeOutside)
+    }
+  }, [open])
+
   return (
-    <header className="site-header sticky top-0 z-50 w-full">
-      <div className="site-header-inner mx-auto flex h-16 max-w-[1500px] items-center justify-between px-4 sm:px-8">
-        <Link href="/" className="site-brand flex items-center gap-2.5">
-          <HongjianLogo className="size-8 shrink-0" />
-          <span className="site-brand-name">鸿渐Space</span>
-        </Link>
-        <nav className="site-nav hidden items-center gap-0.5 lg:flex">
-          {mainNav.map((item) => <Link key={item.href} href={item.href} aria-current={pathname === item.href ? 'page' : undefined} className="site-nav-link">{item.label}</Link>)}
-          <div className="group relative">
-            <button type="button" className="site-nav-link site-nav-menu" aria-expanded={columnsOpen} aria-controls="desktop-columns" onClick={() => setColumnsOpen(open => !open)} onKeyDown={event => { if (event.key === 'Escape') setColumnsOpen(false) }}>栏目⌄</button>
-            <div id="desktop-columns" hidden={!columnsOpen} className="site-nav-dropdown absolute right-0 top-full z-50 min-w-[150px] p-1.5">
-              {subNav.map((item) => <Link key={item.href} href={item.href} onClick={() => setColumnsOpen(false)} className="site-nav-dropdown-link block rounded-sm px-3 py-1.5 text-sm">{item.label}</Link>)}
+    <header className="site-header sticky top-0 z-50 w-full" onKeyDown={event => {
+      if (event.key !== 'Escape' || !open) return
+      const toggle = open === 'mobile' ? mobileToggle : columnsToggle
+      setOpen(null)
+      toggle.current?.focus()
+    }}>
+      <div className="site-header-inner">
+        <Link href="/" className="site-brand sky-brand"><Brand /></Link>
+        <nav ref={nav} id="site-nav" className="site-nav" aria-label="主导航" data-mobile-open={open === 'mobile'}>
+          {mainNav.map(({ href, label }) => (
+            <Link key={href} href={href} className="site-nav-link" onClick={() => setOpen(null)}
+              aria-current={pathname === href ? 'page' : pathname?.startsWith(`${href}/`) ? 'location' : undefined}>
+              {label}
+            </Link>
+          ))}
+          <div className="site-columns" onBlur={event => {
+            if (open === 'columns' && event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setOpen(null)
+          }}>
+            <button ref={columnsToggle} type="button" className="site-nav-link site-nav-menu"
+              data-current={pathname?.startsWith('/categories/')} aria-expanded={open === 'columns'}
+              aria-controls="site-columns" onClick={() => setOpen(open === 'columns' ? null : 'columns')}>
+              栏目<span aria-hidden="true" />
+            </button>
+            <span className="site-columns-title">栏目</span>
+            <div id="site-columns" className="site-nav-dropdown">
+              {subNav.map(({ href, label }) => (
+                <Link key={href} href={href} className="site-nav-dropdown-link" onClick={() => setOpen(null)}
+                  aria-current={pathname === href ? 'page' : undefined}>{label}</Link>
+              ))}
             </div>
           </div>
         </nav>
-        <div className="site-header-actions flex items-center gap-1">
-          <Link href="/search" aria-label="搜索文章" className="site-icon-button"><Search size={16} /></Link>
-          <a href="/rss.xml" aria-label="RSS 订阅" className="site-icon-button"><Rss size={16} /></a>
-          <button onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? '关闭导航菜单' : '打开导航菜单'} aria-expanded={isOpen} className="site-icon-button lg:hidden">{isOpen ? <X size={17} /> : <Menu size={17} />}</button>
+        <div className="site-header-actions">
+          <Link href="/search" aria-label="搜索文章" className="site-icon-button" aria-current={pathname === '/search' ? 'page' : undefined}>
+            <Search aria-hidden="true" size={19} />
+          </Link>
+          <a href="/rss.xml" aria-label="RSS 订阅" className="site-icon-button"><Rss aria-hidden="true" size={18} /></a>
+          <button ref={mobileToggle} type="button" className="site-icon-button site-menu-toggle" aria-controls="site-nav"
+            aria-label={open === 'mobile' ? '关闭导航菜单' : '打开导航菜单'} aria-expanded={open === 'mobile'}
+            onClick={() => setOpen(open === 'mobile' ? null : 'mobile')}>
+            {open === 'mobile' ? <X aria-hidden="true" size={21} /> : <Menu aria-hidden="true" size={21} />}
+          </button>
         </div>
       </div>
-      {isOpen && <div className="site-mobile-nav px-4 py-3 lg:hidden"><nav className="flex flex-col gap-1">{[...mainNav, ...subNav].map((item) => <Link key={item.href} href={item.href} onClick={() => setIsOpen(false)} className="site-mobile-link rounded-sm px-3 py-2 text-sm">{item.label}</Link>)}</nav></div>}
     </header>
   )
 }

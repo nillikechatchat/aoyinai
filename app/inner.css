@@ -1,0 +1,327 @@
+/* 只有内页使用不透明顶栏。首页的绝对定位和场景坐标由 home.css 管理。 */
+.page-wrapper:has(> .site-header),
+.site-header ~ main {
+  background-color: var(--sky-ink);
+}
+.site-header ~ main {
+  min-width: 0;
+  color: var(--sky-text);
+  font-family: var(--sky-sans);
+  background-image: radial-gradient(ellipse 76rem 34rem at 35% -10rem, var(--sky-panel), transparent);
+}
+.site-header, .site-header ~ main, .site-footer { color-scheme: dark; }
+.site-header ~ main ::selection { background-color: var(--sky-gold); color: var(--sky-ink); }
+:is(.site-header, .site-footer) :is(a, button):focus-visible {
+  outline: 2px solid var(--sky-water);
+  outline-offset: 3px;
+}
+.site-header-inner, .site-footer-inner {
+  width: min(1180px, 100% - 2 * clamp(1rem, 4vw, 3rem));
+  margin-inline: auto;
+}
+.site-header {
+  color: var(--sky-secondary);
+  background: var(--sky-ink);
+  background: color-mix(in srgb, var(--sky-ink) 92%, transparent);
+  border-color: var(--sky-line);
+  font-family: var(--sky-serif);
+  line-height: 1.5;
+}
+.site-header-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 72px;
+  white-space: nowrap;
+}
+.site-header .site-brand { color: var(--sky-gold); }
+.site-header-actions { display: flex; margin-right: -.625rem; }
+.site-header .site-icon-button {
+  width: 44px;
+  height: 44px;
+  color: var(--sky-secondary);
+  border-radius: 50%;
+}
+.site-header .site-icon-button:is(:hover, :focus-visible, [aria-current], [aria-expanded=true]) {
+  background: var(--sky-panel);
+  color: var(--sky-water);
+  transform: none;
+}
+.site-header .site-menu-toggle, .site-columns-title { display: none; }
+.site-nav { display: flex; align-items: center; gap: clamp(.125rem, 1vw, 1rem); }
+.site-nav .site-nav-link, .site-nav .site-nav-dropdown-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .5rem .625rem;
+  font-size: .9375rem;
+  letter-spacing: .06em;
+  color: var(--sky-secondary);
+}
+.site-nav .site-nav-link:is([aria-current], [aria-expanded=true], [data-current=true], :hover, :focus-visible) {
+  color: var(--sky-gold);
+}
+.site-header .site-nav .site-nav-link::after {
+  content: '';
+  position: absolute;
+  inset: auto .625rem .1rem;
+  height: 2px;
+  border-radius: 100%;
+  background: linear-gradient(90deg, transparent, var(--sky-gold), transparent);
+  box-shadow: 0 1px 7px var(--sky-peach);
+  opacity: 0;
+  transform: scaleX(.1);
+  transition: opacity .16s, transform .25s var(--sky-ease);
+}
+.site-header .site-nav-link:is([aria-current], [aria-expanded=true], [data-current=true], :hover, :focus-visible)::after {
+  opacity: 1;
+  transform: none;
+}
+.site-columns { position: relative; }
+.site-nav-menu { gap: .6rem; }
+.site-nav-menu span {
+  width: .45rem;
+  height: .45rem;
+  margin-top: -.2rem;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+}
+.site-nav-menu[aria-expanded=true] span { transform: translateY(.18rem) rotate(225deg); }
+.site-nav-dropdown, .site-nav[data-mobile-open=true] {
+  position: absolute;
+  top: calc(100% + .5rem);
+  right: 0;
+  width: min(21rem, 100%);
+  max-height: calc(100vh - 6rem);
+  max-height: calc(100dvh - 6rem - env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .375rem;
+  padding: .75rem;
+  background: var(--sky-panel);
+  border: 1px solid var(--sky-line);
+  border-radius: 14px;
+  box-shadow: 0 12px 32px var(--sky-shadow);
+}
+.site-nav-dropdown { display: none; width: 20rem; }
+.site-header .site-nav[data-mobile-open=true] { display: grid; }
+.site-nav-menu[aria-expanded=true] ~ .site-nav-dropdown { display: grid; }
+.site-header .site-nav-dropdown-link:hover::after { content: none; }
+.site-nav .site-nav-dropdown-link {
+  font: .875rem/1.6 var(--sky-sans);
+  border-radius: 8px;
+}
+.site-nav .site-nav-dropdown-link:is(:hover, :focus-visible, [aria-current]) {
+  color: var(--sky-water);
+  background: var(--sky-ink);
+}
+
+@media (max-width: 999px) {
+  .site-header-inner { min-height: 70px; gap: .25rem; }
+  .site-header .site-menu-toggle { display: inline-flex; }
+  .site-header .site-nav, .site-nav .site-nav-menu, .site-header .site-nav .site-nav-link::after { display: none; }
+  .site-nav .site-nav-link { border-radius: 8px; }
+  .site-nav .site-nav-link:is([aria-current], :hover, :focus-visible) { background: var(--sky-ink); }
+  .site-columns { grid-column: 1 / -1; }
+  .site-columns-title {
+    display: block;
+    margin: .5rem .625rem .25rem;
+    padding-top: .875rem;
+    color: var(--sky-muted);
+    font: .8125rem var(--sky-sans);
+    border-top: 1px solid var(--sky-line);
+  }
+  .site-columns .site-nav-dropdown {
+    display: grid;
+    position: static;
+    width: auto;
+    max-height: none;
+    overflow: visible;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+  .sky-header[data-open=true] .sky-nav {
+    max-height: calc(100dvh - 5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .sky-nav a:last-child { grid-column: 1 / -1; }
+}
+
+.site-footer {
+  background: var(--sky-ink);
+  border-top: 1px solid var(--sky-line);
+  color: var(--sky-muted);
+  font: .875rem/1.6 var(--sky-sans);
+}
+.site-footer-inner { padding-block: 1.75rem; }
+.site-footer-top, .site-footer nav, .site-footer-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .25rem clamp(1rem, 2vw, 2rem);
+}
+.site-footer-top, .site-footer .site-footer-categories { justify-content: space-between; }
+.site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+.site-footer .site-footer-inner .site-footer-brand {
+  gap: .625rem;
+  font: 600 1.0625rem var(--sky-serif);
+  color: var(--sky-gold);
+  letter-spacing: .08em;
+}
+.site-footer-brand svg { color: var(--sky-peach); transform: rotate(-16deg); }
+.site-footer .site-footer-nav a { color: var(--sky-secondary); }
+.site-footer .site-footer-inner a:is(:hover, :focus-visible) { color: var(--sky-water); }
+.site-footer-categories { margin-block: .625rem 1.25rem; font-size: .8125rem; }
+.site-footer-meta {
+  padding-top: 1rem;
+  border-top: 1px solid var(--sky-line);
+  color: var(--sky-muted);
+  font-size: .8125rem;
+  font-variant-numeric: tabular-nums;
+}
+.site-footer-meta > span:last-child { margin-left: auto; }
+@media (max-width: 820px) {
+  .site-footer-top { display: block; }
+  .site-footer nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 .5rem; }
+  .site-footer .site-footer-categories { padding-top: .625rem; border-top: 1px solid var(--sky-line); }
+  .site-footer-meta > span:last-child { margin-left: 0; }
+}
+
+/* 只映射旧页面的工具类；文章索引和阅读页使用各自的组件样式。 */
+.site-header ~ main:not(:has(.journal, .reader)) {
+  --ink: var(--sky-text);
+  --ink-light: var(--sky-secondary);
+  --ink-muted: var(--sky-muted);
+  --vermilion: var(--sky-water);
+  --border: var(--sky-line);
+  --card-bg: var(--sky-panel);
+  overflow-wrap: anywhere;
+}
+.site-header ~ main:not(:has(.journal, .reader)) > :is(.content-page, .max-w-6xl) {
+  padding-block: clamp(2rem, 5vw, 4.5rem);
+  background: transparent;
+}
+.site-header ~ main:not(:has(.journal, .reader)) :is(a, button, summary, input):focus-visible {
+  outline: 2px solid var(--sky-water);
+  outline-offset: 3px;
+  scroll-margin-top: 6rem;
+}
+.site-header ~ main:not(:has(.journal, .reader)) .font-serif { font-family: var(--sky-serif); }
+.site-header ~ main:not(:has(.journal, .reader)) :is(.text-ink-300, .text-ink-400) { color: var(--sky-muted); }
+.site-header ~ main:not(:has(.journal, .reader)) :is(.text-ink-500, .text-ink-600, p, li) { color: var(--sky-secondary); }
+.site-header ~ main:not(:has(.journal, .reader)) :is(.text-ink-700, .text-ink-800, .text-ink-900, h3) { color: var(--sky-text); }
+.site-header ~ main:not(:has(.journal, .reader)) .font-serif:is(h1, h2, summary) {
+  font-family: var(--sky-serif);
+  font-weight: 600;
+  letter-spacing: .035em;
+  color: var(--sky-gold);
+  line-height: 1.5;
+}
+.site-header ~ main:not(:has(.journal, .reader)) h1 { font-size: clamp(1.75rem, 3vw, 2.375rem); }
+.site-header ~ main:not(:has(.journal, .reader)) h2 { font-size: clamp(1.125rem, 2vw, 1.375rem); }
+.site-header ~ main:not(:has(.journal, .reader)) h3 { font-size: 1rem; line-height: 1.6; }
+.site-header ~ main:not(:has(.journal, .reader)) h1 + p { margin-top: .625rem; font-size: .9375rem; line-height: 1.9; }
+.site-header ~ main:not(:has(.journal, .reader)) :is(p, li).text-xs { font-size: .875rem; line-height: 1.75; }
+.site-header ~ main:not(:has(.journal, .reader)) :is(.text-\[9px\], .text-\[10px\], .text-\[11px\]) {
+  font-size: .75rem;
+  line-height: 1.65;
+}
+.site-header ~ main:not(:has(.journal, .reader)) :is(hr, [class*="border-ink-"], .bamboo-timeline) { border-color: var(--sky-line); }
+.site-header ~ main:not(:has(.journal, .reader)) .bg-rice { background: var(--sky-ink); }
+.site-header ~ main:not(:has(.journal, .reader)) :is(a, .text-vermilion, .text-jade) { color: var(--sky-water); }
+.site-header ~ main:not(:has(.journal, .reader)) :is(a:hover, summary:hover, .text-gold) { color: var(--sky-gold); }
+.site-header ~ main:not(:has(.journal, .reader)) :is(.ink-gradient, .page-kicker) {
+  color: var(--sky-peach);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+.site-header ~ main:not(:has(.journal, .reader)) :is(.card, .stat-tile) {
+  background: var(--sky-panel);
+  border: 1px solid var(--sky-line);
+  border-radius: 14px;
+  transition: border-color .2s, background-color .2s, color .2s;
+  transform: none;
+  box-shadow: none;
+}
+.site-header ~ main:not(:has(.journal, .reader)) a.card:is(:hover, :focus-visible) { border-color: var(--sky-water); }
+.site-header ~ main:not(:has(.journal, .reader)) a:is(:hover, :focus-visible) :is(h2, h3, .text-ink-700) { color: var(--sky-water); }
+.site-header ~ main:not(:has(.journal, .reader)) :is(.bg-vermilion\/10, .bg-jade\/10, .bg-gradient-to-br) {
+  background: color-mix(in srgb, var(--sky-water) 9%, transparent);
+}
+.site-header ~ main:not(:has(.journal, .reader)) .bg-vermilion\/60 { background: var(--sky-peach); }
+.site-header ~ main:not(:has(.journal, .reader)) .seal {
+  background: color-mix(in srgb, var(--sky-peach) 9%, transparent);
+  border: 1px solid var(--sky-line);
+  color: var(--sky-peach);
+  font: 500 .8125rem/1.65 var(--sky-serif);
+  white-space: nowrap;
+}
+/* 旧栏目和赛事状态通过 style 属性写入浅色主题的深色文字。 */
+.site-header ~ main:not(:has(.journal, .reader)) :is(.seal, .rounded-full, .ledger-table td span)[style*="color"] {
+  color: var(--sky-gold) !important;
+}
+.site-header ~ main:not(:has(.journal, .reader)) .seal[style] { border-color: var(--sky-line) !important; }
+.site-header ~ main:not(:has(.journal, .reader)) .card .flex:has(> h3 + span) { flex-wrap: wrap; }
+.site-header ~ main:not(:has(.journal, .reader)) a.card.inline-flex {
+  min-height: 40px;
+  border-radius: 999px;
+  padding-inline: 1rem;
+}
+.site-header ~ main:not(:has(.journal, .reader)) .border-l > div > a.group:is(:hover, :focus-visible) {
+  background: var(--sky-panel);
+}
+.site-header ~ main:not(:has(.journal, .reader)) .border-l-2 > div > .absolute {
+  left: calc(-1.5rem - 13px);
+  border-color: var(--sky-peach) !important;
+}
+
+.site-header ~ main .content-page .card:focus-within:has(input) { border-color: var(--sky-water); }
+.site-header ~ main .content-page .card input {
+  min-width: 0;
+  font-size: 1rem;
+  min-height: 2rem;
+  color: var(--sky-text);
+  caret-color: var(--sky-water);
+}
+.site-header ~ main .content-page input::placeholder { color: var(--sky-muted); opacity: 1; }
+.site-header ~ main .content-page input + button { min-width: 36px; min-height: 36px; display: grid; place-items: center; }
+.site-header ~ main .content-page input + button:hover { color: var(--sky-water); }
+.site-header ~ main .content-page mark { color: var(--sky-ink); background: var(--sky-gold); }
+/* 表格的最小宽度仅作用在滚动容器内，不应撑宽移动端网格。 */
+.site-header ~ main .content-page .grid > main { min-width: 0; }
+.site-header ~ main .content-page .stat-tile .font-serif { color: var(--sky-peach); }
+.site-header ~ main .content-page .prize-ink-bar { background: var(--sky-panel); }
+.site-header ~ main .content-page .prize-ink-bar span { background: var(--sky-ink); border-radius: 999px; }
+.site-header ~ main .content-page .ledger-table :is(th, td) { border-color: var(--sky-line); }
+.site-header ~ main .content-page .ledger-table tr { scroll-margin-top: 6rem; }
+.site-header ~ main .content-page .ledger-table tr:is(:hover, :target) td { background: var(--sky-line); }
+.site-header ~ main .content-page .ledger-table td:last-child span { white-space: nowrap; }
+.site-header ~ main .content-page .bamboo-timeline > div > .absolute { left: calc(-1.5rem - 7px); }
+.site-header ~ main .content-page .bamboo-timeline a .rounded-full { flex-shrink: 0; }
+@media (min-width: 640px) {
+  .site-header ~ main:not(:has(.journal, .reader)) .border-l-2 > div > .absolute { left: calc(-2rem - 13px); }
+  .site-header ~ main .content-page .bamboo-timeline > div > .absolute { left: calc(-2rem - 7px); }
+}
+@media (max-width: 639px) {
+  .site-header ~ main:not(:has(.journal, .reader)) .card:is(.p-5, .p-6, .px-5) { padding: 1rem; }
+  .site-header ~ main .content-page .ledger-table { font-size: .8125rem; }
+  .site-header ~ main .content-page .line-clamp-1 { -webkit-line-clamp: 2; }
+  .site-header ~ main .content-page .border-dashed { padding: 2rem 1rem; }
+  .site-header ~ main .content-page .flex:has(> .prize-ink-bar) { flex-direction: column; align-items: stretch; gap: .375rem; }
+  .site-header ~ main .content-page .flex:has(> .prize-ink-bar) .truncate { width: auto; text-align: left; }
+  .site-header ~ main .content-page .prize-ink-bar { flex: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.site-header) { scroll-behavior: auto; }
+  :is(.site-header, .site-footer, .site-header ~ main:not(:has(.journal, .reader))) *,
+  .site-header .site-nav .site-nav-link::after { transition: none; animation: none; }
+  .site-header .site-brand:hover > svg { transform: rotate(-16deg); }
+}

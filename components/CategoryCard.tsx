@@ -1,51 +1,36 @@
-'use client'
-
 import Link from 'next/link'
-import { motion } from 'framer-motion'
 import { ArrowUpRight } from 'lucide-react'
 import { categoryMeta } from '@/lib/categories'
+import type { Post } from '@/lib/posts'
 
 interface CategoryCardProps {
   slug: string
   index?: number
   count: number
+  latest?: Pick<Post, 'id' | 'title'>
 }
 
-export function CategoryCard({ slug, index = 0, count }: CategoryCardProps) {
+export function CategoryCard({ slug, index = 0, count, latest }: CategoryCardProps) {
   const meta = categoryMeta[slug]
   if (!meta) return null
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 18 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      whileHover={{ scale: 1.02, y: -5 }}
-      viewport={{ once: true, margin: '-40px' }}
-      transition={{ duration: 0.55, delay: index * 0.055, ease: [0.16, 1, 0.3, 1] }}
-      style={{ transition: 'transform var(--dur-hover) var(--ease-ink)' }}
-    >
-      <Link href={`/categories/${slug}`} className="category-card-item group">
-        <div className="flex items-start justify-between">
-          <span className="font-mono text-[10px] tracking-[0.16em] text-ink-300">
-            0{index + 1}
-          </span>
-          <ArrowUpRight className="size-4 text-ink-300 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-vermilion" />
+    <article className="journal-topic">
+      <Link href={`/categories/${slug}`} className="category-card-item journal-topic-link" aria-label={meta.label}>
+        <div className="journal-topic-heading">
+          <span aria-hidden="true" style={{ color: meta.color }}>{String(index + 1).padStart(2, '0')}</span>
+          <h2>{meta.label}</h2>
+          <span>{count} 篇文章</span>
+          <ArrowUpRight size={18} aria-hidden="true" />
         </div>
-        <div className="mt-auto">
-          <span className="text-xs font-medium tracking-[0.06em]" style={{ color: meta.color }}>
-            {meta.seal}
-          </span>
-          <h3 className="mt-2 font-serif text-lg font-semibold tracking-tight text-ink-900">
-            {meta.label}
-          </h3>
-          <p className="mt-2 line-clamp-2 text-xs leading-5 text-ink-500">
-            {meta.desc}
-          </p>
-          <p className="mt-5 border-t border-ink-100 pt-2 text-[10px] tracking-[0.08em] text-ink-400">
-            {count} 篇文章
-          </p>
-        </div>
+        <p>{meta.desc}</p>
       </Link>
-    </motion.div>
+      {latest && (
+        <Link className="journal-latest" href={`/blog/${latest.id}`} prefetch={false}>
+          <span>最新</span>
+          <span>{latest.title}</span>
+        </Link>
+      )}
+    </article>
   )
 }
