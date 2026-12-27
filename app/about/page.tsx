@@ -422,6 +422,35 @@ export default function AboutPage() {
               </div>
             </div>
           </a>
+          {/* Eric的数字花园 */}
+          <a
+            href="https://shun1989.github.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="card group p-5 transition-all hover:border-vermilion/40 h-full"
+          >
+            <div className="flex items-start gap-4">
+              <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br from-jade/10 to-gold/10 text-jade group-hover:from-jade/20 group-hover:to-gold/20 transition-colors shrink-0">
+                <span className="font-serif text-lg font-bold">E</span>
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-2 mb-1">
+                  <h3 className="font-medium text-sm text-ink-800 dark:text-ink-200 group-hover:text-vermilion transition-colors">
+                    Eric的数字花园
+                  </h3>
+                  <span className="text-[9px] px-1.5 py-0.5 rounded-full bg-jade/10 text-jade">
+                    博客
+                  </span>
+                </div>
+                <p className="text-xs text-ink-500 dark:text-ink-600 mb-2 line-clamp-2">
+                  研发 AI 探路者郭玉铜（Eric）的数字花园：把 AI 用进汽车零部件研发一线，收录 WorkBuddy 工程实战、脱敏落地案例、橙皮书、演讲与开源项目。每条流程都带输入、输出与检查点，证据链扎实。
+                </p>
+                <span className="text-[10px] text-ink-400 dark:text-ink-700">
+                  shun1989.github.io
+                </span>
+              </div>
+            </div>
+          </a>
         </div>
         <p className="mt-4 text-[10px] text-ink-400 dark:text-ink-700">
           友链开放中。如果你在做 AI 相关的有趣项目，欢迎联系我交换链接。
