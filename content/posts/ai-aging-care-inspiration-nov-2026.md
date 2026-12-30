@@ -1,15 +1,61 @@
 ---
-title: "51 台 AI 助听器进老区之后：62 个数字适老案例里的选题方向"
-date: 2026-11-10T16:00:00+08:00
+title: 51 台 AI 助听器进老区之后：62 个数字适老案例里的选题方向
+date: 2026-11-10T08:00:00.000Z
 draft: false
-description: "11 月初，多方联合的助老项目向江西遂川捐赠 51 台 AI 助听设备；工信部等六部门此前公布 62 个数字适老助残典型案例。本文从这两批素材里拆出 AI 开发者可落地的适老选题清单；案例细节以官方与权威媒体原文为准。"
-categories: ["inspiration"]
-tags: ["灵感", "适老化", "公益", "无障碍", "AI落地", "社会价值"]
-image: "covers/ai-competitions-2026.svg"
+description: >-
+  11 月初，多方联合的助老项目向江西遂川捐赠 51 台 AI 助听设备；工信部等六部门此前公布 62 个数字适老助残典型案例。本文从这两批素材里拆出 AI
+  开发者可落地的适老选题清单；案例细节以官方与权威媒体原文为准。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 适老化
+  - 公益
+  - 无障碍
+  - AI落地
+  - 社会价值
+image: covers/ai-competitions-2026.svg
 cover:
-  image: "covers/ai-competitions-2026.svg"
-  alt: "老吾老以及人之老"
+  image: covers/ai-competitions-2026.svg
+  alt: 老吾老以及人之老
   hidden: false
+translations:
+  ja-JP:
+    title: 51台のAI補聴器が高齢者地域に導入された後：62件のデジタル高齢者対応事例におけるテーマ選定の方向性
+    description: >-
+      11月上旬、多機関連携の高齢者支援プロジェクトが江西省遂川県に51台のAI補聴器を寄贈。工業情報化省など6部門が以前に62件のデジタル適老化・障害者支援の典型的な事例を公表した。本記事ではこれら2つの素材から、AI開発者が実践可能な高齢者向けテーマの一覧を抽出。事例の詳細は公式発表および権威あるメディアの原文に準じる。
+  en-US:
+    title: >-
+      After 51 AI Hearing Aids Were Introduced to Elderly-Dense Areas: Topic
+      Directions from 62 Digital Age-Friendly Cases
+    description: >-
+      Early November, the multi-party elderly assistance project donated 51 sets
+      of AI hearing aids to Suichuan, Jiangxi; the Ministry of Industry and
+      Information Technology (MIIT) and five other departments previously
+      released 62 typical cases of digital accessibility for the elderly and
+      disabled. This article compiles a list of actionable elderly-friendly
+      project topics for AI developers from these two sets of materials; details
+      of the cases are subject to the original texts from official sources and
+      authoritative media.
+  ko-KR:
+    title: '51대 AI 보청기가 노인 구역에 도착한 후: 62개의 디지털 노인 친화 사례의 주제 선정 방향'
+    description: >-
+      11월 초, 다자간联合의 노인 지원 프로젝트가 강서성 수천시에 51대의 AI 보청기 장비를 기증했으며, 산업정보화부 등 6개 부서는
+      이전에 62개의 디지털 노인·장애인 지원 모범 사례를 발표한 바 있다. 본문은 이 두 차례의 소재에서 AI 개발자가 실제로 적용할 수
+      있는 노인 지원 주제 리스트를 추출했으며, 사례 세부 내용은 공식 및 권위 있는 매체의 원문을 기준으로 한다.
+  en-GB:
+    title: >-
+      After 51 AI Hearing Aids Were Introduced to Elderly-Dense Areas: Topic
+      Directions from 62 Digital Age-Friendly Cases
+    description: >-
+      Early November, the multi-party elderly assistance project donated 51 sets
+      of AI hearing aids to Suichuan, Jiangxi; the Ministry of Industry and
+      Information Technology (MIIT) and five other departments previously
+      released 62 typical cases of digital accessibility for the elderly and
+      disabled. This article compiles a list of actionable elderly-friendly
+      project topics for AI developers from these two sets of materials; details
+      of the cases are subject to the original texts from official sources and
+      authoritative media.
 ---
 
 ## 一、一条新闻里的协作拼图

@@ -1,11 +1,37 @@
 ---
-title: "算清 GPU 代金券的真实折扣"
-date: "2026-12-17T08:10:00+08:00"
-categories: ["cloud-deals"]
-tags: ["GPU", "算力优惠", "成本"]
-description: "用掉更多券未必能少付现金。把训练、空闲和存储分开算，看看改排期能省多少钱。"
-image: "/images/sky-cover-6.webp"
+title: 算清 GPU 代金券的真实折扣
+date: '2026-12-17T08:10:00+08:00'
+categories:
+  - cloud-deals
+tags:
+  - GPU
+  - 算力优惠
+  - 成本
+description: 用掉更多券未必能少付现金。把训练、空闲和存储分开算，看看改排期能省多少钱。
+image: /images/sky-cover-6.webp
 draft: false
+translations:
+  en-US:
+    title: Calculate the Real Discount of GPU Vouchers
+    description: >-
+      Using more vouchers doesn't necessarily mean you pay less cash. Separate
+      the costs for training, idle time, and storage to see how much you can
+      save by rescheduling.
+  ja-JP:
+    title: GPUクーポンの実際の割引額を正確に計算する
+    description: >-
+      より多くのクーポンを使用しても、必ずしも現金の支払いが減るとは限りません。トレーニング、アイドル時間、ストレージのコストを分けて計算し、スケジュール変更でどれだけ節約できるか確認しましょう。
+  ko-KR:
+    title: GPU 쿠폰의 실제 할인율을 정확히 계산하기
+    description: >-
+      더 많은 쿠폰을 사용해도 반드시 현금 지출이 줄어드는 것은 아닙니다. 학습, 유휴, 스토리지 비용을 나눠 계산해 일정을 변경하면
+      얼마나 절약할 수 있는지 확인해 보세요.
+  en-GB:
+    title: Calculate the Real Discount of GPU Vouchers
+    description: >-
+      Using more vouchers doesn't necessarily mean you pay less cash. Separate
+      the costs for training, idle time, and storage to see how much you can
+      save by rescheduling.
 ---
 
 训练跑完，你去吃了顿饭，回来才释放实例。月底对账，多开的三个小时全被代金券抵掉了。下次及时释放，能少付多少钱？在下面这张账单里，答案是零。把一次训练往前挪，倒能少付三十二元。

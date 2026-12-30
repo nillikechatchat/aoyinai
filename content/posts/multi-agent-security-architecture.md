@@ -1,11 +1,44 @@
 ---
-title: "多智能体安全架构：权限隔离、工具管控与数据治理"
-date: 2026-08-17T10:00:00+08:00
+title: 多智能体安全架构：权限隔离、工具管控与数据治理
+date: 2026-08-17T02:00:00.000Z
 draft: false
-description: "Agent 失控不是危言耸听。从权限模型、工具调用管控、数据分级三个维度，构建多智能体系统的纵深安全防线。"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "安全", "权限", "Agent", "数据治理"]
-image: "covers/t-agent.svg"
+description: Agent 失控不是危言耸听。从权限模型、工具调用管控、数据分级三个维度，构建多智能体系统的纵深安全防线。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - 安全
+  - 权限
+  - Agent
+  - 数据治理
+image: covers/t-agent.svg
+translations:
+  en-US:
+    title: >-
+      Multi-Agent Security Architecture: Permission Isolation, Tool Control, and
+      Data Governance
+    description: >-
+      Agent loss of control is not alarmist. Build an in-depth security defense
+      for multi-agent systems from three dimensions: permission models, tool
+      call control, and data classification.
+  ja-JP:
+    title: マルチエージェントセキュリティアーキテクチャ：権限分離、ツール管理、データガバナンス
+    description: >-
+      エージェントの制御不能は誇張ではありません。権限モデル、ツール呼び出し管理、データ分類の3つの側面から、マルチエージェントシステムの多層的なセキュリティ防御を構築します。
+  ko-KR:
+    title: '다중 에이전트 보안 아키텍처: 권한 분리, 도구 관리, 데이터 거버넌스'
+    description: >-
+      에이전트의 통제 상실은 과장된 이야기가 아닙니다. 권한 모델, 도구 호출 관리, 데이터 분류의 3가지 차원에서 다중 에이전트 시스템의
+      심층적인 보안 방어선을 구축합니다.
+  en-GB:
+    title: >-
+      Multi-Agent Security Architecture: Permission Isolation, Tool Control, and
+      Data Governance
+    description: >-
+      Agent loss of control is not alarmist. Build an in-depth security defense
+      for multi-agent systems from three dimensions: permission models, tool
+      call control, and data classification.
 ---
 
 ## Agent 失控是概率问题，不是科幻问题

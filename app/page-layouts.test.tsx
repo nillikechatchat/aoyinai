@@ -18,6 +18,8 @@ describe('页面布局一致性', () => {
 
     expect(html).toContain('hexagram-scene')
     expect(html).toContain('风山渐')
+    expect(html).toContain('lang="en-US"')
+    expect(html).toContain('language-switcher')
   })
 
   it('搜索、标签和归档页面使用稳定的纸张内容层', () => {

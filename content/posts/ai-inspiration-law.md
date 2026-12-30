@@ -1,11 +1,42 @@
 ---
-title: "AI + 法律：智能法律服务的边界与可能"
-date: 2026-07-11T20:30:00+08:00
+title: AI + 法律：智能法律服务的边界与可能
+date: 2026-07-11T12:30:00.000Z
 draft: false
-description: "AI 在法律领域的应用正在从信息检索扩展到合同审查、风险评估、法律咨询。本文分析 AI 法律服务的技术可行性、伦理边界和商业模式。"
-categories: ["inspiration"]
-tags: ["灵感", "法律", "AI", "合同审查", "法律科技", "合规"]
-image: "covers/ai-competitions-2026.svg"
+description: AI 在法律领域的应用正在从信息检索扩展到合同审查、风险评估、法律咨询。本文分析 AI 法律服务的技术可行性、伦理边界和商业模式。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 法律
+  - AI
+  - 合同审查
+  - 法律科技
+  - 合规
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: 'AI + Law: The Boundaries and Possibilities of Intelligent Legal Services'
+    description: >-
+      AI applications in the legal field are expanding from information
+      retrieval to contract review, risk assessment, and legal consultation.
+      This article analyzes the technical feasibility, ethical boundaries, and
+      business models of AI legal services.
+  ja-JP:
+    title: AI＋法律：スマート法律サービスの境界と可能性
+    description: >-
+      法律分野におけるAIの応用は、情報検索から契約審査、リスク評価、法律相談へと拡大している。本記事では、AI法律サービスの技術的実現可能性、倫理的的境界、ビジネスモデルを分析する。
+  ko-KR:
+    title: 'AI + 법률: 지능형 법률 서비스의 경계와 가능성'
+    description: >-
+      법률 분야에서의 AI 적용은 정보 검색에서 계약 검토, 위험 평가, 법률 상담으로 확대되고 있다. 본 글에서는 AI 법률 서비스의
+      기술적 타당성, 윤리적 경계, 비즈니스 모델을 분석한다.
+  en-GB:
+    title: 'AI + Law: The Boundaries and Possibilities of Intelligent Legal Services'
+    description: >-
+      AI applications in the legal field are expanding from information
+      retrieval to contract review, risk assessment, and legal consultation.
+      This article analyzes the technical feasibility, ethical boundaries, and
+      business models of AI legal services.
 ---
 
 ## 引言

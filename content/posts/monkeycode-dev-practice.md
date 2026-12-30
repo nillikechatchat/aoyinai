@@ -1,11 +1,50 @@
 ---
-title: "用 Monkeycode 开发 AI 博客：从零到上线的完整实践"
-date: 2026-07-11T13:00:00+08:00
+title: 用 Monkeycode 开发 AI 博客：从零到上线的完整实践
+date: 2026-07-11T05:00:00.000Z
 draft: false
-description: "记录使用 Monkeycode AI 智能开发平台构建「敖胤AI」博客的完整流程：需求对话 → 代码生成 → GitHub 提交 → Vercel 自动部署 → Cloudflare CDN 加速。"
-categories: ["tutorials"]
-tags: ["教程", "Monkeycode", "Vercel", "GitHub", "Cloudflare", "DevOps", "实践"]
-image: "covers/llm-basics.svg"
+description: >-
+  记录使用 Monkeycode AI 智能开发平台构建「敖胤AI」博客的完整流程：需求对话 → 代码生成 → GitHub 提交 → Vercel 自动部署
+  → Cloudflare CDN 加速。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - Monkeycode
+  - Vercel
+  - GitHub
+  - Cloudflare
+  - DevOps
+  - 实践
+image: covers/llm-basics.svg
+translations:
+  en-US:
+    title: >-
+      Build an AI Blog with Monkeycode: Complete End-to-End Practice from
+      Scratch to Launch
+    description: >-
+      Full record of building the 「敖胤AI」 blog using the Monkeycode AI
+      intelligent development platform: requirement discussion → code generation
+      → GitHub commit → Vercel automatic deployment → Cloudflare CDN
+      acceleration.
+  ja-JP:
+    title: MonkeycodeでAIブログを開発：ゼロから本番リリースまでの完全実践
+    description: >-
+      Monkeycode AIインテリジェント開発プラットフォームを使用して「敖胤AI」ブログを構築する全プロセスを記録：要件議論 → コード生成 →
+      GitHubコミット → Vercel自動デプロイ → Cloudflare CDN高速化
+  ko-KR:
+    title: 'Monkeycode로 AI 블로그 개발: 제로부터 런칭까지의 완전한 실습'
+    description: >-
+      Monkeycode AI 지능형 개발 플랫폼을 사용해 「敖胤AI」 블로그를 구축하는 전체 프로세스 기록: 요구사항 논의 → 코드 생성
+      → GitHub 커밋 → Vercel 자동 배포 → Cloudflare CDN 가속
+  en-GB:
+    title: >-
+      Build an AI Blog with Monkeycode: Complete End-to-End Practice from
+      Scratch to Launch
+    description: >-
+      Full record of building the 「敖胤AI」 blog using the Monkeycode AI
+      intelligent development platform: requirement discussion → code generation
+      → GitHub commit → Vercel automatic deployment → Cloudflare CDN
+      acceleration.
 ---
 
 ## 为什么写这篇文章

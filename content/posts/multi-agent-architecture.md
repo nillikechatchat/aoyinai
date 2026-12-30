@@ -1,11 +1,46 @@
 ---
-title: "多智能体协作架构：从编排到自组织的演进"
-date: 2026-07-11T20:00:00+08:00
+title: 多智能体协作架构：从编排到自组织的演进
+date: 2026-07-11T12:00:00.000Z
 draft: false
-description: "系统分析多智能体协作的三种架构模式：中心化编排、去中心化协作、自组织系统，以及各自的适用场景、技术挑战和工程实践。"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "AutoGen", "CrewAI", "协作", "架构"]
-image: "covers/t-agent-architecture.svg"
+description: 系统分析多智能体协作的三种架构模式：中心化编排、去中心化协作、自组织系统，以及各自的适用场景、技术挑战和工程实践。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - AutoGen
+  - CrewAI
+  - 协作
+  - 架构
+image: covers/t-agent-architecture.svg
+translations:
+  en-US:
+    title: >-
+      Multi-Agent Collaborative Architecture: Evolution from Orchestration to
+      Self-Organization
+    description: >-
+      Systematic analysis of three multi-agent collaborative architecture modes:
+      centralized orchestration, decentralized collaboration, and
+      self-organizing systems, along with their respective applicable scenarios,
+      technical challenges, and engineering practices.
+  ja-JP:
+    title: マルチエージェント協調アーキテクチャ：オーケストレーションから自己組織化への進化
+    description: >-
+      マルチエージェント協調における3つのアーキテクチャパターン（集中型オーケストレーション、非集中型協調、自己組織化システム）と、それぞれの適用シナリオ、技術的課題、エンジニアリング実践について系统的に分析します。
+  ko-KR:
+    title: '다중 에이전트 협업 아키텍처: 오케스트레이션에서 자기 조직화로의 진화'
+    description: >-
+      다중 에이전트 협업의 3가지 아키텍처 패턴(중앙 집중식 오케스트레이션, 탈중앙화 협업, 자기 조직화 시스템)과 각각의 적용 시나리오,
+      기술적 과제, 엔지니어링 실천에 대한 체계적 분석입니다.
+  en-GB:
+    title: >-
+      Multi-Agent Collaborative Architecture: Evolution from Orchestration to
+      Self-Organization
+    description: >-
+      Systematic analysis of three multi-agent collaborative architecture modes:
+      centralized orchestration, decentralized collaboration, and
+      self-organizing systems, along with their respective applicable scenarios,
+      technical challenges, and engineering practices.
 ---
 
 ## 引言

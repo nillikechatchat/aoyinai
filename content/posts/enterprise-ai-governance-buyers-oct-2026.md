@@ -1,15 +1,51 @@
 ---
-title: "企业买 AI 先问权限留痕回滚：参数榜解决不了生产事故"
-date: 2026-10-28T11:00:00+08:00
+title: 企业买 AI 先问权限留痕回滚：参数榜解决不了生产事故
+date: 2026-10-28T03:00:00.000Z
 draft: false
-description: "面向采购、IT 与业务负责人的企业 AI 治理手册：试用陷阱、权限、日志、回滚、供应商锁定、合规标识与验收指标。不转述具体价格与榜单，一律指向官方公告。"
-categories: ["market"]
-tags: ["企业采购", "治理", "合规", "Agent", "验收"]
-image: "covers/market-2026.svg"
+description: 面向采购、IT 与业务负责人的企业 AI 治理手册：试用陷阱、权限、日志、回滚、供应商锁定、合规标识与验收指标。不转述具体价格与榜单，一律指向官方公告。
+categories:
+  - market
+tags:
+  - 企业采购
+  - 治理
+  - 合规
+  - Agent
+  - 验收
+image: covers/market-2026.svg
 cover:
-  image: "covers/market-2026.svg"
-  alt: "先胜而后求战"
+  image: covers/market-2026.svg
+  alt: 先胜而后求战
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Enterprises Purchasing AI Should First Verify Permissions, Audit Trails,
+      and Rollback Capabilities: Parameter Rankings Cannot Resolve Production
+      Incidents
+    description: >-
+      Enterprise AI Governance Handbook for Procurement, IT, and Business
+      Leaders: Covers trial traps, permissions, logs, rollback, vendor lock-in,
+      compliance labels, and acceptance metrics. No specific prices or rankings
+      are quoted; all references point to official announcements.
+  ja-JP:
+    title: 企業がAIを導入する際はまず権限・追跡記録・ロールバック機能を確認すべき：パラメータランキングでは本番障害を解決できない
+    description: >-
+      調達、IT、事業担当者向け企業AIガバナンスハンドブック：トライアルの落とし穴、権限、ログ、ロールバック、ベンダーロックイン、コンプライアンスラベル、受入基準を網羅。具体的な価格やランキングは引用せず、すべて公式発表を参照する。
+  ko-KR:
+    title: '기업이 AI를 도입할 때는 먼저 권한, 추적 이력, 롤백 기능을 확인하세요: 파라미터 랭킹으로는 운영 장애를 해결할 수 없습니다'
+    description: >-
+      조달, IT, 사업 책임자 대상 기업 AI 거버넌스 핸드북: 체험판 함정, 권한, 로그, 롤백, 벤더 종속, 규정 준수 라벨, 수용
+      기준을 다룹니다. 구체적인 가격이나 랭킹은 인용하지 않으며, 모든 내용은 공식 발표를 따릅니다.
+  en-GB:
+    title: >-
+      Enterprises Purchasing AI Should First Verify Permissions, Audit Trails,
+      and Rollback Capabilities: Parameter Rankings Cannot Resolve Production
+      Incidents
+    description: >-
+      Enterprise AI Governance Handbook for Procurement, IT, and Business
+      Leaders: Covers trial traps, permissions, logs, rollback, vendor lock-in,
+      compliance labels, and acceptance metrics. No specific prices or rankings
+      are quoted; all references point to official announcements.
 ---
 
 ![先胜而后求战](/images/illu-market.png)

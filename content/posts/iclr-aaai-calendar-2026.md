@@ -1,15 +1,47 @@
 ---
-title: "2026 秋冬顶会日历：ICLR / AAAI / ACL 怎么排期"
-date: 2026-10-10T10:00:00+08:00
+title: 2026 秋冬顶会日历：ICLR / AAAI / ACL 怎么排期
+date: 2026-10-10T02:00:00.000Z
 draft: false
-description: "投稿是项目管理。本文把 2026 秋冬三条主线的截止日期、复现材料和常见撞车，排成一张可执行的日历，并给出两档投入策略。"
-categories: ["events"]
-tags: ["ICLR", "AAAI", "ACL"]
-image: "covers/ai-competition.svg"
+description: 投稿是项目管理。本文把 2026 秋冬三条主线的截止日期、复现材料和常见撞车，排成一张可执行的日历，并给出两档投入策略。
+categories:
+  - events
+tags:
+  - ICLR
+  - AAAI
+  - ACL
+image: covers/ai-competition.svg
 cover:
-  image: "covers/ai-competition.svg"
-  alt: "赛场历练，以赛代练"
+  image: covers/ai-competition.svg
+  alt: 赛场历练，以赛代练
   hidden: false
+translations:
+  en-US:
+    title: >-
+      2026 Fall/Winter Top Conference Calendar: ICLR / AAAI / ACL Scheduling
+      Guide
+    description: >-
+      Submissions are a form of project management. This article compiles the
+      submission deadlines, reproduction materials, and common scheduling
+      conflicts of the three major 2026 fall/winter conferences into an
+      actionable calendar, and offers two tiers of investment strategies.
+  ja-JP:
+    title: 2026年秋冬 トップカンファレンスカレンダー：ICLR / AAAI / ACL スケジュールガイド
+    description: >-
+      投稿はプロジェクト管理の一種です。本記事では2026年秋冬の主要3カンファレンスの提出締切、再現用資料、よくあるスケジュールの重複を実行可能なカレンダーにまとめ、2つの投入戦略を提示します。
+  ko-KR:
+    title: '2026년 가을·겨울 최고 학회 캘린더: ICLR / AAAI / ACL 일정 가이드'
+    description: >-
+      투고는 프로젝트 관리입니다. 본 글에서는 2026년 가을·겨울 3대 주요 학회의 투고 마감일, 재현 자료, 흔한 일정 충돌을 실행
+      가능한 캘린더로 정리하고 두 가지 투입 전략을 제시합니다.
+  en-GB:
+    title: >-
+      2026 Fall/Winter Top Conference Calendar: ICLR / AAAI / ACL Scheduling
+      Guide
+    description: >-
+      Submissions are a form of project management. This article compiles the
+      submission deadlines, reproduction materials, and common scheduling
+      conflicts of the three major 2026 fall/winter conferences into an
+      actionable calendar, and offers two tiers of investment strategies.
 ---
 
 ## 一、先把时间当成稀缺资源

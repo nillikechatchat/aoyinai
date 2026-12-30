@@ -1,11 +1,45 @@
 ---
-title: "RAG 系统优化实战：从召回偏低到答案可用的七个关键调整"
-date: 2026-08-12T10:00:00+08:00
+title: RAG 系统优化实战：从召回偏低到答案可用的七个关键调整
+date: 2026-08-12T02:00:00.000Z
 draft: false
-description: "基于社区最新复盘，梳理 RAG 项目中召回率低、答案跑偏、上下文溢出等高频问题的成因与调优路径。"
-categories: ["tutorials"]
-tags: ["RAG", "向量数据库", "检索优化", "Prompt", "教程"]
-image: "covers/rag-system.svg"
+description: 基于社区最新复盘，梳理 RAG 项目中召回率低、答案跑偏、上下文溢出等高频问题的成因与调优路径。
+categories:
+  - tutorials
+tags:
+  - RAG
+  - 向量数据库
+  - 检索优化
+  - Prompt
+  - 教程
+image: covers/rag-system.svg
+translations:
+  en-US:
+    title: >-
+      RAG System Optimization in Practice: 7 Key Adjustments from Low Recall to
+      Usable Answers
+    description: >-
+      Based on the latest community post-mortems, this article breaks down the
+      root causes of high-frequency issues in RAG projects—including low recall
+      rate, off-track answers, and context overflow—and outlines corresponding
+      optimization paths.
+  ja-JP:
+    title: RAGシステム最適化実践：低リコールから実用的な回答が得られるまでの7つの重要な調整
+    description: >-
+      最新のコミュニティの事後分析に基づき、RAGプロジェクトにおける低リコール率、回答の誤り、コンテキストオーバーフローなどの頻発問題の原因と最適化の道筋を整理します。
+  ko-KR:
+    title: 'RAG 시스템 최적화 실전: 낮은 리콜에서 사용 가능한 답변을 얻기 위한 7가지 핵심 조정'
+    description: >-
+      커뮤니티 최신 사후 분석을 기반으로 RAG 프로젝트에서 빈번히 발생하는 낮은 리콜률, 답변 비적합, 컨텍스트 오버플로 등의 원인과
+      튜닝 방향을 정리했습니다.
+  en-GB:
+    title: >-
+      RAG System Optimization in Practice: 7 Key Adjustments from Low Recall to
+      Usable Answers
+    description: >-
+      Based on the latest community post-mortems, this article breaks down the
+      root causes of high-frequency issues in RAG projects—including low recall
+      rate, off-track answers, and context overflow—and outlines corresponding
+      optimization paths.
 ---
 
 ## 问题往往不在模型

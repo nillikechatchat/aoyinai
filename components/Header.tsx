@@ -4,32 +4,27 @@ import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { Feather, Menu, PenLine, X, Search, Rss } from 'lucide-react'
 import { usePathname } from 'next/navigation'
-import { categoryMeta } from '@/lib/categories'
 import { siteConfig } from '@/lib/site'
+import { useI18n } from '@/lib/i18n/provider'
+import { getCategoryMeta } from '@/lib/categories'
+import { LanguageSwitcher } from './LanguageSwitcher'
 
-const mainNav = [
-  { href: '/', label: '首页' }, { href: '/explore', label: '探索' }, { href: '/blog', label: '文章' },
-  { href: '/stats', label: '赛事统计' }, { href: '/archives', label: '归档' }, { href: '/tags', label: '标签' }, { href: '/about', label: '关于' },
-]
-const subNav = Object.entries(categoryMeta).map(([slug, { label }]) => ({
-  href: `/categories/${slug}`, label,
-}))
+const draftKey = 'hongjian:sky-note:v1'
 
 function Brand() {
+  const { t } = useI18n()
   return (
     <>
       <Feather aria-hidden="true" />
-      <span><b>{siteConfig.name}</b><small>记录 · 思考 · 创造</small></span>
+      <span><b>{siteConfig.name}</b><small>{t('siteTagline')}</small></span>
     </>
   )
 }
 
-const draftKey = 'hongjian:sky-note:v1'
-const privacy = '仅保存于本浏览器，不会发布。'
-
 function SkyHeader() {
+  const { t } = useI18n()
   const [open, setOpen] = useState(false)
-  const [message, setMessage] = useState(privacy)
+  const [message, setMessage] = useState(() => t('privacyLocal'))
   const toggle = useRef<HTMLButtonElement>(null)
   const firstLink = useRef<HTMLAnchorElement>(null)
   const dialog = useRef<HTMLDialogElement>(null)
@@ -39,14 +34,18 @@ function SkyHeader() {
     if (open) firstLink.current?.focus()
   }, [open])
 
+  useEffect(() => {
+    setMessage(note.current?.value ? t('noteSaved') : t('privacyLocal'))
+  }, [t])
+
   function openNote() {
     setOpen(false)
     if (!note.current) return
     try {
       note.current.value = localStorage.getItem(draftKey) ?? ''
-      setMessage(privacy)
+      setMessage(note.current.value ? t('noteSaved') : t('privacyLocal'))
     } catch {
-      setMessage('无法读取本机草稿，请检查浏览器存储权限。')
+      setMessage(t('noteReadError'))
     }
     dialog.current?.showModal()
     note.current.focus()
@@ -56,9 +55,9 @@ function SkyHeader() {
     if (!note.current) return
     try {
       localStorage.setItem(draftKey, note.current.value)
-      setMessage('草稿已保存。' + privacy)
+      setMessage(t('noteSaved') + ' ' + t('privacyLocal'))
     } catch {
-      setMessage('保存失败，请先复制文字，再检查浏览器存储空间和权限。')
+      setMessage(t('noteReadError'))
     }
   }
 
@@ -79,29 +78,30 @@ function SkyHeader() {
       <Link className="sky-brand" href="/" onClick={() => setOpen(false)}>
         <Brand />
       </Link>
-      <nav id="sky-nav" className="sky-nav" aria-label="主导航" onClick={() => setOpen(false)}>
-        <Link href="/" aria-current="page" ref={firstLink}>首页</Link>
-        <Link href="/blog">文章</Link>
-        <Link href="/explore">分类</Link>
-        <Link href="/about">关于</Link>
-        <Link href="/search">搜索</Link>
+      <nav id="sky-nav" className="sky-nav" aria-label={t('footerNav')} onClick={() => setOpen(false)}>
+        <Link href="/" aria-current="page" ref={firstLink}>{t('home')}</Link>
+        <Link href="/blog">{t('articles')}</Link>
+        <Link href="/explore">{t('explore')}</Link>
+        <Link href="/about">{t('about')}</Link>
+        <Link href="/search">{t('search')}</Link>
       </nav>
-      <button type="button" className="sky-note" aria-label="写下此刻" aria-haspopup="dialog" onClick={openNote}>
-        <PenLine aria-hidden="true" size={16} /><span>写下此刻</span>
+      <div className="site-language-slot"><LanguageSwitcher /></div>
+      <button type="button" className="sky-note" aria-label={t('writeNote')} aria-haspopup="dialog" onClick={openNote}>
+        <PenLine aria-hidden="true" size={16} /><span>{t('writeNote')}</span>
       </button>
       <button type="button" className="sky-menu-toggle" ref={toggle} aria-expanded={open}
-        aria-label={open ? '关闭导航菜单' : '打开导航菜单'} aria-controls="sky-nav" onClick={() => setOpen(value => !value)}>
+        aria-label={open ? t('closeMenu') : t('openMenu')} aria-controls="sky-nav" onClick={() => setOpen(value => !value)}>
         {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
       </button>
       <dialog ref={dialog} className="sky-dialog" aria-labelledby="sky-note-title">
         <header>
-          <h2 id="sky-note-title">写下此刻</h2>
-          <button type="button" aria-label="关闭" onClick={() => dialog.current?.close()}><X size={20} /></button>
+          <h2 id="sky-note-title">{t('noteTitle')}</h2>
+          <button type="button" aria-label={t('close')} onClick={() => dialog.current?.close()}><X size={20} /></button>
         </header>
-        <label htmlFor="sky-draft">此刻的想法</label>
-        <textarea id="sky-draft" ref={note} rows={6} aria-describedby="sky-note-status" onChange={() => setMessage(privacy)} />
+        <label htmlFor="sky-draft">{t('noteTitle')}</label>
+        <textarea id="sky-draft" ref={note} rows={6} aria-describedby="sky-note-status" onChange={() => setMessage(t('privacyLocal'))} />
         <p role="status" id="sky-note-status">{message}</p>
-        <button type="button" className="sky-button" onClick={saveNote}>保存到本机</button>
+        <button type="button" className="sky-button" onClick={saveNote}>{t('saveDraft')}</button>
       </dialog>
     </header>
   )
@@ -113,10 +113,21 @@ export function Header() {
 }
 
 function InnerHeader({ pathname }: { pathname: string }) {
+  const { locale, t } = useI18n()
   const [open, setOpen] = useState<'columns' | 'mobile' | null>(null)
   const nav = useRef<HTMLElement>(null)
   const mobileToggle = useRef<HTMLButtonElement>(null)
   const columnsToggle = useRef<HTMLButtonElement>(null)
+  const navItems = [
+    { href: '/', label: t('home') },
+    { href: '/explore', label: t('explore') },
+    { href: '/blog', label: t('articles') },
+    { href: '/stats', label: t('stats') },
+    { href: '/archives', label: t('archives') },
+    { href: '/tags', label: t('tags') },
+    { href: '/about', label: t('about') },
+  ]
+  const categorySlugs = ['tutorials', 'market', 'majors', 'events', 'hackathons', 'cloud-deals', 't-agent', 'inspiration']
 
   useEffect(() => {
     if (!open) return
@@ -124,6 +135,7 @@ function InnerHeader({ pathname }: { pathname: string }) {
 
     function closeOutside(event: Event) {
       const target = event.target
+      if (target instanceof Element && target.closest('.language-switcher')) return
       if (target instanceof Node && !nav.current?.contains(target) && !mobileToggle.current?.contains(target)) {
         setOpen(null)
       }
@@ -149,8 +161,8 @@ function InnerHeader({ pathname }: { pathname: string }) {
     }}>
       <div className="site-header-inner">
         <Link href="/" className="site-brand sky-brand"><Brand /></Link>
-        <nav ref={nav} id="site-nav" className="site-nav" aria-label="主导航" data-mobile-open={open === 'mobile'}>
-          {mainNav.map(({ href, label }) => (
+        <nav ref={nav} id="site-nav" className="site-nav" aria-label={t('footerNav')} data-mobile-open={open === 'mobile'}>
+          {navItems.map(({ href, label }) => (
             <Link key={href} href={href} className="site-nav-link" onClick={() => setOpen(null)}
               aria-current={pathname === href ? 'page' : pathname?.startsWith(`${href}/`) ? 'location' : undefined}>
               {label}
@@ -162,24 +174,27 @@ function InnerHeader({ pathname }: { pathname: string }) {
             <button ref={columnsToggle} type="button" className="site-nav-link site-nav-menu"
               data-current={pathname?.startsWith('/categories/')} aria-expanded={open === 'columns'}
               aria-controls="site-columns" onClick={() => setOpen(open === 'columns' ? null : 'columns')}>
-              栏目<span aria-hidden="true" />
+              {t('columns')}<span aria-hidden="true" />
             </button>
-            <span className="site-columns-title">栏目</span>
+            <span className="site-columns-title">{t('columns')}</span>
             <div id="site-columns" className="site-nav-dropdown">
-              {subNav.map(({ href, label }) => (
-                <Link key={href} href={href} className="site-nav-dropdown-link" onClick={() => setOpen(null)}
-                  aria-current={pathname === href ? 'page' : undefined}>{label}</Link>
+              {categorySlugs.map(slug => (
+                <Link key={slug} href={`/categories/${slug}`} className="site-nav-dropdown-link" onClick={() => setOpen(null)}
+                  aria-current={pathname === `/categories/${slug}` ? 'page' : undefined}>
+                  {getCategoryMeta(slug, locale).label}
+                </Link>
               ))}
             </div>
           </div>
         </nav>
         <div className="site-header-actions">
-          <Link href="/search" aria-label="搜索文章" className="site-icon-button" aria-current={pathname === '/search' ? 'page' : undefined}>
+          <LanguageSwitcher />
+          <Link href="/search" aria-label={t('searchArticles')} className="site-icon-button" aria-current={pathname === '/search' ? 'page' : undefined}>
             <Search aria-hidden="true" size={19} />
           </Link>
-          <a href="/rss.xml" aria-label="RSS 订阅" className="site-icon-button"><Rss aria-hidden="true" size={18} /></a>
+          <a href="/rss.xml" aria-label={t('rssSubscribe')} className="site-icon-button"><Rss aria-hidden="true" size={18} /></a>
           <button ref={mobileToggle} type="button" className="site-icon-button site-menu-toggle" aria-controls="site-nav"
-            aria-label={open === 'mobile' ? '关闭导航菜单' : '打开导航菜单'} aria-expanded={open === 'mobile'}
+            aria-label={open === 'mobile' ? t('closeMenu') : t('openMenu')} aria-expanded={open === 'mobile'}
             onClick={() => setOpen(open === 'mobile' ? null : 'mobile')}>
             {open === 'mobile' ? <X aria-hidden="true" size={21} /> : <Menu aria-hidden="true" size={21} />}
           </button>

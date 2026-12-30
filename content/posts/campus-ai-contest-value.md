@@ -1,15 +1,47 @@
 ---
-title: "高校 AI 挑战赛含金量对照：哪些该去，哪些该婉拒"
-date: 2026-10-09T10:00:00+08:00
+title: 高校 AI 挑战赛含金量对照：哪些该去，哪些该婉拒
+date: 2026-10-09T02:00:00.000Z
 draft: false
-description: "赛多、证书多、简历位有限。本文按题目来源、数据是否真实、评委构成和成果形态，给高校 AI 赛事做一张含金量对照，帮你决定这学期去几场。"
-categories: ["events"]
-tags: ["高校竞赛", "含金量", "参赛"]
-image: "covers/ai-competition.svg"
+description: 赛多、证书多、简历位有限。本文按题目来源、数据是否真实、评委构成和成果形态，给高校 AI 赛事做一张含金量对照，帮你决定这学期去几场。
+categories:
+  - events
+tags:
+  - 高校竞赛
+  - 含金量
+  - 参赛
+image: covers/ai-competition.svg
 cover:
-  image: "covers/ai-competition.svg"
-  alt: "赛场历练，以赛代练"
+  image: covers/ai-competition.svg
+  alt: 赛场历练，以赛代练
   hidden: false
+translations:
+  en-US:
+    title: >-
+      University AI Challenge Prestige Comparison: Which to Attend, Which to
+      Politely Decline
+    description: >-
+      With numerous competitions and certificates available but limited resume
+      space, this article ranks university AI events by problem source, data
+      authenticity, judge composition, and output format to help you decide how
+      many to join this semester.
+  ja-JP:
+    title: 大学AIコンテストの価値比較：参加すべき大会と辞退すべき大会
+    description: >-
+      コンテスト数や取得できる認定証は多いものの、履歴書に記載できる欄は限られている。本記事では、問題の出典元、データの真实性、審査員の構成、成果の形態という4つの観点から大学AIコンテストの価値を比較し、今学期参加する大会の数を決める参考にしていただけます。
+  ko-KR:
+    title: '대학 AI 챌린지 가치 비교: 참가해야 할 대회와 정중히 거절해야 할 대회'
+    description: >-
+      대회와 자격증은 많지만 이력서에 기재할 공간은 제한되어 있다. 본 글에서는 문제 출처, 데이터 진실성, 심사위원 구성, 성과 형태를
+      기준으로 대학 AI 대회의 가치를 비교해 이번 학기에 참가할 대회 수를 정하는 데 도움을 준다.
+  en-GB:
+    title: >-
+      University AI Challenge Prestige Comparison: Which to Attend, Which to
+      Politely Decline
+    description: >-
+      With numerous competitions and certificates available but limited resume
+      space, this article ranks university AI events by problem source, data
+      authenticity, judge composition, and output format to help you decide how
+      many to join this semester.
 ---
 
 ## 一、证书堆不满一行简历

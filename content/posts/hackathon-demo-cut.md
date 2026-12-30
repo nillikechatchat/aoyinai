@@ -1,11 +1,36 @@
 ---
-title: "黑客松最后两小时怎么用"
-date: "2026-12-17T08:20:00+08:00"
-categories: ["hackathons"]
-tags: ["黑客松", "演示", "团队协作"]
-description: "最后两小时先排一遍故障场景。用一张器材交班单练习分工、切换备份和提交复查。"
-image: "/images/sky-cover-5.webp"
+title: 黑客松最后两小时怎么用
+date: '2026-12-17T08:20:00+08:00'
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 演示
+  - 团队协作
+description: 最后两小时先排一遍故障场景。用一张器材交班单练习分工、切换备份和提交复查。
+image: /images/sky-cover-5.webp
 draft: false
+translations:
+  en-US:
+    title: How to Use the Last Two Hours of a Hackathon
+    description: >-
+      First run through all failure scenarios in the last two hours. Use an
+      equipment handover form to practice role assignment, switching to backups,
+      and submitting for review.
+  ja-JP:
+    title: ハッカソン最後の2時間の使い方
+    description: 最後の2時間はまず障害シナリオを一通り確認しましょう。機器引継ぎ書を使って役割分担、バックアップへの切り替え、復習への提出練習を行います。
+  ko-KR:
+    title: 해커톤 마지막 2시간 활용법
+    description: >-
+      마지막 2시간은 먼저 장애 시나리오를 한 번씩 점검하세요. 장비 인수인계서를 활용해 역할 분담, 백업 전환, 검토 제출 연습을
+      하세요.
+  en-GB:
+    title: How to Use the Last Two Hours of a Hackathon
+    description: >-
+      First run through all failure scenarios in the last two hours. Use an
+      equipment handover form to practice role assignment, switching to backups,
+      and submitting for review.
 ---
 
 离提交还剩两小时，队友想给器材交班工具加个语音入口。你把现有原型投到大屏，一行绿色的「已全部归还」跳了出来。可聊天记录里明明有一句「侧台那支还没找着」。这时值得花时间修的，是那个绿色的勾。

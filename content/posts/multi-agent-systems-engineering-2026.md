@@ -1,15 +1,54 @@
 ---
-title: "多智能体系统工程实践：契约、工具、沙箱与人机回路"
-date: 2026-10-15T10:00:00+08:00
+title: 多智能体系统工程实践：契约、工具、沙箱与人机回路
+date: 2026-10-15T02:00:00.000Z
 draft: false
-description: "多智能体最难的从来不是让模型更聪明，而是让它们可靠地交接。本文把 T-agent 的工程经验写成可执行的方法：判据、拓扑、交接契约、工具标准化、沙箱、可恢复性与人机回路，并附公开研究出处。"
-categories: ["t-agent"]
-tags: ["多智能体", "T-agent", "交接协议", "沙箱", "工程实践"]
-image: "covers/t-agent.svg"
+description: >-
+  多智能体最难的从来不是让模型更聪明，而是让它们可靠地交接。本文把 T-agent
+  的工程经验写成可执行的方法：判据、拓扑、交接契约、工具标准化、沙箱、可恢复性与人机回路，并附公开研究出处。
+categories:
+  - t-agent
+tags:
+  - 多智能体
+  - T-agent
+  - 交接协议
+  - 沙箱
+  - 工程实践
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "智能体协作，工具在环"
+  image: covers/t-agent.svg
+  alt: 智能体协作，工具在环
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Multi-Agent System Engineering Practice: Contracts, Tools, Sandboxes, and
+      Human-in-the-Loop
+    description: >-
+      The hardest part of multi-agent systems has never been making models
+      smarter, but ensuring they hand off reliably. This article distills
+      T-agent's engineering experience into actionable methods: criteria,
+      topology, handoff contracts, tool standardization, sandboxes,
+      recoverability, and human-in-the-loop, with references to public research.
+  ja-JP:
+    title: マルチエージェントシステム工学実践：契約、ツール、サンドボックス、ヒューマンインザループ
+    description: >-
+      マルチエージェントシステムにおいて最も難しいのは、モデルをより賢くすることではなく、それらが確実に引き継ぎを行うことである。本記事ではT-agentの工学経験を実行可能な方法にまとめる：判定基準、トポロジー、引き継ぎ契約、ツール標準化、サンドボックス、回復性、ヒューマンインザループ、および公開研究の引用を記載している。
+  ko-KR:
+    title: '다중 에이전트 시스템 공학 실습: 계약, 도구, 샌드박스, 휴먼인더루프'
+    description: >-
+      다중 에이전트 시스템에서 가장 어려운 것은 모델을 더 똑똑하게 만드는 것이 아니라, 이를 신뢰할 수 있게 인계하는 것이다. 본 문서는
+      T-agent의 공학 경험을 실행 가능한 방법으로 정리했다: 판단 기준, 토폴로지, 인계 계약, 도구 표준화, 샌드박스, 복구
+      가능성, 휴먼인더루프이며, 공개 연구 출처도 함께 제공한다.
+  en-GB:
+    title: >-
+      Multi-Agent System Engineering Practice: Contracts, Tools, Sandboxes, and
+      Human-in-the-Loop
+    description: >-
+      The hardest part of multi-agent systems has never been making models
+      smarter, but ensuring they hand off reliably. This article distills
+      T-agent's engineering experience into actionable methods: criteria,
+      topology, handoff contracts, tool standardization, sandboxes,
+      recoverability, and human-in-the-loop, with references to public research.
 ---
 
 ## 一、先把期望放低：多智能体解决什么问题，又不解决什么

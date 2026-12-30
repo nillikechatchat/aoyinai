@@ -1,15 +1,55 @@
 ---
-title: "多智能体先写交接契约：超时、摘要、沙箱和人机回路怎么钉死"
-date: 2026-10-28T16:00:00+08:00
+title: 多智能体先写交接契约：超时、摘要、沙箱和人机回路怎么钉死
+date: 2026-10-28T08:00:00.000Z
 draft: false
-description: "把多智能体从演示做成可运维系统：角色边界、交接契约、超时、上下文摘要、工具沙箱、轨迹观测与人工接管。引用公开论文与 Anthropic《Building Effective Agents》等公开文章；不编造框架星标数与排行。"
-categories: ["t-agent"]
-tags: ["多智能体", "T-agent", "交接契约", "可观测", "沙箱"]
-image: "covers/t-agent.svg"
+description: >-
+  把多智能体从演示做成可运维系统：角色边界、交接契约、超时、上下文摘要、工具沙箱、轨迹观测与人工接管。引用公开论文与 Anthropic《Building
+  Effective Agents》等公开文章；不编造框架星标数与排行。
+categories:
+  - t-agent
+tags:
+  - 多智能体
+  - T-agent
+  - 交接契约
+  - 可观测
+  - 沙箱
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "智能体协作，契约在先"
+  image: covers/t-agent.svg
+  alt: 智能体协作，契约在先
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Multi-Agent Handover Contracts First: How to Lock Down Timeouts,
+      Summaries, Sandboxes, and Human-in-the-Loop
+    description: >-
+      Transform multi-agent systems from demos into operable, maintainable
+      systems: role boundaries, handover contracts, timeouts, context summaries,
+      tool sandboxes, trajectory observation, and manual takeover. Cites public
+      papers and public articles including Anthropic's *Building Effective
+      Agents*; no fabricated framework star counts or rankings.
+  ja-JP:
+    title: マルチエージェントの最初に引き継ぎ契約を作成：タイムアウト、要約、サンドボックス、ヒューマンインザループをどのように確実に固定するか
+    description: >-
+      マルチエージェントをデモから運用可能なシステムに変換：ロールの境界、引き継ぎ契約、タイムアウト、コンテキスト要約、ツールサンドボックス、軌跡観測、手動による引き継ぎ。公開論文やAnthropicの『Building
+      Effective Agents』などの公開記事を引用；フレームワークのスター数やランキングは創作していません。
+  ko-KR:
+    title: '다중 에이전트의 이양 계약 우선 작성: 타임아웃, 요약, 샌드박스, 휴먼인더루프를 어떻게 확실히 고정하는가'
+    description: >-
+      다중 에이전트를 데모에서 운영 가능한 시스템으로 전환: 역할 경계, 이양 계약, 타임아웃, 컨텍스트 요약, 도구 샌드박스, 궤적
+      관측, 수동 인수. 공개 논문과 Anthropic의 『Building Effective Agents』 등 공개 게시물을 인용;
+      프레임워크 스타 수 및 랭킹은 허위로 작성하지 않았습니다.
+  en-GB:
+    title: >-
+      Multi-Agent Handover Contracts First: How to Lock Down Timeouts,
+      Summaries, Sandboxes, and Human-in-the-Loop
+    description: >-
+      Transform multi-agent systems from demos into operable, maintainable
+      systems: role boundaries, handover contracts, timeouts, context summaries,
+      tool sandboxes, trajectory observation, and manual takeover. Cites public
+      papers and public articles including Anthropic's *Building Effective
+      Agents*; no fabricated framework star counts or rankings.
 ---
 
 演示视频里，多智能体像一支会自己开会的团队：规划、检索、写作、评审各说一段，最后交出漂亮报告。工程现场里，失败几乎总出现在交接处——上游以为「完成」等于「写完一段话」，下游以为「完成」等于「每条结论都有可核验出处」；超时被当成沉默；摘要把约束剪掉；工具在半成功状态被重试，副作用叠了三遍。

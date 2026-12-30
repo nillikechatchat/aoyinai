@@ -1,11 +1,28 @@
 ---
-title: "榜单涨了，验证分却没变"
-date: "2026-12-17T08:30:00+08:00"
-categories: ["events"]
-tags: ["竞赛", "数据科学", "比赛技巧"]
-description: "从两次预测中找出得失分的原因。"
-image: "/images/sky-cover-4.webp"
+title: 榜单涨了，验证分却没变
+date: '2026-12-17T08:30:00+08:00'
+categories:
+  - events
+tags:
+  - 竞赛
+  - 数据科学
+  - 比赛技巧
+description: 从两次预测中找出得失分的原因。
+image: /images/sky-cover-4.webp
 draft: false
+translations:
+  en-US:
+    title: 'The ranking went up, but the verification score didn''t change'
+    description: Find the reasons for score gains and losses from two predictions.
+  ja-JP:
+    title: ランキングが上がったのに、検証スコアは変わらない
+    description: 2回の予測から得点と失点の原因を特定する。
+  ko-KR:
+    title: 랭킹은 올랐지만 검증 점수는 변하지 않았어요
+    description: 두 번의 예측에서 득점과 실점의 원인을 찾아보세요.
+  en-GB:
+    title: 'The ranking went up, but the verification score didn''t change'
+    description: Find the reasons for score gains and losses from two predictions.
 ---
 
 加了一个“上个工作日的借车量”特征，公开榜分数涨了。你正想把新模型交给队友打包，却发现本地两次准确率都停在 75%。翻开预测文件，改动过的那一列明明有好几行不同。下一步值得做的，是把这几行按日期排一遍。

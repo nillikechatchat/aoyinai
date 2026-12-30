@@ -1,11 +1,48 @@
 ---
-title: "公众号标题策略师：如何用 AI 生成高点击率标题"
-date: 2026-07-11T23:45:00+08:00
+title: 公众号标题策略师：如何用 AI 生成高点击率标题
+date: 2026-07-11T15:45:00.000Z
 draft: false
-description: "介绍公众号标题策略师 Skill 的核心方法论：从文章真实价值中提炼标题，按不同点击动机生成稳健型、网感型、专业型、数据型四类标题，附评分框架和避坑清单。"
-categories: ["inspiration"]
-tags: ["灵感", "标题", "公众号", "AI写作", "内容创作", "Skill"]
-image: "covers/ai-competitions-2026.svg"
+description: 介绍公众号标题策略师 Skill 的核心方法论：从文章真实价值中提炼标题，按不同点击动机生成稳健型、网感型、专业型、数据型四类标题，附评分框架和避坑清单。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 标题
+  - 公众号
+  - AI写作
+  - 内容创作
+  - Skill
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      WeChat Official Account Title Strategist: How to Use AI to Generate High
+      Click-Through Rate Titles
+    description: >-
+      Introduces the core methodology of the WeChat Official Account Title
+      Strategist Skill: extract titles from the real value of the article,
+      generate four types of titles based on different click motivations: stable
+      type, internet-savvy type, professional type, and data-driven type, with a
+      scoring framework and a list of pitfalls to avoid.
+  ja-JP:
+    title: WeChat公式アカウントタイトル戦略家：AIで高クリック率タイトルを生成する方法
+    description: >-
+      WeChat公式アカウントタイトル戦略家スキルの核心的な方法論を紹介：記事の真の価値からタイトルを抽出し、異なるクリック動機に応じて堅実型、ネット感性型、専門型、データ型の4種類のタイトルを生成し、評価フレームワークと避けるべきポイントのリストを付属します。
+  ko-KR:
+    title: '위챗 공식 계정 제목 전략가: AI로 높은 클릭률 제목을 생성하는 방법'
+    description: >-
+      위챗 공식 계정 제목 전략가 스킬의 핵심 방법론을 소개합니다: 게시물의 실제 가치에서 제목을 추출하고, 다양한 클릭 동기에 따라
+      안정형, 네티즌 감각형, 전문형, 데이터형 4종류의 제목을 생성하며, 채점 프레임워크와 주의해야 할 점 목록을 포함합니다.
+  en-GB:
+    title: >-
+      WeChat Official Account Title Strategist: How to Use AI to Generate High
+      Click-Through Rate Titles
+    description: >-
+      Introduces the core methodology of the WeChat Official Account Title
+      Strategist Skill: extract titles from the real value of the article,
+      generate four types of titles based on different click motivations: stable
+      type, internet-savvy type, professional type, and data-driven type, with a
+      scoring framework and a list of pitfalls to avoid.
 ---
 
 ## 为什么标题重要

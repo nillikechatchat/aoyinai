@@ -1,16 +1,44 @@
 ---
-title: "云厂商大模型 API 优惠汇总（2026 年 7 月更新）"
-date: 2026-06-25T08:00:00+08:00
-updated: 2026-07-01T14:00:00+08:00
+title: 云厂商大模型 API 优惠汇总（2026 年 7 月更新）
+date: 2026-06-25T00:00:00.000Z
+updated: 2026-07-01T06:00:00.000Z
 draft: false
-description: "整理阿里云、腾讯云、华为云、火山引擎、DeepSeek 等主流平台的模型 API 最新定价、免费额度与优惠活动。"
-categories: ["cloud-deals"]
-tags: ["云厂商", "API 优惠", "大模型", "DeepSeek", "通义千问"]
-image: "covers/cloud-deals.svg"
+description: 整理阿里云、腾讯云、华为云、火山引擎、DeepSeek 等主流平台的模型 API 最新定价、免费额度与优惠活动。
+categories:
+  - cloud-deals
+tags:
+  - 云厂商
+  - API 优惠
+  - 大模型
+  - DeepSeek
+  - 通义千问
+image: covers/cloud-deals.svg
 cover:
-  image: "covers/cloud-deals.svg"
-  alt: "云厂商 API 优惠"
+  image: covers/cloud-deals.svg
+  alt: 云厂商 API 优惠
   hidden: false
+translations:
+  en-US:
+    title: Cloud Provider Large Model API Discount Summary (Updated July 2026)
+    description: >-
+      Compilation of the latest pricing, free quotas, and promotional activities
+      for model APIs from mainstream platforms including Alibaba Cloud, Tencent
+      Cloud, Huawei Cloud, Volcano Engine, DeepSeek, etc.
+  ja-JP:
+    title: クラウドベンダー大規模モデルAPI割引まとめ（2026年7月更新）
+    description: >-
+      アリババクラウド、テンセントクラウド、ファーウェイクラウド、ボルケーノエンジン、DeepSeekなどの主要プラットフォームのモデルAPIの最新料金、無料枠、キャンペーン情報をまとめました。
+  ko-KR:
+    title: 클라우드 공급업체 대규모 모델 API 할인 요약 (2026년 7월 업데이트)
+    description: >-
+      알리바바 클라우드, 텐센트 클라우드, 화웨이 클라우드, 볼케이노 엔진, DeepSeek 등 주요 플랫폼의 모델 API 최신 요금,
+      무료 할당량, 할인 행사 정보를 정리했습니다.
+  en-GB:
+    title: Cloud Provider Large Model API Discount Summary (Updated July 2026)
+    description: >-
+      Compilation of the latest pricing, free quotas, and promotional activities
+      for model APIs from mainstream platforms including Alibaba Cloud, Tencent
+      Cloud, Huawei Cloud, Volcano Engine, DeepSeek, etc.
 ---
 
 ## 一句话结论

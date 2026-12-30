@@ -1,15 +1,61 @@
 ---
-title: "大模型算法岗月薪中位 27329 元：2027 届校招 AI 行情的三个结构变化"
-date: 2026-11-10T11:00:00+08:00
+title: 大模型算法岗月薪中位 27329 元：2027 届校招 AI 行情的三个结构变化
+date: 2026-11-10T03:00:00.000Z
 draft: false
-description: "前程无忧 2027 届校招 AI 人才洞察给出大模型算法岗月薪中位 27329 元，脉脉数据显示 AI 岗渗透率升至 37.56%。本文拆解薪资、岗位结构与非代码岗扩容三条数据线，并给不同背景求职者的行动清单；报告口径与数据以发布方原文为准。"
-categories: ["majors"]
-tags: ["升学就业", "校招", "AI岗位", "薪资", "2027届", "职业规划"]
-image: "covers/ai-major.svg"
+description: >-
+  前程无忧 2027 届校招 AI 人才洞察给出大模型算法岗月薪中位 27329 元，脉脉数据显示 AI 岗渗透率升至
+  37.56%。本文拆解薪资、岗位结构与非代码岗扩容三条数据线，并给不同背景求职者的行动清单；报告口径与数据以发布方原文为准。
+categories:
+  - majors
+tags:
+  - 升学就业
+  - 校招
+  - AI岗位
+  - 薪资
+  - 2027届
+  - 职业规划
+image: covers/ai-major.svg
 cover:
-  image: "covers/ai-major.svg"
-  alt: "知己知彼，百战不殆"
+  image: covers/ai-major.svg
+  alt: 知己知彼，百战不殆
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Median Monthly Salary for Large Model Algorithm Positions is 27,329 Yuan:
+      Three Structural Changes in the 2027 Campus Recruitment AI Market
+    description: >-
+      前程无忧's 2027 Campus Recruitment AI Talent Insights report shows that the
+      median monthly salary for large model algorithm positions is 27,329 yuan,
+      while 脉脉 data indicates that the penetration rate of AI positions has
+      risen to 37.56%. This article breaks down three data lines: salary,
+      position structure, and the expansion of non-coding positions, and
+      provides action checklists for job seekers with different backgrounds; the
+      report's scope and data are subject to the original text released by the
+      publisher.
+  ja-JP:
+    title: '大規模モデルアルゴリズム職の月収中央値は27,329元：2027年卒新卒AI市場における3つの構造変化'
+    description: >-
+      前程無憂の2027年卒新卒AI人材洞察レポートによると、大規模モデルアルゴリズム職の月収中央値は27,329元で、脈脈のデータではAI職の浸透率が37.56%に上昇した。本記事では給与・職務構造・非コード職の拡充という3つのデータ軸を解説し、異なる背景を持つ求職者向けの行動チェックリストを提示する。レポートの対象範囲とデータは公開元の原文に準じる。
+  ko-KR:
+    title: '대형 모델 알고리즘 직무 월급 중앙값 27329元: 2027년 신입 채용 AI 시장의 3가지 구조적 변화'
+    description: >-
+      첸청우요우 2027년 신입 채용 AI 인재 통계 보고서에 따르면 대형 모델 알고리즘 직무의 월급 중앙값은 27329元이며, 맥맥
+      데이터에 따르면 AI 직무 침투율은 37.56%로 상승했다. 본 기사에서는 급여·직무 구조·비코드 직무 확대라는 3가지 데이터 흐름을
+      분석하고, 다양한 배경의 구직자들을 위한 실행 체크리스트를 제공한다; 보고서의 범위와 데이터는 발행사의 원문을 기준으로 한다.
+  en-GB:
+    title: >-
+      Median Monthly Salary for Large Model Algorithm Positions is 27,329 Yuan:
+      Three Structural Changes in the 2027 Campus Recruitment AI Market
+    description: >-
+      前程无忧's 2027 Campus Recruitment AI Talent Insights report shows that the
+      median monthly salary for large model algorithm positions is 27,329 yuan,
+      while 脉脉 data indicates that the penetration rate of AI positions has
+      risen to 37.56%. This article breaks down three data lines: salary,
+      position structure, and the expansion of non-coding positions, and
+      provides action checklists for job seekers with different backgrounds; the
+      report's scope and data are subject to the original text released by the
+      publisher.
 ---
 
 ## 一、先把两条数据线摆上桌

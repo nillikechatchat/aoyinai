@@ -1,15 +1,66 @@
 ---
-title: "AgentTeams 1.3.1 发布：助手独立会话、Persist 持续模式，多 Agent 团队学会自己排障"
-date: 2026-12-27T10:00:00+08:00
+title: AgentTeams 1.3.1 发布：助手独立会话、Persist 持续模式，多 Agent 团队学会自己排障
+date: 2026-12-27T02:00:00.000Z
 draft: false
-description: "AgentTeams v1.3.1 于 2026-12-24 发布：9 个仓库合计合并 164 个 PR。助手支持独立会话，长任务进入 Persist 持续模式，Leader 可排查停滞节点并重新派工；Web 新增幻灯片与视频审阅，手机端支持连续语音导航，watchOS / Wear OS 预览版首次亮相。"
-categories: ["t-agent"]
-tags: ["T-agent", "AgentTeams", "多智能体", "开源", "版本发布", "Human-in-the-loop"]
-image: "covers/t-agent.svg"
+description: >-
+  AgentTeams v1.3.1 于 2026-12-24 发布：9 个仓库合计合并 164 个 PR。助手支持独立会话，长任务进入 Persist
+  持续模式，Leader 可排查停滞节点并重新派工；Web 新增幻灯片与视频审阅，手机端支持连续语音导航，watchOS / Wear OS 预览版首次亮相。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - AgentTeams
+  - 多智能体
+  - 开源
+  - 版本发布
+  - Human-in-the-loop
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "人与 Agent 团队，协作进化"
+  image: covers/t-agent.svg
+  alt: 人与 Agent 团队，协作进化
   hidden: false
+translations:
+  ko-KR:
+    title: >-
+      AgentTeams 1.3.1 출시: 어시스턴트 독립 세션, Persist 지속 모드, 다중 Agent 팀이 스스로 장애를 해결하는
+      법을 배우다
+    description: >-
+      AgentTeams v1.3.1은 2026년 12월 24일 출시되었습니다: 9개 저장소에서 총 164개의 PR가 병합되었습니다. 보조
+      기능은 독립 세션을 지원하며, 장기 작업은 Persist 지속 모드로 전환됩니다. 리더는 정체된 노드를 조사하고 재할당할 수
+      있습니다. 웹에는 슬라이드 및 영상 검토 기능이 추가되었고, 모바일에서는 연속 음성 내비게이션이 지원됩니다. watchOS/Wear
+      OS 미리보기 버전이 처음 공개되었습니다.
+  ja-JP:
+    title: >-
+      AgentTeams 1.3.1
+      リリース：アシスタントの独立セッション、Persist持続モード、マルチエージェントチームが自力でトラブルシューティング可能に
+    description: >-
+      AgentTeams v1.3.1
+      は2026-12-24にリリース：9つのリポジトリで合計164件のPRがマージされました。アシスタントが独立したセッションをサポートするようになり、長いタスクはPersist持続モードに移行可能に。Leaderは停滞ノードの調査と再作業の割り当てが可能となり、Web版にスライド・動画レビュー機能が追加されました。モバイル版が連続音声ナビゲーションをサポートし、watchOS
+      / Wear OSプレビュー版が初めて登場します。
+  en-US:
+    title: >-
+      AgentTeams 1.3.1 Released: Independent Assistant Sessions, Persist
+      Persistent Mode, Multi-Agent Teams Learn to Troubleshoot Themselves
+    description: >-
+      AgentTeams v1.3.1 was released on December 24, 2026: a total of 164 PRs
+      were merged across 9 repositories. The assistant now supports independent
+      sessions, and long-running tasks can enter Persist continuous mode.
+      Leaders can identify stalled nodes and reassign work. The web version adds
+      slide and video review features, the mobile client supports continuous
+      voice navigation, and preview versions for watchOS and Wear OS make their
+      debut.
+  en-GB:
+    title: >-
+      AgentTeams 1.3.1 Released: Independent Assistant Sessions, Persist
+      Persistent Mode, Multi-Agent Teams Learn to Troubleshoot Themselves
+    description: >-
+      AgentTeams v1.3.1 was released on December 24, 2026: a total of 164 PRs
+      were merged across 9 repositories. The assistant now supports independent
+      sessions, and long-running tasks can enter Persist continuous mode.
+      Leaders can identify stalled nodes and reassign work. The web version adds
+      slide and video review features, the mobile client supports continuous
+      voice navigation, and preview versions for watchOS and Wear OS make their
+      debut.
 ---
 
 ## 一、多 Agent 协作，开始进入「长期主义」

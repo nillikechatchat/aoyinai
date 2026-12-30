@@ -1,11 +1,47 @@
 ---
-title: "DaT 帕金森挑战还剩一周：开源医疗模型如何交卷"
-date: 2026-09-04T11:20:00+08:00
+title: DaT 帕金森挑战还剩一周：开源医疗模型如何交卷
+date: 2026-09-04T03:20:00.000Z
 draft: false
-description: "DrivenData DaT Parkinson's Challenge 提交截止 9 月 16 日 23:59 UTC，奖金 2.5 万欧元。获奖方案需 MIT 开源，并进入法国开放健康算法库。"
-categories: ["events"]
-tags: ["赛事", "医疗AI", "DrivenData", "开源", "影像"]
-image: "covers/ai-competition.svg"
+description: >-
+  DrivenData DaT Parkinson's Challenge 提交截止 9 月 16 日 23:59 UTC，奖金 2.5 万欧元。获奖方案需
+  MIT 开源，并进入法国开放健康算法库。
+categories:
+  - events
+tags:
+  - 赛事
+  - 医疗AI
+  - DrivenData
+  - 开源
+  - 影像
+image: covers/ai-competition.svg
+translations:
+  en-US:
+    title: >-
+      DaT Parkinson's Challenge Has One Week Left: How Open-Source Medical
+      Models Are Handing In Their Submissions
+    description: >-
+      The DrivenData DaT Parkinson's Challenge submission deadline is 23:59 UTC
+      on September 16, with a prize pool of €25,000. Winning solutions must be
+      released under the MIT open-source license and will be added to France's
+      Open Health Algorithm Repository.
+  ja-JP:
+    title: DaTパーキンソン・チャレンジ、残り1週間：オープンソース医療モデルはどのように提出するのか
+    description: >-
+      DrivenData主催のDaTパーキンソン・チャレンジの提出締め切りは9月16日23:59（UTC）で、賞金は2万5000ユーロです。受賞ソリューションはMITライセンスでオープンソース化する必要があり、フランスのオープンヘルスアルゴリズムライブラリに登録されます。
+  ko-KR:
+    title: 'DaT 파킨슨 챌린지, 1주일 남았습니다: 오픈소스 의료 모델은 어떻게 제출하나요'
+    description: >-
+      DrivenData 주최 DaT 파킨슨 챌린지 제출 마감은 9월 16일 23:59 UTC이며, 상금은 2만 5000 유로입니다. 수상
+      솔루션은 MIT 오픈소스 라이선스로 공개되어야 하며, 프랑스 오픈 헬스 알고리즘 라이브러리에 등록됩니다.
+  en-GB:
+    title: >-
+      DaT Parkinson's Challenge Has One Week Left: How Open-Source Medical
+      Models Are Handing In Their Submissions
+    description: >-
+      The DrivenData DaT Parkinson's Challenge submission deadline is 23:59 UTC
+      on September 16, with a prize pool of €25,000. Winning solutions must be
+      released under the MIT open-source license and will be added to France's
+      Open Health Algorithm Repository.
 ---
 
 ## 赛题与约束

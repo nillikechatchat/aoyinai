@@ -1,11 +1,43 @@
 ---
-title: "秋招提前批要的是运行证据，不是模型清单"
-date: 2026-09-04T10:30:00+08:00
+title: 秋招提前批要的是运行证据，不是模型清单
+date: 2026-09-04T02:30:00.000Z
 draft: false
-description: "把「用过某某模型」改成可复现的数字：样本规模、通过率变化、单次成本。同一份材料同时服务面试和推免。"
-categories: ["majors"]
-tags: ["升学就业", "秋招", "作品集", "简历", "评测"]
-image: "covers/ai-major.svg"
+description: 把「用过某某模型」改成可复现的数字：样本规模、通过率变化、单次成本。同一份材料同时服务面试和推免。
+categories:
+  - majors
+tags:
+  - 升学就业
+  - 秋招
+  - 作品集
+  - 简历
+  - 评测
+image: covers/ai-major.svg
+translations:
+  en-US:
+    title: >-
+      Early Fall Recruitment Pre-Selection Requires Operational Proof, Not a
+      Model List
+    description: >-
+      Replace claims like 'I've used XX model' with reproducible metrics: sample
+      size, pass rate changes, and per-run cost. The same set of materials works
+      for both job interviews and postgraduate recommendation.
+  ja-JP:
+    title: 秋採用の事前選考で必要なのはモデル一覧ではなく、実際に動作させた実績です
+    description: >-
+      「○○モデルを使ったことがある」という表現を、再現可能な数値に置き換えましょう：サンプル規模、合格率の変化、1回あたりのコスト。同じ資料を面接と推薦入学の両方に活用できます。
+  ko-KR:
+    title: 가을 채용 사전 선발에서 요구하는 것은 모델 목록이 아니라 실제 운용 실적입니다
+    description: >-
+      "○○ 모델 사용 경험이 있다"는 표현을 재현 가능한 수치로 대체하세요: 표본 규모, 합격률 변화, 1회당 비용. 같은 자료를 면접과
+      추천 입학에 모두 활용할 수 있습니다.
+  en-GB:
+    title: >-
+      Early Fall Recruitment Pre-Selection Requires Operational Proof, Not a
+      Model List
+    description: >-
+      Replace claims like 'I've used XX model' with reproducible metrics: sample
+      size, pass rate changes, and per-run cost. The same set of materials works
+      for both job interviews and postgraduate recommendation.
 ---
 
 ## 面试官已经听过太多模型名

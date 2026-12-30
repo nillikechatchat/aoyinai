@@ -1,12 +1,63 @@
 ---
-title: "AI 周报（7.13-7.19）：Kimi K3 开源、xAI 开源 Grok Build、阿里千问接入苹果、GPT-Red"
-date: 2026-07-11T23:00:00+08:00
-updated: 2026-07-11T23:00:00+08:00
+title: AI 周报（7.13-7.19）：Kimi K3 开源、xAI 开源 Grok Build、阿里千问接入苹果、GPT-Red
+date: 2026-07-11T15:00:00.000Z
+updated: 2026-07-11T15:00:00.000Z
 draft: false
-description: "本周 AI 行业重磅事件：Kimi K3 2.8T 开源模型发布、xAI 开源 Grok Build、阿里千问集成至 Apple Intelligence、OpenAI GPT-Red 红队模型、苹果起诉 OpenAI、Sora 2 发布。"
-categories: ["market"]
-tags: ["市场", "行业动态", "OpenAI", "安全", "腾讯", "小米", "商汤", "GPT", "Cursor", "xAI", "阿里", "苹果", "Kimi"]
-image: "covers/agent-market-2026.svg"
+description: >-
+  本周 AI 行业重磅事件：Kimi K3 2.8T 开源模型发布、xAI 开源 Grok Build、阿里千问集成至 Apple
+  Intelligence、OpenAI GPT-Red 红队模型、苹果起诉 OpenAI、Sora 2 发布。
+categories:
+  - market
+tags:
+  - 市场
+  - 行业动态
+  - OpenAI
+  - 安全
+  - 腾讯
+  - 小米
+  - 商汤
+  - GPT
+  - Cursor
+  - xAI
+  - 阿里
+  - 苹果
+  - Kimi
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      AI Weekly (7.13-7.19): Kimi K3 Open Sourced, xAI Open Sources Grok Build,
+      Alibaba Qwen Integrated with Apple, GPT-Red
+    description: >-
+      This week's major AI industry events: Release of the Kimi K3 2.8T
+      open-source model, xAI open sources Grok Build, Alibaba Qwen integrated
+      into Apple Intelligence, OpenAI GPT-Red red-teaming model, Apple sues
+      OpenAI, Sora 2 released.
+  ja-JP:
+    title: >-
+      AI 週報（7.13-7.19）：Kimi K3 オープンソース化、xAI が Grok Build をオープンソース化、アリババ Qwen が
+      Apple に統合、GPT-Red
+    description: >-
+      今週のAI業界の重大ニュース：Kimi K3 2.8Tオープンソースモデルリリース、xAIがGrok
+      Buildをオープンソース化、アリババQwenがApple Intelligenceに統合、OpenAI
+      GPT-Redレッドチームモデル、AppleがOpenAIを提訴、Sora 2リリース。
+  ko-KR:
+    title: >-
+      AI 주보 (7.13-7.19): Kimi K3 오픈소스 공개, xAI Grok Build 오픈소스 공개, 알리바바 Qwen
+      Apple에 통합, GPT-Red
+    description: >-
+      이번 주 AI 업계의 주요 뉴스: Kimi K3 2.8T 오픈소스 모델 출시, xAI가 Grok Build를 오픈소스 공개, 알리바바
+      Qwen이 Apple Intelligence에 통합, OpenAI GPT-Red 레드팀 모델, Apple이 OpenAI를 제소,
+      Sora 2 출시.
+  en-GB:
+    title: >-
+      AI Weekly (7.13-7.19): Kimi K3 Open Sourced, xAI Open Sources Grok Build,
+      Alibaba Qwen Integrated with Apple, GPT-Red
+    description: >-
+      This week's major AI industry events: Release of the Kimi K3 2.8T
+      open-source model, xAI open sources Grok Build, Alibaba Qwen integrated
+      into Apple Intelligence, OpenAI GPT-Red red-teaming model, Apple sues
+      OpenAI, Sora 2 released.
 ---
 
 ## 本周核心事件

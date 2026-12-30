@@ -1,11 +1,45 @@
 ---
-title: "全球 token 均价跌破 1 美元之后，应用层开始按完成率报价"
-date: 2026-09-04T10:10:00+08:00
+title: 全球 token 均价跌破 1 美元之后，应用层开始按完成率报价
+date: 2026-09-04T02:10:00.000Z
 draft: false
-description: "公开数据显示全球每百万 token 推理均价已跌破 1 美元。模型便宜之后，产品竞争力转到完成率、延迟和人工兜底比例。"
-categories: ["market"]
-tags: ["市场", "Token价格", "开源模型", "应用层", "成本"]
-image: "covers/market-2026.svg"
+description: 公开数据显示全球每百万 token 推理均价已跌破 1 美元。模型便宜之后，产品竞争力转到完成率、延迟和人工兜底比例。
+categories:
+  - market
+tags:
+  - 市场
+  - Token价格
+  - 开源模型
+  - 应用层
+  - 成本
+image: covers/market-2026.svg
+translations:
+  en-US:
+    title: >-
+      After Global Average Token Price Falls Below $1, Application Layer Starts
+      Quoting Based on Completion Rate
+    description: >-
+      Public data shows that the global average inference price per million
+      tokens has dropped below $1. As model costs decrease, product
+      competitiveness has shifted to completion rate, latency, and the
+      proportion of human fallback.
+  ja-JP:
+    title: グローバル平均トークン価格が1ドルを割り込んだ後、アプリケーション層は完了率に基づいて見積もりを開始する
+    description: >-
+      公開データによると、100万トークンあたりのグローバル平均推論価格が1ドルを割り込んでいる。モデルの価格が下がったことで、製品の競争力は完了率、遅延、人的フォールバックの割合に移行している。
+  ko-KR:
+    title: '글로벌 평균 토큰 가격이 1달러 아래로 떨어진 후, 애플리케이션 계층은 완료율 기반으로 견적을 시작한다'
+    description: >-
+      공개 데이터에 따르면 100만 토큰당 글로벌 평균 추론 가격이 1달러 아래로 떨어졌다. 모델 가격이 하락하면서 제품 경쟁력은 완료율,
+      지연 시간, 인간 폴백 비율로 옮겨갔다.
+  en-GB:
+    title: >-
+      After Global Average Token Price Falls Below $1, Application Layer Starts
+      Quoting Based on Completion Rate
+    description: >-
+      Public data shows that the global average inference price per million
+      tokens has dropped below $1. As model costs decrease, product
+      competitiveness has shifted to completion rate, latency, and the
+      proportion of human fallback.
 ---
 
 ## 便宜不是终点

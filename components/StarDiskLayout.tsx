@@ -3,6 +3,7 @@
 import { CategoryCard } from '@/components/CategoryCard'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { useEffect, useState } from 'react'
+import { useI18n } from '@/lib/i18n/provider'
 
 interface StarDiskItem {
   slug: string
@@ -14,6 +15,7 @@ interface StarDiskLayoutProps {
 }
 
 export function StarDiskLayout({ items }: StarDiskLayoutProps) {
+  const { t } = useI18n()
   const [activeIndex, setActiveIndex] = useState(0)
 
   const scrollToIndex = (index: number) => {
@@ -33,12 +35,12 @@ export function StarDiskLayout({ items }: StarDiskLayoutProps) {
   }, [items.length])
 
   return (
-    <section className="star-carousel" aria-label="探索主题轮播">
+    <section className="star-carousel" aria-label={t('exploreTitle')}>
       <button
         type="button"
         onClick={() => scrollToIndex(activeIndex - 1)}
         className="star-carousel-control star-carousel-control-prev"
-        aria-label="查看上一个主题"
+        aria-label={t('previousTopic')}
       >
         <ChevronLeft className="size-4" />
       </button>
@@ -62,18 +64,18 @@ export function StarDiskLayout({ items }: StarDiskLayoutProps) {
         type="button"
         onClick={() => scrollToIndex(activeIndex + 1)}
         className="star-carousel-control star-carousel-control-next"
-        aria-label="查看下一个主题"
+        aria-label={t('nextTopic')}
       >
         <ChevronRight className="size-4" />
       </button>
-      <div className="star-carousel-dots" aria-label="轮播位置">
+      <div className="star-carousel-dots" aria-label={t('carouselPosition')}>
         {items.map((item, index) => (
           <button
             key={item.slug}
             type="button"
             onClick={() => scrollToIndex(index)}
             className={index === activeIndex ? 'is-active' : ''}
-            aria-label={`查看${index + 1}号主题：${item.slug}`}
+                aria-label={`${index + 1}: ${item.slug}`}
             aria-current={index === activeIndex ? 'true' : undefined}
           />
         ))}

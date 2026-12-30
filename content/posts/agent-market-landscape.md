@@ -1,11 +1,46 @@
 ---
-title: "AI Agent 市场格局：从框架到平台的生态演化"
-date: 2026-07-11T17:00:00+08:00
+title: AI Agent 市场格局：从框架到平台的生态演化
+date: 2026-07-11T09:00:00.000Z
 draft: false
-description: "深度分析 2026 年 AI Agent 市场的竞争格局：框架层、平台层、应用层的三层架构，以及各厂商的战略布局和未来趋势。"
-categories: ["market"]
-tags: ["市场", "Agent", "LangChain", "CrewAI", "AutoGen", "Dify"]
-image: "covers/agent-market-2026.svg"
+description: 深度分析 2026 年 AI Agent 市场的竞争格局：框架层、平台层、应用层的三层架构，以及各厂商的战略布局和未来趋势。
+categories:
+  - market
+tags:
+  - 市场
+  - Agent
+  - LangChain
+  - CrewAI
+  - AutoGen
+  - Dify
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      AI Agent Market Landscape: Ecological Evolution from Frameworks to
+      Platforms
+    description: >-
+      In-Depth Analysis of the 2026 AI Agent Market Competitive Landscape: The
+      Three-Tier Architecture (Framework, Platform, and Application Layers),
+      Vendor Strategic Layouts, and Future Trends
+    available: true
+  ja-JP:
+    title: AI Agent 市場の構図：フレームワークからプラットフォームへの生態系の進化
+    description: >-
+      深層分析 2026年のAI
+      Agent市場の競争構造：フレームワーク層、プラットフォーム層、アプリケーション層の3層アーキテクチャ、および各ベンダーの戦略的展開と今後のトレンド。
+  ko-KR:
+    title: 'AI Agent 시장 구도: 프레임워크에서 플랫폼으로의 생태계 진화'
+    description: >-
+      심층 분석: 2026년 AI Agent 시장의 경쟁 구도 - 프레임워크 계층, 플랫폼 계층, 애플리케이션 계층의 3계층 구조, 그리고
+      각 벤더의 전략 배치와 미래 트렌드
+  en-GB:
+    title: >-
+      AI Agent Market Landscape: Ecological Evolution from Frameworks to
+      Platforms
+    description: >-
+      In-Depth Analysis of the 2026 AI Agent Market Competitive Landscape: The
+      Three-Tier Architecture (Framework, Platform, and Application Layers),
+      Vendor Strategic Layouts, and Future Trends
 ---
 
 ## 引言

@@ -1,11 +1,44 @@
 ---
-title: "2026 下半年 AI 赛事日历：从 Kaggle 到天池，这些比赛值得关注"
-date: 2026-08-12T08:00:00+08:00
+title: 2026 下半年 AI 赛事日历：从 Kaggle 到天池，这些比赛值得关注
+date: 2026-08-12T00:00:00.000Z
 draft: false
-description: "梳理 2026 年下半年值得参加的 AI 数据科学竞赛，包括 Kaggle、阿里云天池、Datawhale 等平台的近期赛事与报名窗口。"
-categories: ["events"]
-tags: ["赛事", "Kaggle", "Datawhale", "阿里云天池", "竞赛", "算法"]
-image: "covers/ai-competition.svg"
+description: 梳理 2026 年下半年值得参加的 AI 数据科学竞赛，包括 Kaggle、阿里云天池、Datawhale 等平台的近期赛事与报名窗口。
+categories:
+  - events
+tags:
+  - 赛事
+  - Kaggle
+  - Datawhale
+  - 阿里云天池
+  - 竞赛
+  - 算法
+image: covers/ai-competition.svg
+translations:
+  en-US:
+    title: >-
+      Second Half of 2026 AI Competition Calendar: From Kaggle to Tianchi, These
+      Competitions Are Worth Following
+    description: >-
+      Curated AI and Data Science Competitions Worth Participating in During the
+      Second Half of 2026, including recent events and registration windows on
+      platforms such as Kaggle, Alibaba Tianchi, and Datawhale.
+  ko-KR:
+    title: '2026년 하반기 AI 대회 일정: Kaggle부터 천지까지, 주목할 만한 대회들'
+    description: >-
+      2026년 하반기에 참가할 만한 AI 데이터 과학 경진대회를 정리했습니다. Kaggle, 알리클라우드 티엔치, Datawhale 등
+      플랫폼의 최근 대회와 접수 기간을 포함합니다.
+  ja-JP:
+    title: 2026年下半期 AIコンテストカレンダー：Kaggleから天池まで、これらのコンテストは注目に値する
+    description: >-
+      2026年後半に参加すべきAIデータサイエンスコンテストをまとめ、Kaggle、阿里雲天池、Datawhaleなどのプラットフォームの直近コンテストと申込窓口を紹介
+  en-GB:
+    title: >-
+      Second Half of 2026 AI Competition Calendar: From Kaggle to Tianchi, These
+      Competitions Are Worth Following
+    description: >-
+      Curated AI and Data Science Competitions Worth Participating in During the
+      Second Half of 2026, including recent events and registration windows on
+      platforms such as Kaggle, Alibaba Tianchi, and Datawhale.
 ---
 
 ## 赛事密度正在上升

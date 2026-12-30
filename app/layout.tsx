@@ -5,18 +5,20 @@ import './home.css'
 import './inner.css'
 import './library.css'
 import './reader.css'
+import './language.css'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
 import { siteConfig } from '@/lib/site'
+import { I18nProvider } from '@/lib/i18n/provider'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
-  title: { default: siteConfig.title, template: '%s — 鸿渐Space' },
+  title: { default: siteConfig.title, template: '%s — Hongjian Space' },
   description: siteConfig.description,
-  keywords: ['AI', '人工智能', '大模型', 'LLM', 'RAG', 'Agent', '机器学习', '深度学习', '教程', '竞赛', '黑客松'],
+  keywords: ['AI', 'artificial intelligence', 'LLM', 'RAG', 'Agent', 'machine learning', 'tutorials', 'competitions', 'hackathons'],
   openGraph: {
     type: 'website',
-    locale: 'zh_CN',
+    locale: 'en_US',
     url: siteConfig.url,
     siteName: siteConfig.name,
     title: siteConfig.title,
@@ -33,8 +35,9 @@ const busuanziFallback = `(function(){setTimeout(function(){var pv=document.getE
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="zh-CN">
+    <html lang="en-US">
       <body className="min-h-screen min-h-dvh bg-rice text-ink-900">
+        <I18nProvider>
         {/* 渐卦六爻背景 — 保留节点，视觉弱化 */}
         <div className="hexagram-scene" aria-hidden="true">
           <div className="hexagram-orbit" />
@@ -59,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* 不蒜子访问量统计 */}
         <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
         <script dangerouslySetInnerHTML={{ __html: busuanziFallback }} />
+        </I18nProvider>
       </body>
     </html>
   )

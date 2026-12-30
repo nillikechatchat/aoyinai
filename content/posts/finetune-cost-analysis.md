@@ -1,11 +1,46 @@
 ---
-title: "大模型微调成本分析：LoRA vs 全参数微调的经济学"
-date: 2026-07-11T19:00:00+08:00
+title: 大模型微调成本分析：LoRA vs 全参数微调的经济学
+date: 2026-07-11T11:00:00.000Z
 draft: false
-description: "从 GPU 时间、显存占用、数据需求、效果对比四个维度，系统分析 LoRA 和全参数微调的成本效益，为不同预算的团队提供选型建议。"
-categories: ["cloud-deals"]
-tags: ["算力", "微调", "LoRA", "QLoRA", "成本", "GPU"]
-image: "covers/agent-market-2026.svg"
+description: 从 GPU 时间、显存占用、数据需求、效果对比四个维度，系统分析 LoRA 和全参数微调的成本效益，为不同预算的团队提供选型建议。
+categories:
+  - cloud-deals
+tags:
+  - 算力
+  - 微调
+  - LoRA
+  - QLoRA
+  - 成本
+  - GPU
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      Large Model Fine-Tuning Cost Analysis: Economics of LoRA vs Full-Parameter
+      Fine-Tuning
+    description: >-
+      Systematically analyze the cost-effectiveness of LoRA and full-parameter
+      fine-tuning across four dimensions: GPU time, VRAM usage, data
+      requirements, and performance comparison, offering selection
+      recommendations for teams with varying budgets.
+  ja-JP:
+    title: 大規模モデルファインチューニングコスト分析：LoRA vs 全パラメータファインチューニングの経済性
+    description: >-
+      GPU時間、VRAM使用量、データ要件、効果比較の4つの観点から、LoRAと全パラメータファインチューニングのコスト効率を体系的に分析し、予算の異なるチーム向けの選定提案を行います。
+  ko-KR:
+    title: '대규모 모델 미세 조정 비용 분석: LoRA vs 전 파라미터 미세 조정의 경제성'
+    description: >-
+      GPU 시간, VRAM 점유율, 데이터 요구 사항, 성능 비교의 4가지 차원에서 LoRA와 전 파라미터 미세 조정의 비용 효율을
+      체계적으로 분석하여, 예산이 다른 팀을 위한 선택 제안을 제공합니다.
+  en-GB:
+    title: >-
+      Large Model Fine-Tuning Cost Analysis: Economics of LoRA vs Full-Parameter
+      Fine-Tuning
+    description: >-
+      Systematically analyze the cost-effectiveness of LoRA and full-parameter
+      fine-tuning across four dimensions: GPU time, VRAM usage, data
+      requirements, and performance comparison, offering selection
+      recommendations for teams with varying budgets.
 ---
 
 ## 引言

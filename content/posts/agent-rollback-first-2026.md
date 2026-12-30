@@ -1,11 +1,46 @@
 ---
-title: "Agent 上线先做回滚：没有逆向操作就不要写写权限"
-date: 2026-09-04T13:40:00+08:00
+title: Agent 上线先做回滚：没有逆向操作就不要写写权限
+date: 2026-09-04T05:40:00.000Z
 draft: false
-description: "能改邮件、改工单、改代码的 Agent，必须先有失败回滚路径。写权限应当晚于只读工具接入。"
-categories: ["t-agent"]
-tags: ["T-agent", "回滚", "安全", "工具调用", "生产环境"]
-image: "covers/t-agent.svg"
+description: 能改邮件、改工单、改代码的 Agent，必须先有失败回滚路径。写权限应当晚于只读工具接入。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 回滚
+  - 安全
+  - 工具调用
+  - 生产环境
+image: covers/t-agent.svg
+translations:
+  en-US:
+    title: >-
+      Agents must support rollback before deployment: do not grant write
+      permissions if reverse operations (rollback) are not available.
+    description: >-
+      Agents capable of modifying emails, tickets, and code must have a failure
+      rollback path in place first. Write permissions should be granted only
+      after read-only tools are integrated.
+    available: true
+  ja-JP:
+    title: エージェントのデプロイ時には、まずロールバックを優先すること：逆操作が存在しないものには、書き込み権限を付与しない
+    description: >-
+      メールの編集、チケットの編集、コードの編集が可能なエージェントは、必ず失敗時のロールバックパスを事前に用意しておく必要がある。書き込み権限は、読み取り専用ツールの導入より後に付与するべきである。
+    available: true
+  ko-KR:
+    title: 'Agent 배포 시 롤백을 우선 수행하세요: 역방향 작업이 존재하지 않으면 쓰기 권한을 부여하지 마세요'
+    description: >-
+      이메일, 티켓, 코드를 수정할 수 있는 Agent는 반드시 실패 시 롤백 경로를 갖추어야 하며, 쓰기 권한은 읽기 전용 도구 연동
+      이후에 부여되어야 합니다.
+    available: true
+  en-GB:
+    title: >-
+      Agents must support rollback before deployment: do not grant write
+      permissions if reverse operations (rollback) are not available.
+    description: >-
+      Agents capable of modifying emails, tickets, and code must have a failure
+      rollback path in place first. Write permissions should be granted only
+      after read-only tools are integrated.
 ---
 
 ## 写权限是产品，不是默认能力

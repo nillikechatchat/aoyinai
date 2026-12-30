@@ -1,11 +1,41 @@
 ---
-title: "RAG 实战：从零搭建一个文档问答系统"
-date: 2026-07-11T14:00:00+08:00
+title: RAG 实战：从零搭建一个文档问答系统
+date: 2026-07-11T06:00:00.000Z
 draft: false
-description: "RAG（检索增强生成）是 LLM 应用最广泛的架构。本文用 Python 从零搭建一个能回答私有文档问题的系统。"
-categories: ["tutorials"]
-tags: ["教程", "RAG", "向量数据库", "Embedding", "LangChain"]
-image: "covers/llm-basics.svg"
+description: RAG（检索增强生成）是 LLM 应用最广泛的架构。本文用 Python 从零搭建一个能回答私有文档问题的系统。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - RAG
+  - 向量数据库
+  - Embedding
+  - LangChain
+image: covers/llm-basics.svg
+translations:
+  en-US:
+    title: 'RAG in Practice: Build a Document Q&A System from Scratch'
+    description: >-
+      RAG (Retrieval-Augmented Generation) is the most widely used architecture
+      for LLM applications. This article guides you through building a system
+      from scratch using Python that can answer questions based on private
+      documents.
+  ja-JP:
+    title: RAG 実践：ゼロからドキュメントQ&Aシステムを構築する
+    description: >-
+      RAG（検索拡張生成）はLLMアプリケーションで最も広く使われているアーキテクチャです。本記事ではPythonを使ってゼロから、プライベートドキュメントの質問に回答できるシステムを構築します。
+  ko-KR:
+    title: 'RAG 실전: 처음부터 문서 Q&A 시스템 구축하기'
+    description: >-
+      RAG(검색 증강 생성)는 LLM 애플리케이션에서 가장 널리 사용되는 아키텍처입니다. 본 글에서는 Python을 사용해 처음부터
+      비공개 문서의 질문에 답변할 수 있는 시스템을 구축하는 방법을 소개합니다.
+  en-GB:
+    title: 'RAG in Practice: Build a Document Q&A System from Scratch'
+    description: >-
+      RAG (Retrieval-Augmented Generation) is the most widely used architecture
+      for LLM applications. This article guides you through building a system
+      from scratch using Python that can answer questions based on private
+      documents.
 ---
 
 ## 为什么需要 RAG

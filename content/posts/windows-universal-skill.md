@@ -1,11 +1,52 @@
 ---
-title: "开源项目：windows-universal-skill — 面向 AI Agent 的 Windows 操作脚本模板库"
-date: 2026-07-11T21:00:00+08:00
+title: 开源项目：windows-universal-skill — 面向 AI Agent 的 Windows 操作脚本模板库
+date: 2026-07-11T13:00:00.000Z
 draft: false
-description: "介绍 windows-universal-skill 开源项目：~80 种 Windows 操作脚本模板，覆盖文件/应用/系统诊断全场景，PowerShell + CMD 双版本输出，安全加固设计。"
-categories: ["tutorials"]
-tags: ["教程", "开源", "Windows", "自动化", "Agent", "Skill", "PowerShell"]
-image: "covers/llm-basics.svg"
+description: >-
+  介绍 windows-universal-skill 开源项目：~80 种 Windows
+  操作脚本模板，覆盖文件/应用/系统诊断全场景，PowerShell + CMD 双版本输出，安全加固设计。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - 开源
+  - Windows
+  - 自动化
+  - Agent
+  - Skill
+  - PowerShell
+image: covers/llm-basics.svg
+translations:
+  en-US:
+    title: >-
+      Open Source Project: windows-universal-skill — Windows Operation Script
+      Template Library for AI Agents
+    description: >-
+      Introducing the windows-universal-skill open source project: ~80 Windows
+      operation script templates covering all scenarios of file, application and
+      system diagnostics, with dual output of PowerShell and CMD versions,
+      featuring security hardening design.
+  ja-JP:
+    title: >-
+      オープンソースプロジェクト：windows-universal-skill —
+      AIエージェント向けWindows操作スクリプトテンプレートライブラリ
+    description: >-
+      windows-universal-skillオープンソースプロジェクトの紹介：~80種類のWindows操作スクリプトテンプレートを収録し、ファイル/アプリ/システム診断の全シーンをカバー。PowerShellとCMDの両バージョンを出力、セキュリティ強化設計を採用しています。
+  ko-KR:
+    title: '오픈소스 프로젝트: windows-universal-skill — AI 에이전트용 Windows 운영 스크립트 템플릿 라이브러리'
+    description: >-
+      windows-universal-skill 오픈소스 프로젝트 소개: ~80종의 Windows 운영 스크립트 템플릿을 제공하여
+      파일/앱/시스템 진단의 모든 시나리오를 커버합니다. PowerShell과 CMD 두 가지 버전을 출력하며, 보안 강화 설계를
+      적용했습니다.
+  en-GB:
+    title: >-
+      Open Source Project: windows-universal-skill — Windows Operation Script
+      Template Library for AI Agents
+    description: >-
+      Introducing the windows-universal-skill open source project: ~80 Windows
+      operation script templates covering all scenarios of file, application and
+      system diagnostics, with dual output of PowerShell and CMD versions,
+      featuring security hardening design.
 ---
 
 ## 项目简介

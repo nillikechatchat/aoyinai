@@ -1,15 +1,47 @@
 ---
-title: "国产大模型 2026 秋冬：ToB 盘面比参数更重要"
-date: 2026-10-10T10:00:00+08:00
+title: 国产大模型 2026 秋冬：ToB 盘面比参数更重要
+date: 2026-10-10T02:00:00.000Z
 draft: false
-description: "参数榜已经不太能解释订单。本文从政务、金融、制造三条线，看国产厂商这一季真正在抢什么，以及开发者该如何选底座。"
-categories: ["market"]
-tags: ["国产大模型", "ToB", "格局"]
-image: "covers/market-2026.svg"
+description: 参数榜已经不太能解释订单。本文从政务、金融、制造三条线，看国产厂商这一季真正在抢什么，以及开发者该如何选底座。
+categories:
+  - market
+tags:
+  - 国产大模型
+  - ToB
+  - 格局
+image: covers/market-2026.svg
 cover:
-  image: "covers/market-2026.svg"
-  alt: "行业风向，观澜而动"
+  image: covers/market-2026.svg
+  alt: 行业风向，观澜而动
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Domestic Large Models 2026 Fall/Winter: ToB Market Landscape Matters More
+      Than Parameters
+    description: >-
+      Parameter rankings can no longer explain order volume. This article looks
+      at the three sectors of government affairs, finance, and manufacturing to
+      see what domestic vendors are truly competing for this season, and how
+      developers should choose their base models.
+  ja-JP:
+    title: 国産大規模モデル 2026年秋冬：ToB市場構図はパラメータよりも重要
+    description: >-
+      パラメータランキングだけでは受注量を説明できなくなっている。本記事では行政、金融、製造の3つの分野から、今季国産ベンダーが実際に競合しているポイントと、開発者がベースモデルを選ぶ際のポイントを解説する。
+  ko-KR:
+    title: '국산 대형 모델 2026년 가을/겨울: ToB 시장 구도가 파라미터보다 중요하다'
+    description: >-
+      파라미터 순위만으로는 수주량을 설명할 수 없게 되었다. 본 글에서는 행정, 금융, 제조 3개 분야를 통해 이번 시즌 국산 벤더들이
+      실제로 경쟁하는 내용과 개발자가 기반 모델을 선택하는 방법을 살펴본다.
+  en-GB:
+    title: >-
+      Domestic Large Models 2026 Fall/Winter: ToB Market Landscape Matters More
+      Than Parameters
+    description: >-
+      Parameter rankings can no longer explain order volume. This article looks
+      at the three sectors of government affairs, finance, and manufacturing to
+      see what domestic vendors are truly competing for this season, and how
+      developers should choose their base models.
 ---
 
 ## 一、榜单降温，合同升温

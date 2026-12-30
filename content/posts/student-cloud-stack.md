@@ -1,15 +1,47 @@
 ---
-title: "学生云资源三件套：算力、对象存储、域名，怎么叠最省"
-date: 2026-10-09T10:00:00+08:00
+title: 学生云资源三件套：算力、对象存储、域名，怎么叠最省
+date: 2026-10-09T02:00:00.000Z
 draft: false
-description: "学生认证能换来的不是无限算力，是一套够做毕业设计和黑客松的最小云。本文给出三件套搭配、续费节点和三条别踩的线。"
-categories: ["cloud-deals"]
-tags: ["学生", "云资源", "优惠"]
-image: "covers/cloud-deals.svg"
+description: 学生认证能换来的不是无限算力，是一套够做毕业设计和黑客松的最小云。本文给出三件套搭配、续费节点和三条别踩的线。
+categories:
+  - cloud-deals
+tags:
+  - 学生
+  - 云资源
+  - 优惠
+image: covers/cloud-deals.svg
 cover:
-  image: "covers/cloud-deals.svg"
-  alt: "算力折扣，善用云端"
+  image: covers/cloud-deals.svg
+  alt: 算力折扣，善用云端
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Student Cloud Resource Trio: Computing Power, Object Storage, Domain Name
+      – How to Stack Them for the Lowest Cost
+    description: >-
+      Student verification does not grant unlimited computing power, but a
+      minimal cloud suite sufficient for graduation projects and hackathons.
+      This article provides the trio combination, renewal timelines, and three
+      pitfalls to avoid.
+  ja-JP:
+    title: 学生クラウドリソース3点セット：演算力、オブジェクトストレージ、ドメイン名、最も安く組み合わせる方法は？
+    description: >-
+      学生認証で手に入るのは無制限の演算力ではなく、卒業制作やハッカソンに十分な最小限のクラウドです。本記事では3点セットの組み合わせ、更新のタイミング、避けるべき3つの注意点を紹介します。
+  ko-KR:
+    title: '학생 클라우드 리소스 3종 세트: 컴퓨팅 파워, 오브젝트 스토리지, 도메인, 가장 저렴하게 구성하는 방법은?'
+    description: >-
+      학생 인증으로 얻을 수 있는 것은 무제한 컴퓨팅 파워가 아니라, 졸업 프로젝트와 해커톤에 충분한 최소 클라우드입니다. 본 글에서는
+      3종 세트 구성, 갱신 시기, 피해야 할 3가지 주의점을 안내합니다.
+  en-GB:
+    title: >-
+      Student Cloud Resource Trio: Computing Power, Object Storage, Domain Name
+      – How to Stack Them for the Lowest Cost
+    description: >-
+      Student verification does not grant unlimited computing power, but a
+      minimal cloud suite sufficient for graduation projects and hackathons.
+      This article provides the trio combination, renewal timelines, and three
+      pitfalls to avoid.
 ---
 
 ## 一、先做能跑的最小集

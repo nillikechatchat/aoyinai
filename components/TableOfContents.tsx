@@ -1,10 +1,14 @@
+'use client'
+
 import type { TableOfContentsItem } from '@/lib/toc'
+import { useI18n } from '@/lib/i18n/provider'
 
 interface TableOfContentsProps {
   items: TableOfContentsItem[]
 }
 
 export function TableOfContents({ items }: TableOfContentsProps) {
+  const { t } = useI18n()
   if (!items.length) return null
 
   const links = (
@@ -18,13 +22,13 @@ export function TableOfContents({ items }: TableOfContentsProps) {
   )
 
   return (
-    <nav aria-label="文章目录" className="reader-toc">
+    <nav aria-label={t('toc')} className="reader-toc">
       <details>
-        <summary>本页目录</summary>
+        <summary>{t('toc')}</summary>
         {links}
       </details>
       <div className="reader-toc-rail">
-        <p>本页目录</p>
+        <p>{t('toc')}</p>
         {links}
       </div>
     </nav>

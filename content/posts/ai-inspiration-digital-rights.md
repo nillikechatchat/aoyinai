@@ -1,11 +1,44 @@
 ---
-title: "AI + 数字维权：当你的脸和声音被偷走，谁来帮你追回来？"
-date: 2026-07-02T17:30:00+08:00
+title: AI + 数字维权：当你的脸和声音被偷走，谁来帮你追回来？
+date: 2026-07-02T09:30:00.000Z
 draft: false
-description: "AI 换脸和声音克隆让侵权变得零成本。两个项目正在尝试帮受害者存证、求助和授权自己的数字身份。"
-categories: ["inspiration"]
-tags: ["灵感", "深伪", "数字人权", "维权", "隐私", "AI安全"]
-image: "covers/ai-competitions-2026.svg"
+description: AI 换脸和声音克隆让侵权变得零成本。两个项目正在尝试帮受害者存证、求助和授权自己的数字身份。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 深伪
+  - 数字人权
+  - 维权
+  - 隐私
+  - AI安全
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      AI + Digital Rights Protection: When Your Face and Voice Are Stolen, Who
+      Can Help You Get Them Back?
+    description: >-
+      AI face swapping and voice cloning have made infringement zero-cost. Two
+      projects are working to help victims preserve evidence, seek assistance,
+      and authorize their digital identities.
+  ja-JP:
+    title: AI + デジタル権利保護：あなたの顔や声が盗まれたとき、誰が取り戻してくれる？
+    description: >-
+      AIによる顔交換技術と音声クローン技術が、権利侵害をゼロコストで可能にしています。現在2つのプロジェクトが、被害者の証拠保全、救助要請、自身のデジタルアイデンティティの利用許可管理を支援するべく取り組んでいます。
+  ko-KR:
+    title: 'AI + 디지털 권리 보호: 당신의 얼굴과 목소리가 도난당했을 때, 누가 되찾아줄 수 있을까?'
+    description: >-
+      AI 얼굴 교체 기술과 음성 복제 기술이 권리 침해를 제로 비용으로 가능하게 하고 있습니다. 현재 2개의 프로젝트가 피해자의 증거
+      보존, 도움 요청, 자신의 디지털 신원에 대한 이용 허가를 지원하기 위해 노력하고 있습니다.
+  en-GB:
+    title: >-
+      AI + Digital Rights Protection: When Your Face and Voice Are Stolen, Who
+      Can Help You Get Them Back?
+    description: >-
+      AI face swapping and voice cloning have made infringement zero-cost. Two
+      projects are working to help victims preserve evidence, seek assistance,
+      and authorize their digital identities.
 ---
 
 ## 零成本的侵权

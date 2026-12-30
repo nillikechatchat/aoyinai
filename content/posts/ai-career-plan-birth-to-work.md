@@ -1,16 +1,49 @@
 ---
-title: "从出生到职场：一份可执行的 AI 职业规划路线图"
-date: 2026-07-24T10:00:00+08:00
-updated: 2026-07-24T10:00:00+08:00
+title: 从出生到职场：一份可执行的 AI 职业规划路线图
+date: 2026-07-24T02:00:00.000Z
+updated: 2026-07-24T02:00:00.000Z
 draft: false
-description: "基于 WEF、ILO、Stanford HAI、UNESCO 与 WHO 公开数据，给出从学龄前到职业早期的 AI 能力培养路线：每个阶段的目标、可交付成果、工具边界与复盘方法。"
-categories: ["majors"]
-tags: ["职业规划", "AI", "升学", "儿童教育", "技能培养", "就业"]
-image: "covers/ai-major-guide.svg"
+description: >-
+  基于 WEF、ILO、Stanford HAI、UNESCO 与 WHO 公开数据，给出从学龄前到职业早期的 AI
+  能力培养路线：每个阶段的目标、可交付成果、工具边界与复盘方法。
+categories:
+  - majors
+tags:
+  - 职业规划
+  - AI
+  - 升学
+  - 儿童教育
+  - 技能培养
+  - 就业
+image: covers/ai-major-guide.svg
 cover:
-  image: "covers/ai-major-guide.svg"
-  alt: "AI 职业规划路线图"
+  image: covers/ai-major-guide.svg
+  alt: AI 职业规划路线图
   hidden: false
+translations:
+  en-US:
+    title: 'From Birth to the Workplace: An Executable AI Career Roadmap'
+    description: >-
+      Based on public data from the WEF, ILO, Stanford HAI, UNESCO, and WHO,
+      provide an AI competency development roadmap spanning from preschool to
+      early career: including goals, deliverables, tool boundaries, and review
+      methods for each stage.
+  ja-JP:
+    title: 出生から職場まで：実行可能なAIキャリアプランロードマップ
+    description: >-
+      WEF、ILO、スタンフォードHAI、ユネスコ、WHOの公開データに基づき、就学前から職業初期までのAI能力育成ロードマップを提示：各段階の目標、成果物、ツールの利用範囲、振り返り方法。
+  ko-KR:
+    title: '출생부터 직장까지: 실행 가능한 AI 커리어 로드맵'
+    description: >-
+      WEF, ILO, Stanford HAI, UNESCO, WHO의 공개 데이터를 기반으로 취학 전부터 경력 초기까지의 AI 역량 함양
+      로드맵을 제시합니다: 각 단계의 목표, 산출물, 도구 경계 및 회고 방법.
+  en-GB:
+    title: 'From Birth to the Workplace: An Executable AI Career Roadmap'
+    description: >-
+      Based on public data from the WEF, ILO, Stanford HAI, UNESCO, and WHO,
+      provide an AI competency development roadmap spanning from preschool to
+      early career: including goals, deliverables, tool boundaries, and review
+      methods for each stage.
 ---
 
 ## 先给结论：培养的是解决问题的人，不是低龄 AI 用户

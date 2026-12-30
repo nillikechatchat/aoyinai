@@ -1,11 +1,48 @@
 ---
-title: "AI 保研与留学准备清单：从论文到申请的完整时间线"
-date: 2026-08-17T10:00:00+08:00
+title: AI 保研与留学准备清单：从论文到申请的完整时间线
+date: 2026-08-17T02:00:00.000Z
 draft: false
-description: "面向大三、大四的 AI 专业学生，梳理保研与留学两条路径的申请要素、时间线与材料准备，用一份清单减少信息差。"
-categories: ["majors"]
-tags: ["升学就业", "保研", "留学", "AI 专业", "申请", "时间线"]
-image: "covers/ai-major.svg"
+description: 面向大三、大四的 AI 专业学生，梳理保研与留学两条路径的申请要素、时间线与材料准备，用一份清单减少信息差。
+categories:
+  - majors
+tags:
+  - 升学就业
+  - 保研
+  - 留学
+  - AI 专业
+  - 申请
+  - 时间线
+image: covers/ai-major.svg
+translations:
+  ja-JP:
+    title: AI 推薦入試・留学準備チェックリスト：論文から出願までの完全なタイムライン
+    description: >-
+      AI専攻の学部3年生・4年生向けに、国内大学院への推奨進学と留学という2つの進路の申請要件、時間軸、必要書類の準備を整理し、一つのチェックリストにまとめることで情報の格差を埋めます。
+  en-US:
+    title: >-
+      AI Postgraduate Recommendation and Study Abroad Preparation Checklist:
+      Full Timeline from Research Paper Publication to Application Submission
+    description: >-
+      For AI majors in their junior and senior years of undergraduate study,
+      this guide breaks down the application requirements, timelines, and
+      document preparation for two pathways: domestic postgraduate
+      recommendation and studying abroad, using a single checklist to close the
+      information gap.
+  ko-KR:
+    title: 'AI 대학원 추천 면제 및 유학 준비 체크리스트: 논문부터 지원까지의 완전한 타임라인'
+    description: >-
+      3학년, 4학년 AI 전공 학생을 대상으로 국내 대학원 무시험 진학과 유학 두 가지 경로의 지원 요건, 타임라인, 서류 준비 사항을
+      정리하여 한 장의 체크리스트로 정보 격차를 줄여드립니다.
+  en-GB:
+    title: >-
+      AI Postgraduate Recommendation and Study Abroad Preparation Checklist:
+      Full Timeline from Research Paper Publication to Application Submission
+    description: >-
+      For AI majors in their junior and senior years of undergraduate study,
+      this guide breaks down the application requirements, timelines, and
+      document preparation for two pathways: domestic postgraduate
+      recommendation and studying abroad, using a single checklist to close the
+      information gap.
 ---
 
 ## 先想清楚：保研还是留学

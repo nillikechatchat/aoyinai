@@ -1,15 +1,41 @@
 ---
-title: "T-agent 设计笔记（四）：交接协议比聪明更重要"
-date: 2026-10-10T10:00:00+08:00
+title: T-agent 设计笔记（四）：交接协议比聪明更重要
+date: 2026-10-10T02:00:00.000Z
 draft: false
-description: "多智能体最容易在「我以为你知道」处翻车。本文把 T-agent 的交接写成协议：必带字段、验收条件、拒绝权，以及三次真实事故。"
-categories: ["t-agent"]
-tags: ["T-agent", "交接", "协议"]
-image: "covers/t-agent.svg"
+description: 多智能体最容易在「我以为你知道」处翻车。本文把 T-agent 的交接写成协议：必带字段、验收条件、拒绝权，以及三次真实事故。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 交接
+  - 协议
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "智能体协作，工具在环"
+  image: covers/t-agent.svg
+  alt: 智能体协作，工具在环
   hidden: false
+translations:
+  en-US:
+    title: 'T-agent Design Notes (4): Handover Protocols Matter More Than Cleverness'
+    description: >-
+      Multi-agent systems most often fail at the 'I thought you knew' stage.
+      This article formalizes T-agent handovers as a protocol: required fields,
+      acceptance criteria, rejection rights, plus three real-world incidents.
+  ja-JP:
+    title: T-agent 設計ノート（4）：引き継ぎプロトコルは賢さよりも重要
+    description: >-
+      マルチエージェントは「相手は知っているはず」という思い込みで最も失敗しやすい。本記事ではT-agentの引き継ぎをプロトコルとして策定：必須項目、受入条件、拒否権、そして3件の実事故を紹介する。
+  ko-KR:
+    title: 'T-agent 설계 노트 (4): 인수인계 프로토콜이 똑똑함보다 중요하다'
+    description: >-
+      멀티 에이전트는 '상대가 알고 있을 거야'라는 생각에서 가장 많이 실패한다. 본 글에서는 T-agent 인수인계를 프로토콜로 정립:
+      필수 항목, 수락 조건, 거부 권한, 그리고 3건의 실제 사고를 다룬다.
+  en-GB:
+    title: 'T-agent Design Notes (4): Handover Protocols Matter More Than Cleverness'
+    description: >-
+      Multi-agent systems most often fail at the 'I thought you knew' stage.
+      This article formalizes T-agent handovers as a protocol: required fields,
+      acceptance criteria, rejection rights, plus three real-world incidents.
 ---
 
 ## 一、失败发生在两张工位之间

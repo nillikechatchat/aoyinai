@@ -1,11 +1,41 @@
 ---
-title: "API 账单拆成四段：输入、输出、工具、重试"
-date: 2026-09-04T13:10:00+08:00
+title: API 账单拆成四段：输入、输出、工具、重试
+date: 2026-09-04T05:10:00.000Z
 draft: false
-description: "只看百万 token 单价会低估 Agent 成本。把每次任务拆成输入、输出、工具调用和失败重试，才能比较 Flash 与旗舰是否真便宜。"
-categories: ["cloud-deals"]
-tags: ["算力优惠", "成本", "Agent", "Token", "账单"]
-image: "covers/cloud-deals.svg"
+description: 只看百万 token 单价会低估 Agent 成本。把每次任务拆成输入、输出、工具调用和失败重试，才能比较 Flash 与旗舰是否真便宜。
+categories:
+  - cloud-deals
+tags:
+  - 算力优惠
+  - 成本
+  - Agent
+  - Token
+  - 账单
+image: covers/cloud-deals.svg
+translations:
+  en-US:
+    title: 'API Bill Split into Four Segments: Input, Output, Tools, Retries'
+    description: >-
+      Looking only at the per-million token price will underestimate Agent
+      costs. Only by breaking down each task into input, output, tool calls, and
+      failed retries can you truly compare whether Flash is cheaper than the
+      flagship model.
+  ja-JP:
+    title: APIの請求書を4つのセグメントに分割：入力、出力、ツール、再試行
+    description: >-
+      100万トークンあたりの単価だけを見ると、エージェントのコストを過小評価してしまいます。各タスクを入力、出力、ツール呼び出し、失敗時の再試行に分割することで、Flashとフラッグシップモデルのどちらが本当に安いかを比較できます。
+  ko-KR:
+    title: 'API 청구서를 4개 세그먼트로 분할: 입력, 출력, 도구, 재시도'
+    description: >-
+      백만 토큰당 단가만 보면 에이전트 비용을 과소평가하게 됩니다. 각 작업을 입력, 출력, 도구 호출, 실패 재시도로 분해해야
+      Flash와 플래그십 모델이 실제로 더 저렴한지 비교할 수 있습니다.
+  en-GB:
+    title: 'API Bill Split into Four Segments: Input, Output, Tools, Retries'
+    description: >-
+      Looking only at the per-million token price will underestimate Agent
+      costs. Only by breaking down each task into input, output, tool calls, and
+      failed retries can you truly compare whether Flash is cheaper than the
+      flagship model.
 ---
 
 ## 单价下降，账单未必下降

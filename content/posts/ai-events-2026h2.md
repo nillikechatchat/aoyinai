@@ -1,11 +1,40 @@
 ---
-title: "2026 下半年 AI 赛事预告：这些比赛值得关注"
-date: 2026-07-11T11:30:00+08:00
+title: 2026 下半年 AI 赛事预告：这些比赛值得关注
+date: 2026-07-11T03:30:00.000Z
 draft: false
-description: "基于往年规律和已公布信息，梳理 2026 年下半年值得提前准备的 AI 赛事和竞赛。"
-categories: ["events"]
-tags: ["赛事", "预告", "Kaggle", "天池", "Agent"]
-image: "covers/ai-competitions-2026.svg"
+description: 基于往年规律和已公布信息，梳理 2026 年下半年值得提前准备的 AI 赛事和竞赛。
+categories:
+  - events
+tags:
+  - 赛事
+  - 预告
+  - Kaggle
+  - 天池
+  - Agent
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      2026 Second Half AI Competition Preview: These Competitions Are Worth
+      Watching
+    description: >-
+      Based on past trends and publicly released information, this article
+      rounds up AI competitions and contests worth preparing for in advance in
+      the second half of 2026.
+  ko-KR:
+    title: '2026 하반기 AI 대회 예고: 주목할 만한 대회들'
+    description: 과거의 규칙과 공개된 정보를 바탕으로 2026년 하반기에 미리 준비할 만한 AI 대회와 경연을 정리했습니다.
+  ja-JP:
+    title: 2026年下半期 AIコンテスト予告：これらの大会は注目する価値があります
+    description: 過去の傾向や公開情報に基づき、2026年下半期に事前に準備しておくべきAIコンテストや大会を整理する。
+  en-GB:
+    title: >-
+      2026 Second Half AI Competition Preview: These Competitions Are Worth
+      Watching
+    description: >-
+      Based on past trends and publicly released information, this article
+      rounds up AI competitions and contests worth preparing for in advance in
+      the second half of 2026.
 ---
 
 ## 下半年赛事规律

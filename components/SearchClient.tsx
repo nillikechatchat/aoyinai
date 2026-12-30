@@ -3,15 +3,10 @@
 import Link from 'next/link'
 import { useMemo, useState } from 'react'
 import { Search as SearchIcon, X } from 'lucide-react'
-import { categoryMeta } from '@/lib/categories'
+import { getCategoryMeta } from '@/lib/categories'
 import type { Post } from '@/lib/posts'
-
-const searchDate = new Intl.DateTimeFormat('zh-CN', {
-  timeZone: 'Asia/Shanghai',
-  year: 'numeric',
-  month: 'long',
-  day: 'numeric',
-})
+import { localizePosts } from '@/lib/post-localization'
+import { useI18n } from '@/lib/i18n/provider'
 
 function highlight(text: string, q: string) {
   if (!q) return text
@@ -27,38 +22,41 @@ function highlight(text: string, q: string) {
 }
 
 export function SearchClient({ posts }: { posts: Post[] }) {
+  const { locale, t, formatDate } = useI18n()
   const [query, setQuery] = useState('')
+  const localizedPosts = useMemo(() => localizePosts(posts, locale), [locale, posts])
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase()
-    if (!q) return posts
-    return posts
+    if (!q) return localizedPosts
+    return localizedPosts
       .map((p) => {
-        const titleHit = p.title.toLowerCase().includes(q) ? 3 : 0
-        const descHit = p.description.toLowerCase().includes(q) ? 2 : 0
+        const source = posts.find(post => post.id === p.id) ?? p
+        const titleHit = `${p.title} ${source.title}`.toLowerCase().includes(q) ? 3 : 0
+        const descHit = `${p.description} ${source.description}`.toLowerCase().includes(q) ? 2 : 0
         const tagHit = p.tags.some((t) => t.toLowerCase().includes(q)) ? 2 : 0
         const catHit = p.categories.some((c) => {
-          const m = categoryMeta[c]
+          const m = getCategoryMeta(c, locale)
           return c.toLowerCase().includes(q) || (m?.label || '').toLowerCase().includes(q)
         })
           ? 1
           : 0
-        const bodyHit = p.content.toLowerCase().includes(q) ? 1 : 0
+        const bodyHit = `${p.content} ${source.content}`.toLowerCase().includes(q) ? 1 : 0
         return { post: p, score: titleHit + descHit + tagHit + catHit + bodyHit }
       })
       .filter((r) => r.score > 0)
       .sort((a, b) => b.score - a.score)
       .map((r) => r.post)
-  }, [query, posts])
+  }, [query, localizedPosts, locale])
 
   return (
     <div className="content-page mx-auto max-w-4xl px-4 py-12 sm:px-6">
       <div className="mb-8">
         <h1 className="font-serif text-2xl font-bold text-ink-900 dark:text-ink-100">
-          搜索文章
+          {t('searchTitle')}
         </h1>
         <p className="mt-1 text-sm text-ink-500 dark:text-ink-600">
-          在 {posts.length} 篇文章中查找
+          {t('searchIn', { count: localizedPosts.length })}
         </p>
       </div>
 
@@ -67,17 +65,17 @@ export function SearchClient({ posts }: { posts: Post[] }) {
           <SearchIcon className="size-4 text-ink-400" />
           <input
             type="text"
-            aria-label="搜索文章"
+            aria-label={t('searchArticles')}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="搜索标题、描述、标签、正文…"
+            placeholder={t('searchPlaceholder')}
             autoFocus
             className="min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-ink-400/60"
           />
           {query && (
             <button
               type="button"
-              aria-label="清空搜索"
+              aria-label={t('clearSearch')}
               onClick={() => setQuery('')}
               className="rounded p-1 text-ink-400 hover:text-vermilion"
             >
@@ -89,13 +87,13 @@ export function SearchClient({ posts }: { posts: Post[] }) {
 
       {query && (
         <p className="mb-4 text-xs text-ink-500 dark:text-ink-600">
-          找到 <span className="font-semibold text-vermilion">{results.length}</span> 篇
+          {t('foundArticles', { count: results.length })}
         </p>
       )}
 
       <div className="space-y-3">
         {results.map((post) => {
-          const date = searchDate.format(new Date(post.date))
+          const date = formatDate(post.date)
           return (
             <Link
               key={post.id}
@@ -105,8 +103,8 @@ export function SearchClient({ posts }: { posts: Post[] }) {
               <div className="min-w-0 flex-1">
                 <div className="mb-1 flex flex-wrap items-center gap-2 text-[10px]">
                   {post.categories.map((c) => (
-                    <span key={c} className="seal px-1.5 py-0 text-[10px]" style={{ borderColor: categoryMeta[c]?.color, color: categoryMeta[c]?.color }}>
-                      {categoryMeta[c]?.seal || c}
+                    <span key={c} className="seal px-1.5 py-0 text-[10px]" style={{ borderColor: getCategoryMeta(c, locale).color, color: getCategoryMeta(c, locale).color }}>
+                      {getCategoryMeta(c, locale).seal || c}
                     </span>
                   ))}
                   <span className="text-ink-400 dark:text-ink-600">{date}</span>
@@ -125,7 +123,7 @@ export function SearchClient({ posts }: { posts: Post[] }) {
         {query && results.length === 0 && (
           <div className="rounded border border-dashed border-ink-200/30 p-12 text-center dark:border-ink-800/30">
             <SearchIcon className="mx-auto mb-3 size-10 text-ink-300 dark:text-ink-700" />
-            <p className="text-sm text-ink-500 dark:text-ink-600">没有匹配文章</p>
+            <p className="text-sm text-ink-500 dark:text-ink-600">{t('noMatches')}</p>
           </div>
         )}
       </div>

@@ -1,11 +1,42 @@
 ---
-title: "2026 年大模型 API 价格战：谁在免费，谁在涨价？"
-date: 2026-07-11T10:30:00+08:00
+title: 2026 年大模型 API 价格战：谁在免费，谁在涨价？
+date: 2026-07-11T02:30:00.000Z
 draft: false
-description: "国产大模型 API 价格持续下探，部分模型已接近免费。2026 年 Q2 的价格格局和选型建议。"
-categories: ["market"]
-tags: ["市场", "大模型", "API", "价格", "DeepSeek", "Qwen", "Kimi"]
-image: "covers/agent-market-2026.svg"
+description: 国产大模型 API 价格持续下探，部分模型已接近免费。2026 年 Q2 的价格格局和选型建议。
+categories:
+  - market
+tags:
+  - 市场
+  - 大模型
+  - API
+  - 价格
+  - DeepSeek
+  - Qwen
+  - Kimi
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      2026 Large Model API Price War: Who's Offering Free Access, Who's Raising
+      Prices?
+    description: >-
+      Domestic large model API prices continue to fall, with some models nearing
+      free access. Price landscape and selection recommendations for Q2 2026.
+  ja-JP:
+    title: 2026年大規模モデルAPI価格戦争：無料提供しているのはどこ？値上げしているのはどこ？
+    description: 国産大規模モデルAPIの価格は下落を続け、一部のモデルはほぼ無料となっています。2026年Q2の価格動向と選定の提案。
+  ko-KR:
+    title: '2026년 대규모 모델 API 가격 전쟁: 어디가 무료 제공이고, 어디가 가격 인상하나요?'
+    description: >-
+      국산 대규모 모델 API 가격이 지속적으로 하락하며 일부 모델은 거의 무료 수준에 이르렀습니다. 2026년 Q2 가격 구도 및 선정
+      제안.
+  en-GB:
+    title: >-
+      2026 Large Model API Price War: Who's Offering Free Access, Who's Raising
+      Prices?
+    description: >-
+      Domestic large model API prices continue to fall, with some models nearing
+      free access. Price landscape and selection recommendations for Q2 2026.
 ---
 
 ## 价格战的起点

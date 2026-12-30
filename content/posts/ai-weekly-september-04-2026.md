@@ -1,11 +1,57 @@
 ---
-title: "9 月第一周 AI 动态：Flash 档追上旗舰分，赛事窗口收到月中"
-date: 2026-09-04T12:00:00+08:00
+title: 9 月第一周 AI 动态：Flash 档追上旗舰分，赛事窗口收到月中
+date: 2026-09-04T04:00:00.000Z
 draft: false
-description: "覆盖全部 8 个栏目：Gemini 3.8 Flash 以约十三分之一价格贴近旗舰指数，赛事统计核验至 9 月 4 日，8 月 31 日截止潮已收官，月中主赛转向 CCF BDCI 与 CUHK-X。"
-categories: ["tutorials", "market", "majors", "events", "hackathons", "cloud-deals", "t-agent", "inspiration"]
-tags: ["AI周报", "赛事统计", "Flash模型", "开学季", "Agent", "API价格"]
-image: "covers/market-2026.svg"
+description: >-
+  覆盖全部 8 个栏目：Gemini 3.8 Flash 以约十三分之一价格贴近旗舰指数，赛事统计核验至 9 月 4 日，8 月 31
+  日截止潮已收官，月中主赛转向 CCF BDCI 与 CUHK-X。
+categories:
+  - tutorials
+  - market
+  - majors
+  - events
+  - hackathons
+  - cloud-deals
+  - t-agent
+  - inspiration
+tags:
+  - AI周报
+  - 赛事统计
+  - Flash模型
+  - 开学季
+  - Agent
+  - API价格
+image: covers/market-2026.svg
+translations:
+  en-US:
+    title: >-
+      First Week of September AI Updates: Flash Tier Catches Up to Flagship
+      Scores, Event Window Shifts to Mid-Month
+    description: >-
+      Covers all 8 columns: Gemini 3.8 Flash delivers performance close to the
+      flagship index at roughly 1/13 of the price, event statistics are verified
+      up to September 4, the August 31 deadline wave has concluded, and
+      mid-month main events shift to CCF BDCI and CUHK-X.
+  ja-JP:
+    title: 9月第1週AI動向：Flashグレードがフラッグシップスコアに追いつき、イベント期間が月半ばに移行
+    description: >-
+      全8つのコラムをカバー：Gemini 3.8
+      Flashは約13分の1の価格でフラッグシップインデックスに匹敵する性能を発揮し、イベント統計は9月4日まで検証済み、8月31日締切のラッシュは終了し、月半ばのメインイベントはCCF
+      BDCIとCUHK-Xに移行します。
+  ko-KR:
+    title: '9월 첫째 주 AI 동향: Flash 등급이 플래그십 스코어를 따라잡고, 대회 기간이 월중으로 이동'
+    description: >-
+      전체 8개 칼럼을 다룹니다: Gemini 3.8 Flash는 약 13분의 1 가격으로 플래그십 인덱스에 근접하는 성능을 보이며, 대회
+      통계는 9월 4일까지 검증 완료, 8월 31일 마감 러시가 종료되었고, 월중 메인 대회는 CCF BDCI와 CUHK-X로 전환됩니다.
+  en-GB:
+    title: >-
+      First Week of September AI Updates: Flash Tier Catches Up to Flagship
+      Scores, Event Window Shifts to Mid-Month
+    description: >-
+      Covers all 8 columns: Gemini 3.8 Flash delivers performance close to the
+      flagship index at roughly 1/13 of the price, event statistics are verified
+      up to September 4, the August 31 deadline wave has concluded, and
+      mid-month main events shift to CCF BDCI and CUHK-X.
 ---
 
 ## 本周主线：便宜的智能，和更短的参赛窗口

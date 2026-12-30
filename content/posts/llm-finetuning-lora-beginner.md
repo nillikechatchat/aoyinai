@@ -1,11 +1,44 @@
 ---
-title: "大模型微调入门：用 LoRA 从零微调你的第一个模型"
-date: 2026-08-17T09:00:00+08:00
+title: 大模型微调入门：用 LoRA 从零微调你的第一个模型
+date: 2026-08-17T01:00:00.000Z
 draft: false
-description: "从数据准备、LoRA 原理到训练与评测，用一次可复现的实战带你把大模型微调从概念变成可运行的流水线。"
-categories: ["tutorials"]
-tags: ["教程", "微调", "LoRA", "大模型", "训练", "SFT"]
-image: "covers/llm-basics.svg"
+description: 从数据准备、LoRA 原理到训练与评测，用一次可复现的实战带你把大模型微调从概念变成可运行的流水线。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - 微调
+  - LoRA
+  - 大模型
+  - 训练
+  - SFT
+image: covers/llm-basics.svg
+translations:
+  en-US:
+    title: >-
+      Introduction to Large Model Fine-Tuning: Fine-Tune Your First Model from
+      Scratch with LoRA
+    description: >-
+      From data preparation and LoRA principles to training and evaluation, this
+      reproducible hands-on project will turn large model fine-tuning from a
+      concept into a runnable pipeline.
+  ja-JP:
+    title: 大規模モデルファインチューニング入門：LoRAでゼロから最初のモデルをファインチューニングする
+    description: >-
+      データ準備、LoRAの原理から学習・評価まで、再現可能な実践プロジェクトで大規模モデルファインチューニングを概念から実行可能なパイプラインに変えます。
+  ko-KR:
+    title: '대규모 모델 미세 조정 입문: LoRA로 처음부터 첫 번째 모델을 미세 조정하세요'
+    description: >-
+      데이터 준비, LoRA 원리부터 학습 및 평가까지, 재현 가능한 실전 프로젝트로 대규모 모델 미세 조정을 개념에서 실행 가능한
+      파이프라인으로 바꿉니다.
+  en-GB:
+    title: >-
+      Introduction to Large Model Fine-Tuning: Fine-Tune Your First Model from
+      Scratch with LoRA
+    description: >-
+      From data preparation and LoRA principles to training and evaluation, this
+      reproducible hands-on project will turn large model fine-tuning from a
+      concept into a runnable pipeline.
 ---
 
 ## 什么时候真的需要微调

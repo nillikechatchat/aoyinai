@@ -1,11 +1,45 @@
 ---
-title: "黑客松评委在想什么：一份倒推评审规则的参赛清单"
-date: 2026-08-17T09:00:00+08:00
+title: 黑客松评委在想什么：一份倒推评审规则的参赛清单
+date: 2026-08-17T01:00:00.000Z
 draft: false
-description: "从评委视角倒推黑客松的评审权重，把「评委想看什么」翻译成 48 小时内的可执行动作，减少凭感觉参赛的盲目性。"
-categories: ["hackathons"]
-tags: ["黑客松", "评委", "评审", "参赛策略", "方法论"]
-image: "covers/hackathon.svg"
+description: 从评委视角倒推黑客松的评审权重，把「评委想看什么」翻译成 48 小时内的可执行动作，减少凭感觉参赛的盲目性。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 评委
+  - 评审
+  - 参赛策略
+  - 方法论
+image: covers/hackathon.svg
+translations:
+  en-US:
+    title: >-
+      What Hackathon Judges Are Thinking: A Contestant Checklist Derived by
+      Working Backwards from Judging Criteria
+    description: >-
+      By working backwards from hackathon judging weights from the judges'
+      perspective, this translates what judges want to see into actionable steps
+      executable within 48 hours, reducing the blind guesswork of participating
+      based on gut feeling.
+  ja-JP:
+    title: ハッカソン審査員が考えていること：審査基準を逆算した参加者向けチェックリスト
+    description: >-
+      審査員の視点からハッカソンの審査の重みを逆算し、「審査員が見たい内容」を48時間以内に実行可能なアクションに変換し、感覚で参加する盲目性を低減します。
+  ko-KR:
+    title: '해커톤 심사위원이 생각하는 것: 심사 규칙을 역산한 참가자 체크리스트'
+    description: >-
+      심사위원의 관점에서 해커톤 심사 가중치를 역산하여 '심사위원이 보고 싶은 것'을 48시간 내 실행 가능한 행동으로 전환해, 감에
+      의존한 참가의 맹목성을 줄입니다.
+  en-GB:
+    title: >-
+      What Hackathon Judges Are Thinking: A Contestant Checklist Derived by
+      Working Backwards from Judging Criteria
+    description: >-
+      By working backwards from hackathon judging weights from the judges'
+      perspective, this translates what judges want to see into actionable steps
+      executable within 48 hours, reducing the blind guesswork of participating
+      based on gut feeling.
 ---
 
 ## 先别急着写代码

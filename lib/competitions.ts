@@ -45,6 +45,92 @@ export type ResolvedCompetition = CompetitionSnapshot & {
   lastUpdatedAt: string
 }
 
+type CompetitionLocale = 'en-US' | 'ja-JP' | 'ko-KR'
+
+const categoryTranslations: Record<CompetitionLocale, Record<string, string>> = {
+  'en-US': {
+    开源AI: 'Open-source AI', 综合: 'General', 学术: 'Academic', Agent: 'Agents', 公益: 'Social good',
+    产业AI: 'Industrial AI', 智能感知: 'Intelligent perception', 计算机视觉: 'Computer vision', AIGC: 'AIGC',
+    教育AI: 'AI in education', 医疗AI: 'Healthcare AI', 交通AI: 'Transport AI', 视听AI: 'Audio-visual AI',
+    AI黑客松: 'AI hackathons', 多模态AI: 'Multimodal AI', 健康AI: 'Health AI', 具身智能: 'Embodied AI',
+    安全AI: 'AI security', 智慧城市: 'Smart cities', 评测: 'Evaluation', 能源AI: 'Energy AI',
+  },
+  'ja-JP': {
+    开源AI: 'オープンソースAI', 综合: '総合', 学术: '学術', Agent: 'エージェント', 公益: '社会貢献',
+    产业AI: '産業AI', 智能感知: '知的知覚', 计算机视觉: 'コンピュータビジョン', AIGC: 'AIGC',
+    教育AI: '教育AI', 医疗AI: '医療AI', 交通AI: '交通AI', 视听AI: '音映像AI',
+    AI黑客松: 'AIハッカソン', 多模态AI: 'マルチモーダルAI', 健康AI: '健康AI', 具身智能: '身体性AI',
+    安全AI: 'AIセキュリティ', 智慧城市: 'スマートシティ', 评测: '評価', 能源AI: 'エネルギーAI',
+  },
+  'ko-KR': {
+    开源AI: '오픈소스 AI', 综合: '종합', 学术: '학술', Agent: '에이전트', 公益: '공익',
+    产业AI: '산업 AI', 智能感知: '지능형 인식', 计算机视觉: '컴퓨터 비전', AIGC: 'AIGC',
+    教育AI: '교육 AI', 医疗AI: '의료 AI', 交通AI: '교통 AI', 视听AI: '영상·음성 AI',
+    AI黑客松: 'AI 해커톤', 多模态AI: '멀티모달 AI', 健康AI: '건강 AI', 具身智能: '구현형 AI',
+    安全AI: 'AI 보안', 智慧城市: '스마트 시티', 评测: '평가', 能源AI: '에너지 AI',
+  },
+}
+
+const fieldTranslations: Record<CompetitionLocale, Record<string, string>> = {
+  'en-US': {
+    报名中: 'Open', 待核验: 'Pending verification', 已截止: 'Closed', 已结束: 'Ended',
+    'Registration deadline': 'Registration deadline', 赛事截止: 'Competition deadline',
+    '万元（总奖池）': 'CNY 10,000 (total pool)', '万元（最高单项）': 'CNY 10,000 (top single prize)',
+    '万元/题': 'CNY 10,000 per problem', '万元/赛题': 'CNY 10,000 per track', '万元起': 'From CNY 10,000',
+    奖项待主办方公布: 'Prizes to be announced by the organiser', 奖金待主办方公布: 'Prize to be announced by the organiser',
+    '13 项非现金奖': '13 non-cash awards', 'A / B 级获奖证书': 'Grade A / B certificates',
+  },
+  'ja-JP': {
+    报名中: '参加受付中', 待核验: '確認待ち', 已截止: '終了', 已结束: '終了',
+    'Registration deadline': '申込締切', 赛事截止: '大会締切',
+    '万元（总奖池）': '1万元（総額）', '万元（最高单项）': '1万元（最高賞金）',
+    '万元/题': '1万元/問題', '万元/赛题': '1万元/部門', '万元起': '1万元から',
+    奖项待主办方公布: '賞金は主催者の発表待ち', 奖金待主办方公布: '賞金は主催者の発表待ち',
+    '13 项非现金奖': '現金以外の賞13件', 'A / B 级获奖证书': 'A / B級賞状',
+  },
+  'ko-KR': {
+    报名中: '참가 접수 중', 待核验: '확인 대기', 已截止: '마감', 已结束: '종료',
+    'Registration deadline': '접수 마감', 赛事截止: '대회 마감',
+    '万元（总奖池）': '1만 위안(총상금)', '万元（最高单项）': '1만 위안(최고 개별 상금)',
+    '万元/题': '문제당 1만 위안', '万元/赛题': '부문당 1만 위안', '万元起': '1만 위안부터',
+    奖项待主办方公布: '주최측 발표 예정', 奖金待主办方公布: '주최측 발표 예정',
+    '13 项非现金奖': '비현금 상 13개', 'A / B 级获奖证书': 'A / B급 수상증',
+  },
+}
+
+export function localizeCompetitionText(value: string, locale: string, kind: 'category' | 'field' = 'field'): string {
+  if (locale === 'zh-CN') return value
+  const language = (locale.startsWith('en') ? 'en-US' : locale) as CompetitionLocale
+  const dictionary = kind === 'category' ? categoryTranslations[language] : fieldTranslations[language]
+  return dictionary?.[value] ?? value
+}
+
+export function localizeCompetition<T extends CompetitionSnapshot>(competition: T, locale: string): T {
+  if (locale === 'zh-CN') return competition
+  return {
+    ...competition,
+    category: localizeCompetitionText(competition.category, locale, 'category'),
+    status: localizeCompetitionText(competition.status, locale) as CompetitionStatus,
+    deadlineType: localizeCompetitionText(competition.deadlineType, locale) as CompetitionDeadlineType,
+    prizeUnit: localizeCompetitionText(competition.prizeUnit, locale),
+  }
+}
+
+export function localizeTimelineItem(item: CompetitionTimelineItem, locale: string): CompetitionTimelineItem {
+  if (locale === 'zh-CN') return item
+  const language = (locale.startsWith('en') ? 'en-US' : locale) as CompetitionLocale
+  const suffix: Record<CompetitionLocale, Record<CompetitionTimelineItem['type'], string>> = {
+    'en-US': { deadline: ' deadline', result: ' results', final: ' final', award: ' awards' },
+    'ja-JP': { deadline: ' 締切', result: ' 結果発表', final: ' 決勝', award: ' 表彰' },
+    'ko-KR': { deadline: ' 마감', result: ' 결과 발표', final: ' 결선', award: ' 시상' },
+  }
+  const base = item.label
+    .replace(/[（(].*$/, '')
+    .replace(/(提交|报名|作品|评审|结果公布|公布获奖|决赛|路演|颁奖).*$/, '')
+    .trim()
+  return { ...item, label: `${base}${suffix[language][item.type]}` }
+}
+
 export const competitionDataVerifiedAt = '2026-11-10'
 
 export const competitionRecords: CompetitionRecord[] = [

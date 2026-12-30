@@ -1,15 +1,59 @@
 ---
-title: "AI For Good 黑客松 11 月 15 日关闭报名：附 11-12 月可报黑客松清单"
-date: 2026-11-10T13:00:00+08:00
+title: AI For Good 黑客松 11 月 15 日关闭报名：附 11-12 月可报黑客松清单
+date: 2026-11-10T05:00:00.000Z
 draft: false
-description: "恩派公益 AI For Good 秋季赛 11 月 15 日 08:00 截止报名，12 月还有支付宝 PAYATHON、智能体涌现奖两场高奖池活动；MLH 2027 赛季 11-12 月排期已出。本文给清单、给高校战队参赛路径；截止日期以官方页面为准。"
-categories: ["hackathons"]
-tags: ["黑客松", "AI For Good", "MLH", "团队协作", "公益科技", "赛事清单"]
-image: "covers/hackathon.svg"
+description: >-
+  恩派公益 AI For Good 秋季赛 11 月 15 日 08:00 截止报名，12 月还有支付宝 PAYATHON、智能体涌现奖两场高奖池活动；MLH
+  2027 赛季 11-12 月排期已出。本文给清单、给高校战队参赛路径；截止日期以官方页面为准。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - AI For Good
+  - MLH
+  - 团队协作
+  - 公益科技
+  - 赛事清单
+image: covers/hackathon.svg
 cover:
-  image: "covers/hackathon.svg"
-  alt: "临事而惧，好谋而成"
+  image: covers/hackathon.svg
+  alt: 临事而惧，好谋而成
   hidden: false
+translations:
+  en-US:
+    title: >-
+      AI For Good Hackathon Registration Closes November 15: List of Hackathons
+      Open for Registration in November-December Included
+    description: >-
+      Registration for the Enpai Public Welfare AI For Good Fall Hackathon
+      closes at 08:00 on November 15. In December, two high-prize pool events
+      will be held: Alipay PAYATHON and the Emergent AI Award. The MLH 2027
+      season schedule for November and December has been released. This article
+      provides the event list and participation paths for university teams;
+      please refer to the official page for the exact deadline.
+  ja-JP:
+    title: AI For Good ハッカソン 11月15日申込締切：11～12月申込可能なハッカソン一覧付き
+    description: >-
+      恩派公益 AI For Good 秋季大会の申込は11月15日8時に締め切られます。12月にはアリペイ
+      PAYATHON、エージェント創発賞の2つの高賞金イベントが開催されます。MLH
+      2027シーズンの11～12月のスケジュールが公開されました。本記事ではイベント一覧と大学チームの参加ルートを紹介します。締切日は公式ページをご確認ください。
+  ko-KR:
+    title: 'AI For Good 해커톤 11월 15일 접수 마감: 11~12월 접수 가능 해커톤 목록 포함'
+    description: >-
+      은파공익 AI For Good 가을 대회 접수가 11월 15일 08:00에 마감됩니다. 12월에는 알리페이 PAYATHON, 에이전트
+      출현상 2개의 고액 상금 행사가 열립니다. MLH 2027 시즌 11~12월 일정이 공개되었습니다. 본 글에서는 행사 목록과 대학 팀
+      참가 경로를 안내합니다. 마감일은 공식 페이지를 기준으로 합니다.
+  en-GB:
+    title: >-
+      AI For Good Hackathon Registration Closes November 15: List of Hackathons
+      Open for Registration in November-December Included
+    description: >-
+      Registration for the Enpai Public Welfare AI For Good Fall Hackathon
+      closes at 08:00 on November 15. In December, two high-prize pool events
+      will be held: Alipay PAYATHON and the Emergent AI Award. The MLH 2027
+      season schedule for November and December has been released. This article
+      provides the event list and participation paths for university teams;
+      please refer to the official page for the exact deadline.
 ---
 
 ## 一、先看最紧急的一场

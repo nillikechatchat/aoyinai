@@ -1,11 +1,46 @@
 ---
-title: "向量数据库选型指南：FAISS vs Milvus vs Chroma vs Pinecone 深度对比"
-date: 2026-07-11T16:30:00+08:00
+title: 向量数据库选型指南：FAISS vs Milvus vs Chroma vs Pinecone 深度对比
+date: 2026-07-11T08:30:00.000Z
 draft: false
-description: "从性能、成本、易用性、扩展性四个维度，深度对比主流向量数据库的技术架构和适用场景，为 RAG 项目提供选型决策依据。"
-categories: ["tutorials"]
-tags: ["教程", "向量数据库", "FAISS", "Milvus", "RAG", "Embedding"]
-image: "covers/llm-basics.svg"
+description: 从性能、成本、易用性、扩展性四个维度，深度对比主流向量数据库的技术架构和适用场景，为 RAG 项目提供选型决策依据。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - 向量数据库
+  - FAISS
+  - Milvus
+  - RAG
+  - Embedding
+image: covers/llm-basics.svg
+translations:
+  en-US:
+    title: >-
+      Vector Database Selection Guide: In-depth Comparison of FAISS vs Milvus vs
+      Chroma vs Pinecone
+    description: >-
+      From four dimensions: performance, cost, ease of use, and scalability,
+      this article conducts an in-depth comparison of the technical
+      architectures and applicable scenarios of mainstream vector databases,
+      providing decision-making basis for RAG project selection.
+  ja-JP:
+    title: ベクトルデータベース選定ガイド：FAISS vs Milvus vs Chroma vs Pinecone の徹底比較
+    description: >-
+      パフォーマンス、コスト、使いやすさ、拡張性の4つの観点から、主要なベクトルデータベースの技術アーキテクチャと適用シナリオを徹底比較し、RAGプロジェクトの選定判断の根拠を提供します。
+  ko-KR:
+    title: '벡터 데이터베이스 선정 가이드: FAISS vs Milvus vs Chroma vs Pinecone 심층 비교'
+    description: >-
+      성능, 비용, 사용 편의성, 확장성 4가지 측면에서 주요 벡터 데이터베이스의 기술 아키텍처와 적용 시나리오를 심층 비교하여 RAG
+      프로젝트 선정 의사결정 근거를 제공합니다.
+  en-GB:
+    title: >-
+      Vector Database Selection Guide: In-depth Comparison of FAISS vs Milvus vs
+      Chroma vs Pinecone
+    description: >-
+      From four dimensions: performance, cost, ease of use, and scalability,
+      this article conducts an in-depth comparison of the technical
+      architectures and applicable scenarios of mainstream vector databases,
+      providing decision-making basis for RAG project selection.
 ---
 
 ## 引言

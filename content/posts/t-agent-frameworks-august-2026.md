@@ -1,11 +1,50 @@
 ---
-title: "2026 年 8 月 Multi-Agent 框架横评：LangGraph、CrewAI、Spring AI 怎么选"
-date: 2026-08-12T06:30:00+08:00
+title: 2026 年 8 月 Multi-Agent 框架横评：LangGraph、CrewAI、Spring AI 怎么选
+date: 2026-08-11T22:30:00.000Z
 draft: false
-description: "从生态成熟度、编排能力、企业工程化三个维度，对比 LangGraph、CrewAI、Spring AI 三大 Multi-Agent 框架的适用场景与选型建议。"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "LangGraph", "CrewAI", "Spring AI", "框架", "Agent"]
-image: "covers/t-agent.svg"
+description: >-
+  从生态成熟度、编排能力、企业工程化三个维度，对比 LangGraph、CrewAI、Spring AI 三大 Multi-Agent
+  框架的适用场景与选型建议。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - LangGraph
+  - CrewAI
+  - Spring AI
+  - 框架
+  - Agent
+image: covers/t-agent.svg
+translations:
+  en-US:
+    title: >-
+      August 2026 Multi-Agent Framework Comparison: How to Choose Between
+      LangGraph, CrewAI, and Spring AI
+    description: >-
+      Compare the applicable scenarios and selection recommendations of the
+      three major Multi-Agent frameworks LangGraph, CrewAI, and Spring AI from
+      three dimensions: ecosystem maturity, orchestration capability, and
+      enterprise engineering.
+  ja-JP:
+    title: 2026年8月 Multi-Agentフレームワーク横比較：LangGraph、CrewAI、Spring AIの選び方
+    description: >-
+      エコシステム成熟度、オーケストレーション能力、企業エンジニアリングの3つの観点から、主要3つのMulti-AgentフレームワークであるLangGraph、CrewAI、Spring
+      AIの適用シーンと選定提案を比較します。
+  ko-KR:
+    title: '2026년 8월 Multi-Agent 프레임워크 종합 비교: LangGraph, CrewAI, Spring AI의 선택 방법'
+    description: >-
+      생태계 성숙도, 오케스트레이션 기능, 기업 엔지니어링 세 가지 측면에서 주요 3대 Multi-Agent 프레임워크인
+      LangGraph, CrewAI, Spring AI의 적용 시나리오와 선정 제안을 비교합니다。
+  en-GB:
+    title: >-
+      August 2026 Multi-Agent Framework Comparison: How to Choose Between
+      LangGraph, CrewAI, and Spring AI
+    description: >-
+      Compare the applicable scenarios and selection recommendations of the
+      three major Multi-Agent frameworks LangGraph, CrewAI, and Spring AI from
+      three dimensions: ecosystem maturity, orchestration capability, and
+      enterprise engineering.
 ---
 
 ## 2026 年进入 Multi-Agent 工业化落地时代

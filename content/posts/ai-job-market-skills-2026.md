@@ -1,11 +1,43 @@
 ---
-title: "AI 岗位真实需求拆解：2026 年哪些技能在简历上最值钱"
-date: 2026-08-17T09:00:00+08:00
+title: AI 岗位真实需求拆解：2026 年哪些技能在简历上最值钱
+date: 2026-08-17T01:00:00.000Z
 draft: false
-description: "从算法、工程、应用三条主线拆解 2026 年 AI 岗位的真实需求，用一手信号告诉你该把时间花在哪些技能上。"
-categories: ["majors"]
-tags: ["升学就业", "AI 岗位", "求职", "技能树", "2026"]
-image: "covers/ai-major.svg"
+description: 从算法、工程、应用三条主线拆解 2026 年 AI 岗位的真实需求，用一手信号告诉你该把时间花在哪些技能上。
+categories:
+  - majors
+tags:
+  - 升学就业
+  - AI 岗位
+  - 求职
+  - 技能树
+  - '2026'
+image: covers/ai-major.svg
+translations:
+  en-US:
+    title: >-
+      Breakdown of Real AI Job Requirements: Which Skills Will Be Most Valuable
+      on Your Resume in 2026
+    description: >-
+      We break down the real requirements for AI positions in 2026 along three
+      core tracks: algorithms, engineering, and applications, using first-hand
+      signals to tell you which skills you should invest your time in.
+  ja-JP:
+    title: AI職種の真の需要の分解：2026年、履歴書で最も価値が高いスキルは何か
+    description: >-
+      アルゴリズム、エンジニアリング、アプリケーションの3つの主要な軸に沿って2026年のAI職種の真の需要を分解し、一次的なシグナルからどのスキルに時間を費やすべきかお伝えします。
+  ko-KR:
+    title: 'AI 직무 실제 수요 분석: 2026년 이력서에서 가장 가치 있는 스킬은 무엇인가'
+    description: >-
+      알고리즘, 엔지니어링, 애플리케이션 3대 주요 분야를 중심으로 2026년 AI 직무의 실제 수요를 분석해, 1차 신호를 통해 어떤
+      스킬에 시간을 투자해야 할지 안내합니다.
+  en-GB:
+    title: >-
+      Breakdown of Real AI Job Requirements: Which Skills Will Be Most Valuable
+      on Your Resume in 2026
+    description: >-
+      We break down the real requirements for AI positions in 2026 along three
+      core tracks: algorithms, engineering, and applications, using first-hand
+      signals to tell you which skills you should invest your time in.
 ---
 
 ## 简历上的技能正在重新定价

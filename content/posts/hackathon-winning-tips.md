@@ -1,15 +1,39 @@
 ---
-title: "黑客松获奖攻略：如何在 48 小时内打造获奖作品"
-date: 2026-07-02T14:00:00+08:00
+title: 黑客松获奖攻略：如何在 48 小时内打造获奖作品
+date: 2026-07-02T06:00:00.000Z
 draft: false
-description: "从组队、选题、开发到路演，系统讲解黑客松比赛的全流程技巧，提高获奖概率。"
-categories: ["hackathons"]
-tags: ["黑客松", "比赛技巧", "团队协作", "路演"]
-image: "covers/hackathon-tips.svg"
+description: 从组队、选题、开发到路演，系统讲解黑客松比赛的全流程技巧，提高获奖概率。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 比赛技巧
+  - 团队协作
+  - 路演
+image: covers/hackathon-tips.svg
 cover:
-  image: "covers/hackathon-tips.svg"
-  alt: "黑客松技巧"
+  image: covers/hackathon-tips.svg
+  alt: 黑客松技巧
   hidden: false
+translations:
+  en-US:
+    title: 'Hackathon Winning Guide: How to Create a Winning Entry in 48 Hours'
+    description: >-
+      Systematically explain the full-process tips for hackathons from team
+      formation, topic selection, development to roadshow, to increase your
+      chances of winning.
+  ja-JP:
+    title: ハッカソン受賞攻略：48時間で受賞作品を作る方法
+    description: チーム結成、テーマ選定、開発、プレゼンまで、ハッカソン大会の全工程のコツを体系的に解説し、受賞確率を上げます。
+  ko-KR:
+    title: '해커톤 수상 가이드: 48시간 안에 수상작 만드는 방법'
+    description: '팀 구성, 주제 선정, 개발, 발표까지 해커톤 대회의 전 과정 노하우를 체계적으로 설명해 수상 확률을 높입니다.'
+  en-GB:
+    title: 'Hackathon Winning Guide: How to Create a Winning Entry in 48 Hours'
+    description: >-
+      Systematically explain the full-process tips for hackathons from team
+      formation, topic selection, development to roadshow, to increase your
+      chances of winning.
 ---
 
 ## 什么是黑客松

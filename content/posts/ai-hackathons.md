@@ -1,16 +1,40 @@
 ---
-title: "2026 年高质量 AI 黑客松清单（7 月更新）"
-date: 2026-06-22T10:00:00+08:00
-updated: 2026-07-01T14:00:00+08:00
+title: 2026 年高质量 AI 黑客松清单（7 月更新）
+date: 2026-06-22T02:00:00.000Z
+updated: 2026-07-01T06:00:00.000Z
 draft: false
-description: "整理近期含金量高的黑客松与开发大赛，含奖金、赛道、报名截止与组队建议。"
-categories: ["hackathons"]
-tags: ["黑客松", "Hackathon", "活动", "奖金"]
-image: "covers/hackathon.svg"
+description: 整理近期含金量高的黑客松与开发大赛，含奖金、赛道、报名截止与组队建议。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - Hackathon
+  - 活动
+  - 奖金
+image: covers/hackathon.svg
 cover:
-  image: "covers/hackathon.svg"
-  alt: "黑客松"
+  image: covers/hackathon.svg
+  alt: 黑客松
   hidden: false
+translations:
+  ja-JP:
+    title: 2026年 高品質AIハッカソンリスト（7月更新）
+    description: 最近の価値の高いハッカソン・開発コンテストをまとめました。賞金、トラック、申込締切、チーム編成のアドバイスを含みます。
+  ko-KR:
+    title: 2026년 고품질 AI 해커톤 목록（7월 업데이트）
+    description: '최근 실력과 보상이 높은 해커톤 및 개발 대회를 정리했습니다. 상금, 트랙, 접수 마감일, 팀 구성 제안까지 포함되어 있습니다.'
+  en-US:
+    title: 2026 High-Quality AI Hackathon List (Updated July)
+    description: >-
+      A roundup of recent high-value hackathons and development competitions,
+      including prize pools, tracks, registration deadlines, and team formation
+      tips.
+  en-GB:
+    title: 2026 High-Quality AI Hackathon List (Updated July)
+    description: >-
+      A roundup of recent high-value hackathons and development competitions,
+      including prize pools, tracks, registration deadlines, and team formation
+      tips.
 ---
 
 ## 正在进行

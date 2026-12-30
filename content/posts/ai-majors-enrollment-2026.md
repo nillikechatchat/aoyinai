@@ -1,11 +1,45 @@
 ---
-title: "13 所双一流高校扩招 AI 相关专业：2026 年报考趋势与院校分化"
-date: 2026-08-12T08:30:00+08:00
+title: 13 所双一流高校扩招 AI 相关专业：2026 年报考趋势与院校分化
+date: 2026-08-12T00:30:00.000Z
 draft: false
-description: "2026 年多所双一流高校扩大 AI 相关专业招生规模，头部院校录取位次逆势上涨，同时普通院校出现未录满情况，院校两极分化成为新常态。"
-categories: ["majors"]
-tags: ["高校专业", "人工智能", "扩招", "报考", "就业"]
-image: "covers/ai-major.svg"
+description: 2026 年多所双一流高校扩大 AI 相关专业招生规模，头部院校录取位次逆势上涨，同时普通院校出现未录满情况，院校两极分化成为新常态。
+categories:
+  - majors
+tags:
+  - 高校专业
+  - 人工智能
+  - 扩招
+  - 报考
+  - 就业
+image: covers/ai-major.svg
+translations:
+  en-US:
+    title: >-
+      13 Double First-Class Universities Expand AI-Related Major Enrollment:
+      2026 Application Trends and Institutional Differentiation
+    description: >-
+      In 2026, multiple Double First-Class universities expand enrollment for
+      AI-related majors. Top-tier universities see their admission rankings rise
+      against the trend, while ordinary universities fail to fill all enrollment
+      slots, making institutional polarization the new normal.
+  ja-JP:
+    title: 13の双一流大学がAI関連学部の定員拡大：2026年の受験動向と大学の二極化
+    description: >-
+      2026年、複数の双一流大学がAI関連学部の定員を拡大する。上位大学の合格最低順位は逆に上昇し、一方で一般大学では定員割れが発生し、大学の二極化が新常態となっている。
+  ko-KR:
+    title: '13개 双一流 대학 AI 관련 학과 정원 확대: 2026년 지원 추이와 대학 양극화'
+    description: >-
+      2026년 다수의 双一流 대학이 AI 관련 학과의 정원을 확대한다. 상위 대학의 입학 최저 순위는 역행 상승하며, 일반 대학에서는
+      정원 미달이 발생해 대학 양극화가 새로운 표준이 되고 있다.
+  en-GB:
+    title: >-
+      13 Double First-Class Universities Expand AI-Related Major Enrollment:
+      2026 Application Trends and Institutional Differentiation
+    description: >-
+      In 2026, multiple Double First-Class universities expand enrollment for
+      AI-related majors. Top-tier universities see their admission rankings rise
+      against the trend, while ordinary universities fail to fill all enrollment
+      slots, making institutional polarization the new normal.
 ---
 
 ## 扩招定向 AI 与具身智能

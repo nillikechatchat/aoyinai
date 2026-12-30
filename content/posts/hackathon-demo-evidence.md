@@ -1,11 +1,37 @@
 ---
-title: "黑客松 Demo 想拿高分：用 5 分钟演示一条可验证的闭环"
-date: 2026-08-07T10:40:00+08:00
+title: 黑客松 Demo 想拿高分：用 5 分钟演示一条可验证的闭环
+date: 2026-08-07T02:40:00.000Z
 draft: false
-description: "围绕真实输入、清晰处理、可见结果和异常恢复，设计一条评委能够复现的黑客松演示链路。"
-categories: ["hackathons"]
-tags: ["黑客松", "Demo", "路演", "AI应用"]
-image: "covers/hackathon.svg"
+description: 围绕真实输入、清晰处理、可见结果和异常恢复，设计一条评委能够复现的黑客松演示链路。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - Demo
+  - 路演
+  - AI应用
+image: covers/hackathon.svg
+translations:
+  en-US:
+    title: >-
+      Hackathon Demo for High Scores: Demonstrate a Verifiable Closed Loop in 5
+      Minutes
+    description: >-
+      Design a hackathon demo chain that judges can reproduce, centered around
+      real inputs, clear processing, visible results, and exception recovery.
+  ja-JP:
+    title: ハッカソン デモで高得点を狙う：5分で検証可能なクローズドループを実演する
+    description: 実際の入力、明確な処理、可視化された結果、例外回復を中心に、審査員が再現可能なハッカソン・デモチェーンを設計する。
+  ko-KR:
+    title: '해커톤 데모로 고득점 받기: 5분 안에 검증 가능한 폐쇄 루프 시연하기'
+    description: '실제 입력, 명확한 처리, 가시화된 결과, 예외 복구를 중심으로 심사위원이 재현 가능한 해커톤 데모 체인을 설계하세요.'
+  en-GB:
+    title: >-
+      Hackathon Demo for High Scores: Demonstrate a Verifiable Closed Loop in 5
+      Minutes
+    description: >-
+      Design a hackathon demo chain that judges can reproduce, centered around
+      real inputs, clear processing, visible results, and exception recovery.
 ---
 
 ## 演示从一个问题开始

@@ -1,11 +1,42 @@
 ---
-title: "AI + 乡村：小农经济里的大模型新解法"
-date: 2026-08-17T10:00:00+08:00
+title: AI + 乡村：小农经济里的大模型新解法
+date: 2026-08-17T02:00:00.000Z
 draft: false
-description: "农业病虫害识别、产销对接、方言服务……大模型正在下沉到田间地头。看看 AI 在乡村的真实落地，以及它为什么能跑通。"
-categories: ["inspiration"]
-tags: ["灵感", "乡村", "农业", "大模型", "乡村振兴", "AI 落地"]
-image: "covers/inspiration.svg"
+description: 农业病虫害识别、产销对接、方言服务……大模型正在下沉到田间地头。看看 AI 在乡村的真实落地，以及它为什么能跑通。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 乡村
+  - 农业
+  - 大模型
+  - 乡村振兴
+  - AI 落地
+image: covers/inspiration.svg
+translations:
+  en-US:
+    title: 'AI + Rural Areas: New Large Model Solutions for Smallholder Economies'
+    description: >-
+      Crop pest and disease identification, production-sales matching, dialect
+      services... Large models are now making their way to rural fields. Let's
+      take a look at how AI is actually being deployed in rural areas, and why
+      it works.
+  ja-JP:
+    title: AI＋農村：小農経済における大規模モデルの新たな解法
+    description: >-
+      農業害虫・病害の識別、生産と販売のマッチング、方言サービス……大規模モデルが田畑に普及しつつある。AIの農村での実際の活用事例と、それが成功する理由を見てみましょう。
+  ko-KR:
+    title: 'AI + 농촌: 소농 경제에서의 대형 모델 새로운 해결책'
+    description: >-
+      농업 병해충 식별, 생산-판매 연계, 방언 서비스……대형 모델이 논밭까지 보급되고 있다. AI의 농촌 실제 적용 사례와 그것이
+      성공하는 이유를 확인해보자.
+  en-GB:
+    title: 'AI + Rural Areas: New Large Model Solutions for Smallholder Economies'
+    description: >-
+      Crop pest and disease identification, production-sales matching, dialect
+      services... Large models are now making their way to rural fields. Let's
+      take a look at how AI is actually being deployed in rural areas, and why
+      it works.
 ---
 
 ## 乡村与 AI 的错位，正在被弥合

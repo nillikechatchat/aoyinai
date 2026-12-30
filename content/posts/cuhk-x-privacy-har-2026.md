@@ -1,11 +1,49 @@
 ---
-title: "CUHK-X 不含 RGB：用深度和毫米波做隐私友好的行为识别"
-date: 2026-09-04T11:10:00+08:00
+title: CUHK-X 不含 RGB：用深度和毫米波做隐私友好的行为识别
+date: 2026-09-04T03:10:00.000Z
 draft: false
-description: "CUHK-X 明确排除 RGB，要求模型从深度、IMU、毫米波和骨架学习 40 类日常动作。9 月 15 日 Kaggle 提交截止，决赛在 UbiComp 2026。"
-categories: ["events"]
-tags: ["赛事", "CUHK-X", "多模态", "隐私", "Kaggle"]
-image: "covers/ai-competition.svg"
+description: >-
+  CUHK-X 明确排除 RGB，要求模型从深度、IMU、毫米波和骨架学习 40 类日常动作。9 月 15 日 Kaggle 提交截止，决赛在 UbiComp
+  2026。
+categories:
+  - events
+tags:
+  - 赛事
+  - CUHK-X
+  - 多模态
+  - 隐私
+  - Kaggle
+image: covers/ai-competition.svg
+translations:
+  en-US:
+    title: >-
+      CUHK-X Excludes RGB: Privacy-Friendly Action Recognition Using Depth and
+      Millimeter Waves
+    description: >-
+      CUHK-X explicitly excludes RGB, requiring models to learn 40 categories of
+      daily actions from depth, IMU, millimeter waves, and skeletons. The Kaggle
+      submission deadline is September 15, and the finals will be held at
+      UbiComp 2026.
+  ja-JP:
+    title: CUHK-X はRGBを除外：深度とミリ波を用いたプライバシーに配慮した行動認識
+    description: >-
+      CUHK-X
+      はRGBを明確に除外し、深度、IMU、ミリ波、骨格情報から40種類の日常行動を学習するモデルを要求しています。Kaggleの提出締め切りは9月15日、決勝はUbiComp
+      2026で開催されます。
+  ko-KR:
+    title: 'CUHK-X, RGB 제외: 깊이 센서와 밀리미터파를 활용한 프라이버시 친화적 행동 인식'
+    description: >-
+      CUHK-X는 RGB를 명시적으로 제외하며, 모델이 깊이 센서, IMU, 밀리미터파, 스켈레톤 데이터로 40종의 일상 행동을
+      학습하도록 요구합니다. Kaggle 제출 마감일은 9월 15일이며, 결승전은 UbiComp 2026에서 개최됩니다.
+  en-GB:
+    title: >-
+      CUHK-X Excludes RGB: Privacy-Friendly Action Recognition Using Depth and
+      Millimeter Waves
+    description: >-
+      CUHK-X explicitly excludes RGB, requiring models to learn 40 categories of
+      daily actions from depth, IMU, millimeter waves, and skeletons. The Kaggle
+      submission deadline is September 15, and the finals will be held at
+      UbiComp 2026.
 ---
 
 ## 赛题本身就是产品约束

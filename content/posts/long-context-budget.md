@@ -1,15 +1,41 @@
 ---
-title: "上下文是预算：长窗口时代仍然会花光"
-date: 2026-10-08T10:00:00+08:00
+title: 上下文是预算：长窗口时代仍然会花光
+date: 2026-10-08T02:00:00.000Z
 draft: false
-description: "窗口从 8K 涨到 200K，并不等于你可以一股脑把仓库塞进去。本文讲长上下文的真实成本、注意力稀释，以及四条省预算的喂法。"
-categories: ["tutorials"]
-tags: ["上下文", "长窗口", "成本"]
-image: "covers/llm-basics.svg"
+description: 窗口从 8K 涨到 200K，并不等于你可以一股脑把仓库塞进去。本文讲长上下文的真实成本、注意力稀释，以及四条省预算的喂法。
+categories:
+  - tutorials
+tags:
+  - 上下文
+  - 长窗口
+  - 成本
+image: covers/llm-basics.svg
 cover:
-  image: "covers/llm-basics.svg"
-  alt: "格物致知，学而时习"
+  image: covers/llm-basics.svg
+  alt: 格物致知，学而时习
   hidden: false
+translations:
+  en-US:
+    title: 'Context Is the Budget: You''ll Still Run Out in the Long-Context Era'
+    description: >-
+      A jump in window size from 8K to 200K doesn't mean you can stuff your
+      entire warehouse into it. This article breaks down the real cost of long
+      context, attention dilution, and four budget-friendly feeding methods.
+  ja-JP:
+    title: コンテキストは予算：ロングウィンドウ時代でもやはり使い切ってしまう
+    description: >-
+      ウィンドウサイズが8Kから200Kに向上したからといって、倉庫全体を詰め込めるわけではない。本記事では、長コンテキストの実コスト、アテンション希釈、そして予算を節約する4つの投入手法について解説する。
+  ko-KR:
+    title: '컨텍스트는 예산이다: 롱 윈도우 시대에도 여전히 고갈된다'
+    description: >-
+      윈도우 크기가 8K에서 200K로 확대되었다고 해서 창고 전체를 다 집어넣을 수 있는 것은 아니다. 본 글에서는 롱 컨텍스트의 실제
+      비용, 어텐션 희석, 그리고 예산을 절약할 수 있는 4가지 피딩 방법에 대해 다룬다.
+  en-GB:
+    title: 'Context Is the Budget: You''ll Still Run Out in the Long-Context Era'
+    description: >-
+      A jump in window size from 8K to 200K doesn't mean you can stuff your
+      entire warehouse into it. This article breaks down the real cost of long
+      context, attention dilution, and four budget-friendly feeding methods.
 ---
 
 ## 一、窗口变大了，注意力没有变均匀

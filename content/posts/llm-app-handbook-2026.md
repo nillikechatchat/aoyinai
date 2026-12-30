@@ -1,15 +1,55 @@
 ---
-title: "大模型应用开发实战手册：从提示工程到上线运维"
-date: 2026-10-15T10:00:00+08:00
+title: 大模型应用开发实战手册：从提示工程到上线运维
+date: 2026-10-15T02:00:00.000Z
 draft: false
-description: "一篇讲透大模型应用全链路的长文：模型原理、提示与结构化输出、RAG、评估、成本与延迟、安全合规、部署运维。结论以公开论文、官方文档与工程常识为据，凡涉及易变数字均提示以官方公告为准。"
-categories: ["tutorials"]
-tags: ["大模型", "RAG", "提示工程", "工程实践", "合规"]
-image: "covers/rag-system.svg"
+description: >-
+  一篇讲透大模型应用全链路的长文：模型原理、提示与结构化输出、RAG、评估、成本与延迟、安全合规、部署运维。结论以公开论文、官方文档与工程常识为据，凡涉及易变数字均提示以官方公告为准。
+categories:
+  - tutorials
+tags:
+  - 大模型
+  - RAG
+  - 提示工程
+  - 工程实践
+  - 合规
+image: covers/rag-system.svg
 cover:
-  image: "covers/rag-system.svg"
-  alt: "格物致知，学而时习"
+  image: covers/rag-system.svg
+  alt: 格物致知，学而时习
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Practical Handbook for Large Model Application Development: From Prompt
+      Engineering to Deployment and Operations
+    description: >-
+      A long-form article that thoroughly explains the entire large model
+      application pipeline: model principles, prompts and structured output,
+      RAG, evaluation, cost and latency, security and compliance, deployment and
+      operations. Conclusions are based on public papers, official
+      documentation, and engineering common sense. For any volatile figures,
+      please refer to official announcements for the latest information.
+  ja-JP:
+    title: 大規模モデルアプリケーション開発実践ハンドブック：プロンプトエンジニアリングからデプロイ・運用保守まで
+    description: >-
+      大規模モデルアプリケーションの全工程を徹底解説した長文記事です。内容はモデルの基本原理、プロンプトと構造化出力、RAG、評価、コストとレイテンシ、セキュリティとコンプライアンス、デプロイと運用保守を含みます。結論は公開論文、公式ドキュメント、エンジニアリングの一般的な知識に基づいています。変動しやすい数値については、最新の情報を公式アナウンスでご確認ください。
+  ko-KR:
+    title: '대규모 모델 애플리케이션 개발 실전 핸드북: 프롬프트 엔지니어링부터 배포 운영까지'
+    description: >-
+      대규모 모델 애플리케이션의 전체 파이프라인을 상세히 설명한 장문의 글입니다. 모델 원리, 프롬프트와 구조화된 출력, RAG, 평가,
+      비용과 지연 시간, 보안 규정 준수, 배포 운영에 대한 내용을 다룹니다. 결론은 공개 논문, 공식 문서, 엔지니어링 상식에
+      기반합니다. 변동이 쉬운 수치는 최신 정보를 공식 공지에서 확인하시기 바랍니다.
+  en-GB:
+    title: >-
+      Practical Handbook for Large Model Application Development: From Prompt
+      Engineering to Deployment and Operations
+    description: >-
+      A long-form article that thoroughly explains the entire large model
+      application pipeline: model principles, prompts and structured output,
+      RAG, evaluation, cost and latency, security and compliance, deployment and
+      operations. Conclusions are based on public papers, official
+      documentation, and engineering common sense. For any volatile figures,
+      please refer to official announcements for the latest information.
 ---
 
 ## 一、Demo 与上线之间，隔着一条河

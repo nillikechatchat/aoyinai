@@ -1,11 +1,52 @@
 ---
-title: "8 月第三周 AI 动态：实时语音落地、开源模型反超与 Agent 安全审计"
-date: 2026-08-17T09:00:00+08:00
+title: 8 月第三周 AI 动态：实时语音落地、开源模型反超与 Agent 安全审计
+date: 2026-08-17T01:00:00.000Z
 draft: false
-description: "本周 AI 行业主线：实时语音从演示走向工程落地，开源模型在主流榜单整体反超闭源，Agent 安全审计成为新的基础设施投资方向。"
-categories: ["market"]
-tags: ["市场", "行业动态", "实时语音", "开源模型", "Agent", "安全"]
-image: "covers/market-2026.svg"
+description: 本周 AI 行业主线：实时语音从演示走向工程落地，开源模型在主流榜单整体反超闭源，Agent 安全审计成为新的基础设施投资方向。
+categories:
+  - market
+tags:
+  - 市场
+  - 行业动态
+  - 实时语音
+  - 开源模型
+  - Agent
+  - 安全
+image: covers/market-2026.svg
+translations:
+  en-US:
+    title: >-
+      Third Week of August AI Updates: Real-time Voice Moves from Demo to
+      Engineering Deployment, Open-source Models Overtake Closed-source on
+      Mainstream Leaderboards, Agent Security Audits
+    description: >-
+      Key trends in the AI industry this week: real-time voice is transitioning
+      from demo to engineering deployment, open-source models have overall
+      overtaken closed-source models on mainstream leaderboards, and Agent
+      security audits are becoming a new infrastructure investment direction.
+  ja-JP:
+    title: >-
+      8月第3週
+      AI動向：リアルタイム音声がデモからエンジニアリング実運用へ移行、オープンソースモデルが主流ランキングでシェアを逆転、エージェントセキュリティ監査
+    description: >-
+      今週のAI業界のメイントレンド：リアルタイム音声がデモからエンジニアリング実運用へ移行し、オープンソースモデルが主流ランキングで全体としてシェアを逆転、エージェントセキュリティ監査が新たなインフラ投資の方向性となっている。
+  ko-KR:
+    title: >-
+      8월 3주차 AI 동향: 실시간 음성이 데모에서 엔지니어링 적용으로 전환, 오픈소스 모델이 메인스트림 랭킹에서 전체적으로 폐쇄형
+      모델을 역전, 에이전트 보안 감사
+    description: >-
+      이번 주 AI 업계의 주요 동향: 실시간 음성이 데모에서 엔지니어링 적용 단계로 넘어가고, 오픈소스 모델이 메인스트림 랭킹에서
+      전체적으로 폐쇄형 모델을 역전했으며, 에이전트 보안 감사가 새로운 인프라 투자 방향으로 부상하고 있다.
+  en-GB:
+    title: >-
+      Third Week of August AI Updates: Real-time Voice Moves from Demo to
+      Engineering Deployment, Open-source Models Overtake Closed-source on
+      Mainstream Leaderboards, Agent Security Audits
+    description: >-
+      Key trends in the AI industry this week: real-time voice is transitioning
+      from demo to engineering deployment, open-source models have overall
+      overtaken closed-source models on mainstream leaderboards, and Agent
+      security audits are becoming a new infrastructure investment direction.
 ---
 
 ## 本周主线：从"能演示"到"能商用"

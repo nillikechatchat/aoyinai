@@ -1,15 +1,51 @@
 ---
-title: "Agent 没有逆向操作就不要给写权限：上线前的安全观测清单"
-date: 2026-10-28T17:00:00+08:00
+title: Agent 没有逆向操作就不要给写权限：上线前的安全观测清单
+date: 2026-10-28T09:00:00.000Z
 draft: false
-description: "面向要把 Agent 接到真实系统的工程师：权限分级、只读默认、写操作的补偿与回滚、密钥、提示注入、审计日志与发布门禁。不提供攻击步骤，只写防御与工程约束。"
-categories: ["t-agent"]
-tags: ["Agent", "权限", "回滚", "安全", "观测"]
-image: "covers/t-agent.svg"
+description: 面向要把 Agent 接到真实系统的工程师：权限分级、只读默认、写操作的补偿与回滚、密钥、提示注入、审计日志与发布门禁。不提供攻击步骤，只写防御与工程约束。
+categories:
+  - t-agent
+tags:
+  - Agent
+  - 权限
+  - 回滚
+  - 安全
+  - 观测
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "知止而后有定"
+  image: covers/t-agent.svg
+  alt: 知止而后有定
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Don't Grant Write Permissions to Agents Without Rollback Capabilities:
+      Pre-Launch Security Observation Checklist
+    description: >-
+      For engineers looking to integrate Agents into production systems:
+      permission tiering, read-only by default, compensation and rollback
+      mechanisms for write operations, key management, prompt injection, audit
+      logs, and release gates. No attack steps are provided, only defensive
+      measures and engineering constraints.
+  ja-JP:
+    title: ロールバック機能のないエージェントに書き込み権限を与えない：リリース前のセキュリティ観測チェックリスト
+    description: >-
+      実運用システムにエージェントを接続するエンジニア向け：権限の階層化、デフォルトでの読み取り専用、書き込み操作の補償とロールバック、鍵管理、プロンプトインジェクション、監査ログ、リリースゲート。攻撃手順は記載されておらず、防御策とエンジニアリング制約のみを説明しています。
+  ko-KR:
+    title: '롤백 기능이 없는 에이전트에는 쓰기 권한을 부여하지 마세요: 출시 전 보안 관측 체크리스트'
+    description: >-
+      실제 운영 시스템에 에이전트를 연동할 예정인 엔지니어를 대상으로: 권한 등급화, 기본 읽기 전용, 쓰기 작업의 보상 및 롤백, 키
+      관리, 프롬프트 주입, 감사 로그, 출시 게이트. 공격 단계는 제공하지 않으며 방어 및 엔지니어링 제약 사항만 다룹니다.
+  en-GB:
+    title: >-
+      Don't Grant Write Permissions to Agents Without Rollback Capabilities:
+      Pre-Launch Security Observation Checklist
+    description: >-
+      For engineers looking to integrate Agents into production systems:
+      permission tiering, read-only by default, compensation and rollback
+      mechanisms for write operations, key management, prompt injection, audit
+      logs, and release gates. No attack steps are provided, only defensive
+      measures and engineering constraints.
 ---
 
 《大学》开篇写「知止而后有定，定而后能静」。把 Agent 接到工单、邮件、数据库和云资源之前，先把「止」写清楚：止于只读，止于白名单，止于人工确认，止于可补偿的写操作。定，才谈得上静；静，才谈得上上线。

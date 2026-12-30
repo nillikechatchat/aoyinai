@@ -1,11 +1,47 @@
 ---
-title: "AMD Radeon Cloud 每日 10 美元免费额度：开发者又多了一个低成本试错入口"
-date: 2026-08-12T07:00:00+08:00
+title: AMD Radeon Cloud 每日 10 美元免费额度：开发者又多了一个低成本试错入口
+date: 2026-08-11T23:00:00.000Z
 draft: false
-description: "AMD Radeon Cloud 推出每日 10 美元免费 API 额度，覆盖 DeepSeek、Kimi、通义千问等主流模型，个人开发者的试错成本进一步降低。"
-categories: ["cloud-deals"]
-tags: ["云厂商", "API 优惠", "大模型", "AMD", "算力", "免费额度"]
-image: "covers/cloud-deals.svg"
+description: >-
+  AMD Radeon Cloud 推出每日 10 美元免费 API 额度，覆盖
+  DeepSeek、Kimi、通义千问等主流模型，个人开发者的试错成本进一步降低。
+categories:
+  - cloud-deals
+tags:
+  - 云厂商
+  - API 优惠
+  - 大模型
+  - AMD
+  - 算力
+  - 免费额度
+image: covers/cloud-deals.svg
+translations:
+  en-US:
+    title: >-
+      AMD Radeon Cloud Offers $10 Daily Free Credit: Developers Get Another
+      Low-Cost Trial Entry Option
+    description: >-
+      AMD Radeon Cloud has launched a $10 daily free API credit, covering
+      mainstream models such as DeepSeek, Kimi, and 通义千问, further reducing trial
+      costs for individual developers.
+  ja-JP:
+    title: AMD Radeon Cloud が毎日10ドルの無料クレジットを提供：開発者に低コストの試行入口がもう一つ増える
+    description: >-
+      AMD Radeon Cloud
+      は毎日10ドルの無料APIクレジットを提供し、DeepSeek、Kimi、通义千问などの主要なモデルをカバーし、個人開発者の試行コストをさらに削減します。
+  ko-KR:
+    title: 'AMD Radeon Cloud, 매일 10달러 무료 크레딧 제공: 개발자에게 저비용 시험 진입 경로가 하나 더 늘어났다'
+    description: >-
+      AMD Radeon Cloud가 매일 10달러 무료 API 크레딧을 출시하여 DeepSeek, Kimi, 通义千问 등 주요 모델을
+      지원하며, 개인 개발자의 시험 비용을 더욱 낮춘다.
+  en-GB:
+    title: >-
+      AMD Radeon Cloud Offers $10 Daily Free Credit: Developers Get Another
+      Low-Cost Trial Entry Option
+    description: >-
+      AMD Radeon Cloud has launched a $10 daily free API credit, covering
+      mainstream models such as DeepSeek, Kimi, and 通义千问, further reducing trial
+      costs for individual developers.
 ---
 
 ## 新玩家入场

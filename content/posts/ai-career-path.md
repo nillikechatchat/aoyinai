@@ -1,11 +1,41 @@
 ---
-title: "AI 方向考研：硕博连读 vs 先工作再读研，怎么选？"
-date: 2026-07-11T15:00:00+08:00
+title: AI 方向考研：硕博连读 vs 先工作再读研，怎么选？
+date: 2026-07-11T07:00:00.000Z
 draft: false
-description: "拿到 AI 方向录取通知书后，是直接读硕博还是先工作几年？两条路径的利弊分析和决策框架。"
-categories: ["majors"]
-tags: ["升学", "考研", "硕博", "职业规划", "AI"]
-image: "covers/ai-major-guide.svg"
+description: 拿到 AI 方向录取通知书后，是直接读硕博还是先工作几年？两条路径的利弊分析和决策框架。
+categories:
+  - majors
+tags:
+  - 升学
+  - 考研
+  - 硕博
+  - 职业规划
+  - AI
+image: covers/ai-major-guide.svg
+translations:
+  en-US:
+    title: >-
+      AI Graduate Entrance Exam: Combined Master's-Doctoral Program vs. Work
+      First Then Pursue Graduate Studies, How to Choose?
+    description: >-
+      Got an AI Admission Notice: Should I Go Straight to a Master's/PhD or Work
+      for a Few Years First? Pros and Cons of Both Paths and a Decision
+      Framework.
+  ja-JP:
+    title: AI分野の大学院受験：修士博士一貫課程 vs 就職後の大学院進学、どう選ぶ？
+    description: >-
+      AI分野の合格通知書を受け取った後、そのまま修士・博士課程に進むべきか、それとも数年間就職してから進むべきか？2つの進路の長所・短所分析と意思決定フレームワーク。
+  ko-KR:
+    title: 'AI 분야 대학원 진학: 석박사 연계 과정 vs 취업 후 대학원 진학, 어떻게 선택할까요?'
+    description: 'AI 분야 합격 통보를 받은 후, 곧바로 석·박사 과정을 밟을지 몇 년간 먼저 일할지? 두 경로의 장단점 분석과 의사결정 프레임워크'
+  en-GB:
+    title: >-
+      AI Graduate Entrance Exam: Combined Master's-Doctoral Program vs. Work
+      First Then Pursue Graduate Studies, How to Choose?
+    description: >-
+      Got an AI Admission Notice: Should I Go Straight to a Master's/PhD or Work
+      for a Few Years First? Pros and Cons of Both Paths and a Decision
+      Framework.
 ---
 
 ## 两条路，两种人

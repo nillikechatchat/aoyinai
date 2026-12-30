@@ -1,11 +1,39 @@
 ---
-title: "T-agent 记忆系统设计：让 Agent 记住你说过的每一句话"
-date: 2026-07-11T17:00:00+08:00
+title: T-agent 记忆系统设计：让 Agent 记住你说过的每一句话
+date: 2026-07-11T09:00:00.000Z
 draft: false
-description: "长期记忆是 Agent 从'一次性对话'进化为'持续陪伴'的关键。本文探讨 T-agent 的记忆系统架构设计。"
-categories: ["t-agent"]
-tags: ["T-agent", "记忆", "向量数据库", "RAG", "Agent"]
-image: "covers/t-agent-architecture.svg"
+description: 长期记忆是 Agent 从'一次性对话'进化为'持续陪伴'的关键。本文探讨 T-agent 的记忆系统架构设计。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 记忆
+  - 向量数据库
+  - RAG
+  - Agent
+image: covers/t-agent-architecture.svg
+translations:
+  en-US:
+    title: 'T-agent Memory System Design: Let Your Agent Remember Every Word You Say'
+    description: >-
+      Long-term memory is the key for Agents to evolve from 'one-off
+      conversations' to 'continuous companionship'. This article explores the
+      architecture design of T-agent's memory system.
+  ja-JP:
+    title: T-agent 記憶システム設計：エージェントにあなたの全ての発言を記憶させよう
+    description: >-
+      長期記憶は、エージェントを「一度きりの会話」から「継続的な付き合い」に進化させるための鍵です。本記事ではT-agentの記憶システムのアーキテクチャ設計について解説します。
+  ko-KR:
+    title: 'T-agent 메모리 시스템 설계: 에이전트가 당신이 한 모든 말을 기억하게 하기'
+    description: >-
+      장기 기억은 에이전트가 '일회성 대화'에서 '지속적인 동반자'로 진화하는 핵심입니다. 본 문서에서는 T-agent의 메모리 시스템
+      아키텍처 설계에 대해 살펴봅니다.
+  en-GB:
+    title: 'T-agent Memory System Design: Let Your Agent Remember Every Word You Say'
+    description: >-
+      Long-term memory is the key for Agents to evolve from 'one-off
+      conversations' to 'continuous companionship'. This article explores the
+      architecture design of T-agent's memory system.
 ---
 
 ## 为什么 Agent 需要记忆

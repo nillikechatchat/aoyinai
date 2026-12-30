@@ -1,15 +1,41 @@
 ---
-title: "T-agent 架构设计：如何构建多智能体协作系统"
-date: 2026-07-02T16:00:00+08:00
+title: T-agent 架构设计：如何构建多智能体协作系统
+date: 2026-07-02T08:00:00.000Z
 draft: false
-description: "深入解析 T-agent 多智能体协作框架的架构设计、核心组件和实现细节。"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "架构设计", "协作系统"]
-image: "covers/t-agent-architecture.svg"
+description: 深入解析 T-agent 多智能体协作框架的架构设计、核心组件和实现细节。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - 架构设计
+  - 协作系统
+image: covers/t-agent-architecture.svg
 cover:
-  image: "covers/t-agent-architecture.svg"
-  alt: "T-agent 架构"
+  image: covers/t-agent-architecture.svg
+  alt: T-agent 架构
   hidden: false
+translations:
+  en-US:
+    title: >-
+      T-agent Architecture Design: How to Build a Multi-Agent Collaborative
+      System
+    description: >-
+      In-depth analysis of the architecture design, core components, and
+      implementation details of the T-agent multi-agent collaborative framework.
+  ja-JP:
+    title: T-agentアーキテクチャ設計：マルチエージェント協調システムの構築方法
+    description: T-agentマルチエージェント協調フレームワークのアーキテクチャ設計、コアコンポーネント、実装詳細について深く解説します。
+  ko-KR:
+    title: 'T-agent 아키텍처 설계: 다중 에이전트 협업 시스템 구축 방법'
+    description: 'T-agent 다중 에이전트 협업 프레임워크의 아키텍처 설계, 핵심 구성 요소 및 구현 세부 사항에 대한 심층 분석입니다.'
+  en-GB:
+    title: >-
+      T-agent Architecture Design: How to Build a Multi-Agent Collaborative
+      System
+    description: >-
+      In-depth analysis of the architecture design, core components, and
+      implementation details of the T-agent multi-agent collaborative framework.
 ---
 
 ## 什么是 T-agent

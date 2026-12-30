@@ -1,11 +1,46 @@
 ---
-title: "Hack for Humanity 今日 23:45 EDT 截止：健康赛道最后一版怎么交"
-date: 2026-09-04T11:30:00+08:00
+title: 'Hack for Humanity 今日 23:45 EDT 截止：健康赛道最后一版怎么交'
+date: 2026-09-04T03:30:00.000Z
 draft: false
-description: "Devpost 显示 Hack for Humanity Summer 2026 提交截止为 9 月 4 日 23:45 EDT。仓库、四分钟视频和负责任 AI 说明必须在截止前齐套。"
-categories: ["hackathons"]
-tags: ["黑客松", "Devpost", "健康AI", "截止", "Demo"]
-image: "covers/hackathon.svg"
+description: >-
+  Devpost 显示 Hack for Humanity Summer 2026 提交截止为 9 月 4 日 23:45 EDT。仓库、四分钟视频和负责任
+  AI 说明必须在截止前齐套。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - Devpost
+  - 健康AI
+  - 截止
+  - Demo
+image: covers/hackathon.svg
+translations:
+  en-US:
+    title: >-
+      Hack for Humanity Submission Deadline Today at 23:45 EDT: How to Submit
+      the Final Version for the Health Track
+    description: >-
+      Per Devpost, the submission deadline for Hack for Humanity Summer 2026 is
+      23:45 EDT on September 4. The repository, 4-minute video, and responsible
+      AI statement must all be ready before the deadline.
+  ja-JP:
+    title: 'Hack for Humanity 本日 23:45 EDT 締切：ヘルス・トラック 最終版の提出方法'
+    description: >-
+      Devpostの情報によると、Hack for Humanity Summer 2026の提出締切は9月4日23:45
+      EDTです。リポジトリ、4分間の動画、責任あるAI説明文は締切前に全て揃える必要があります。
+  ko-KR:
+    title: 'Hack for Humanity 오늘 23:45 EDT 마감: 헬스 트랙 최종 제출 방법'
+    description: >-
+      Devpost에 따르면 Hack for Humanity Summer 2026의 제출 마감은 9월 4일 23:45 EDT입니다.
+      저장소, 4분 영상, 책임 있는 AI 설명 자료는 마감 전에 모두 갖춰야 합니다.
+  en-GB:
+    title: >-
+      Hack for Humanity Submission Deadline Today at 23:45 EDT: How to Submit
+      the Final Version for the Health Track
+    description: >-
+      Per Devpost, the submission deadline for Hack for Humanity Summer 2026 is
+      23:45 EDT on September 4. The repository, 4-minute video, and responsible
+      AI statement must all be ready before the deadline.
 ---
 
 ## 还来得及交，来不及大改

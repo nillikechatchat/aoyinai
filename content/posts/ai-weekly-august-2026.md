@@ -1,11 +1,51 @@
 ---
-title: "GPT-Live 上线后，8 月 AI 周报该关注哪些实时交互、赛事与机会"
-date: 2026-08-04T10:00:00+08:00
+title: GPT-Live 上线后，8 月 AI 周报该关注哪些实时交互、赛事与机会
+date: 2026-08-04T02:00:00.000Z
 draft: false
-description: "GPT-Live 采用全双工语音与异步任务委派；本期同步更新全站栏目入口与 2026 AI 赛事统计核验日期。"
-categories: ["tutorials", "market", "majors", "events", "hackathons", "cloud-deals", "t-agent", "inspiration"]
-tags: ["AI 周报", "GPT-Live", "实时语音", "OpenAI", "Agent", "赛事", "开发者"]
-image: "covers/agent-market-2026.svg"
+description: GPT-Live 采用全双工语音与异步任务委派；本期同步更新全站栏目入口与 2026 AI 赛事统计核验日期。
+categories:
+  - tutorials
+  - market
+  - majors
+  - events
+  - hackathons
+  - cloud-deals
+  - t-agent
+  - inspiration
+tags:
+  - AI 周报
+  - GPT-Live
+  - 实时语音
+  - OpenAI
+  - Agent
+  - 赛事
+  - 开发者
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      After GPT-Live Launch, What Real-Time Interactions, Events, and
+      Opportunities Should You Watch in the August AI Weekly Report?
+    description: >-
+      GPT-Live adopts full-duplex voice and asynchronous task delegation; this
+      issue also updates the full-site column entry and the verification date
+      for the 2026 AI event statistics.
+  ja-JP:
+    title: GPT-Live リリース後、8月のAI週報で注目すべきリアルタイムインタラクション、大会、機会は？
+    description: GPT-Live は全二重音声と非同期タスク委任を採用。今号では全サイトのカラムエントリと2026年AI大会統計の検証日を更新しています。
+  ko-KR:
+    title: 'GPT-Live 출시 후 8월 AI 주간보고서에서 주목할 실시간 상호작용, 대회 및 기회는?'
+    description: >-
+      GPT-Live는 전이중 음성과 비동기 작업 위임을 채택했습니다. 이번 호에서는 전 사이트 칼럼 진입점과 2026 AI 대회 통계
+      검증 날짜를 업데이트했습니다.
+  en-GB:
+    title: >-
+      After GPT-Live Launch, What Real-Time Interactions, Events, and
+      Opportunities Should You Watch in the August AI Weekly Report?
+    description: >-
+      GPT-Live adopts full-duplex voice and asynchronous task delegation; this
+      issue also updates the full-site column entry and the verification date
+      for the 2026 AI event statistics.
 ---
 
 ## 本周动态：实时交互开始要求重新设计 Agent 架构

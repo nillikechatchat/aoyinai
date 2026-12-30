@@ -1,15 +1,43 @@
 ---
-title: "延迟税：tokens 便宜之后，用户还在等什么"
-date: 2026-10-09T10:00:00+08:00
+title: 延迟税：tokens 便宜之后，用户还在等什么
+date: 2026-10-09T02:00:00.000Z
 draft: false
-description: "单价已经打到厘级，产品体验却仍卡在首 token 和尾延迟。本文把推理成本拆成钱、时间和排队，给出三档产品各自该买什么。"
-categories: ["market"]
-tags: ["推理", "延迟", "成本"]
-image: "covers/market-2026.svg"
+description: 单价已经打到厘级，产品体验却仍卡在首 token 和尾延迟。本文把推理成本拆成钱、时间和排队，给出三档产品各自该买什么。
+categories:
+  - market
+tags:
+  - 推理
+  - 延迟
+  - 成本
+image: covers/market-2026.svg
 cover:
-  image: "covers/market-2026.svg"
-  alt: "行业风向，观澜而动"
+  image: covers/market-2026.svg
+  alt: 行业风向，观澜而动
   hidden: false
+translations:
+  en-US:
+    title: 'Latency Tax: What Are Users Still Waiting For Now That Tokens Are Cheap'
+    description: >-
+      Unit prices have dropped to the cent level, but product experience is
+      still stuck on first-token latency and tail latency. This article breaks
+      down inference costs into money, time, and queuing, and tells you what
+      each of the three product tiers should buy.
+  ja-JP:
+    title: レイテンシ税：トークンが安くなった今、ユーザーは何を待っているのか
+    description: >-
+      単価は厘単位まで下がったものの、製品体験は依然としてファーストトークン遅延とテール遅延で停滞している。本記事では推論コストを費用・時間・待ち行列に分解し、3つの製品ティアがそれぞれ購入すべきかを提示する。
+  ko-KR:
+    title: '지연세: 토큰 가격이 싸진 지금, 사용자들은 무엇을 기다리고 있는가'
+    description: >-
+      단가는 리(厘) 단위까지 떨어졌지만 제품 경험은 여전히 첫 토큰 지연과 테일 지연에서 막혀 있다. 본 문서는 추론 비용을 비용,
+      시간, 대기열로 분해하고 3가지 제품 등급 각각이 구매해야 할 것을 제시한다.
+  en-GB:
+    title: 'Latency Tax: What Are Users Still Waiting For Now That Tokens Are Cheap'
+    description: >-
+      Unit prices have dropped to the cent level, but product experience is
+      still stuck on first-token latency and tail latency. This article breaks
+      down inference costs into money, time, and queuing, and tells you what
+      each of the three product tiers should buy.
 ---
 
 ## 一、账单降了，进度条还在转

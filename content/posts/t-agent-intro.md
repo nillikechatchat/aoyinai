@@ -1,15 +1,36 @@
 ---
-title: "T-agent：我正在做的多智能体协作框架"
-date: 2026-06-26T20:00:00+08:00
+title: T-agent：我正在做的多智能体协作框架
+date: 2026-06-26T12:00:00.000Z
 draft: false
-description: "T-agent 是一个面向研究场景的多智能体协作框架。"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "开源项目"]
-image: "covers/t-agent.svg"
+description: T-agent 是一个面向研究场景的多智能体协作框架。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - 开源项目
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "T-agent"
+  image: covers/t-agent.svg
+  alt: T-agent
   hidden: false
+translations:
+  en-US:
+    title: 'T-agent: The Multi-Agent Collaboration Framework I''m Developing'
+    description: >-
+      T-agent is a multi-agent collaboration framework designed for research
+      scenarios.
+  ja-JP:
+    title: T-agent：私が開発中のマルチエージェント協調フレームワーク
+    description: T-agentは研究シーン向けのマルチエージェント協調フレームワークです。
+  ko-KR:
+    title: 'T-agent: 제가 개발 중인 멀티 에이전트 협업 프레임워크'
+    description: T-agent는 연구 환경을 위한 멀티 에이전트 협업 프레임워크입니다.
+  en-GB:
+    title: 'T-agent: The Multi-Agent Collaboration Framework I''m Developing'
+    description: >-
+      T-agent is a multi-agent collaboration framework designed for research
+      scenarios.
 ---
 
 ## 项目初衷

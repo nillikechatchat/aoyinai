@@ -1,11 +1,43 @@
 ---
-title: "国产 GPU 云服务器对比：2026 年在哪里跑模型最划算"
-date: 2026-07-11T16:30:00+08:00
+title: 国产 GPU 云服务器对比：2026 年在哪里跑模型最划算
+date: 2026-07-11T08:30:00.000Z
 draft: false
-description: "对比 2026 年主流国产 GPU 云服务器平台的价格、性能和适用场景，帮你找到最划算的算力方案。"
-categories: ["cloud-deals"]
-tags: ["算力", "GPU", "云服务器", "国产", "对比"]
-image: "covers/agent-market-2026.svg"
+description: 对比 2026 年主流国产 GPU 云服务器平台的价格、性能和适用场景，帮你找到最划算的算力方案。
+categories:
+  - cloud-deals
+tags:
+  - 算力
+  - GPU
+  - 云服务器
+  - 国产
+  - 对比
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      Comparison of Chinese Domestic GPU Cloud Servers: The Most Cost-Effective
+      Place to Run Models in 2026
+    description: >-
+      We compare the prices, performance, and applicable scenarios of mainstream
+      Chinese domestic GPU cloud server platforms in 2026 to help you find the
+      most cost-effective computing power solution.
+  ja-JP:
+    title: 中国製GPUクラウドサーバー比較：2026年、モデル実行にもっともコストパフォーマンスが良いのはどこか
+    description: >-
+      2026年の主流な中国製GPUクラウドサーバープラットフォームの価格、性能、適用シーンを比較し、最もコストパフォーマンスの高い計算リソースプランを見つけるお手伝いをします。
+  ko-KR:
+    title: '중국산 GPU 클라우드 서버 비교: 2026년 모델 실행에 가장 비용 효율적인 곳은 어디인가'
+    description: >-
+      2026년 주요 중국산 GPU 클라우드 서버 플랫폼의 가격, 성능, 적용 시나리오를 비교하여 가장 비용 효율적인 컴퓨팅 리소스
+      솔루션을 찾을 수 있도록 도와드립니다.
+  en-GB:
+    title: >-
+      Comparison of Chinese Domestic GPU Cloud Servers: The Most Cost-Effective
+      Place to Run Models in 2026
+    description: >-
+      We compare the prices, performance, and applicable scenarios of mainstream
+      Chinese domestic GPU cloud server platforms in 2026 to help you find the
+      most cost-effective computing power solution.
 ---
 
 ## 为什么关注国产 GPU 云

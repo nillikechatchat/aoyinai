@@ -1,11 +1,45 @@
 ---
-title: "黑客松速成技术选型：48 小时内稳定交付的栈怎么配"
-date: 2026-08-17T10:00:00+08:00
+title: 黑客松速成技术选型：48 小时内稳定交付的栈怎么配
+date: 2026-08-17T02:00:00.000Z
 draft: false
-description: "黑客松最大的风险是技术栈不熟导致交付不稳。从语言、框架到部署，给出 48 小时内能稳定跑完 Demo 的选型建议。"
-categories: ["hackathons"]
-tags: ["黑客松", "技术选型", "快速原型", "部署", "Demo"]
-image: "covers/hackathon.svg"
+description: 黑客松最大的风险是技术栈不熟导致交付不稳。从语言、框架到部署，给出 48 小时内能稳定跑完 Demo 的选型建议。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 技术选型
+  - 快速原型
+  - 部署
+  - Demo
+image: covers/hackathon.svg
+translations:
+  en-US:
+    title: >-
+      Hackathon Quick Tech Stack Selection: How to Configure a Stack for Stable
+      Delivery Within 48 Hours
+    description: >-
+      The biggest risk in hackathons is unstable delivery caused by
+      unfamiliarity with the tech stack. We provide selection recommendations
+      covering languages, frameworks, and deployment that can run a stable demo
+      within 48 hours.
+  ja-JP:
+    title: ハッカソン向けクイック技術スタック選定：48時間以内に安定してデリバリーできるスタックの構成方法
+    description: >-
+      ハッカソンにおける最大のリスクは、技術スタックに不慣れであることに起因するデリバリーの不安定化です。言語、フレームワーク、デプロイメントまで、48時間以内に安定してデモを実行可能な選定提案を紹介します。
+  ko-KR:
+    title: '해커톤 빠른 기술 스택 선정: 48시간 내 안정적으로 전달할 수 있는 스택 구성 방법'
+    description: >-
+      해커톤에서 가장 큰 리스크는 기술 스택에 익숙하지 않아 전달이 불안정해지는 것입니다. 언어, 프레임워크, 배포까지 48시간 내
+      안정적으로 데모를 실행할 수 있는 선정 제안을 드립니다.
+  en-GB:
+    title: >-
+      Hackathon Quick Tech Stack Selection: How to Configure a Stack for Stable
+      Delivery Within 48 Hours
+    description: >-
+      The biggest risk in hackathons is unstable delivery caused by
+      unfamiliarity with the tech stack. We provide selection recommendations
+      covering languages, frameworks, and deployment that can run a stable demo
+      within 48 hours.
 ---
 
 ## 技术选型决定你死在哪一晚

@@ -1,11 +1,42 @@
 ---
-title: "AI 方向研究生选导师指南：如何找到适合你的导师"
-date: 2026-07-11T17:30:00+08:00
+title: AI 方向研究生选导师指南：如何找到适合你的导师
+date: 2026-07-11T09:30:00.000Z
 draft: false
-description: "从研究方向、发表记录、学生去向、导师风格四个维度，系统分析如何选择 AI 方向的研究生导师，避免踩坑。"
-categories: ["majors"]
-tags: ["升学", "研究生", "导师选择", "AI", "科研"]
-image: "covers/ai-major-guide.svg"
+description: 从研究方向、发表记录、学生去向、导师风格四个维度，系统分析如何选择 AI 方向的研究生导师，避免踩坑。
+categories:
+  - majors
+tags:
+  - 升学
+  - 研究生
+  - 导师选择
+  - AI
+  - 科研
+image: covers/ai-major-guide.svg
+translations:
+  ja-JP:
+    title: AI分野の大学院生向け指導教員選びガイド：自分に合った指導教員を見つける方法
+    description: 研究方向、発表記録、学生の進路、指導教員のスタイルの4つの観点から、AI分野の大学院指導教員の選び方と落とし穴を回避する方法をシステム的に分析する。
+  en-US:
+    title: >-
+      AI-Focused Graduate Students' Guide to Choosing an Advisor: How to Find
+      the Right Advisor for You
+    description: >-
+      Systematically analyze how to choose a graduate advisor in the AI field
+      from four dimensions: research direction, publication record, student
+      outcomes, and advisor style, to avoid pitfalls.
+  ko-KR:
+    title: 'AI 방향 대학원생 지도교수 선택 가이드: 나에게 맞는 지도교수를 찾는 방법'
+    description: >-
+      연구 방향, 발표 실적, 졸업생 진로, 지도교수 스타일 네 가지 차원에서 AI 분야 대학원 지도교수를 선택하는 방법을 체계적으로
+      분석하고, 함정을 피하는 방법을 안내합니다.
+  en-GB:
+    title: >-
+      AI-Focused Graduate Students' Guide to Choosing an Advisor: How to Find
+      the Right Advisor for You
+    description: >-
+      Systematically analyze how to choose a graduate advisor in the AI field
+      from four dimensions: research direction, publication record, student
+      outcomes, and advisor style, to avoid pitfalls.
 ---
 
 ## 引言

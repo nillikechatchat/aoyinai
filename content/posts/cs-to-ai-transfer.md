@@ -1,15 +1,47 @@
 ---
-title: "转专业读 AI：必须补的五门，可以后置的三门"
-date: 2026-10-09T10:00:00+08:00
+title: 转专业读 AI：必须补的五门，可以后置的三门
+date: 2026-10-09T02:00:00.000Z
 draft: false
-description: "从软件、自动化、数学转到人工智能，最容易在「补课清单」上迷路。本文按优先级给出必补与可后置，并附一个学期的课表草案。"
-categories: ["majors"]
-tags: ["转专业", "课程", "补课"]
-image: "covers/ai-major.svg"
+description: 从软件、自动化、数学转到人工智能，最容易在「补课清单」上迷路。本文按优先级给出必补与可后置，并附一个学期的课表草案。
+categories:
+  - majors
+tags:
+  - 转专业
+  - 课程
+  - 补课
+image: covers/ai-major.svg
 cover:
-  image: "covers/ai-major.svg"
-  alt: "升学择业，知止而后定"
+  image: covers/ai-major.svg
+  alt: 升学择业，知止而后定
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Switching Majors to Study AI: 5 Required Make-Up Courses, 3 That Can Be
+      Postponed
+    description: >-
+      Students switching to AI from software, automation, or mathematics are
+      most likely to get lost on their "make-up course list". This article ranks
+      required and postponable courses by priority, and includes a draft
+      semester schedule.
+  ja-JP:
+    title: AI専攻に転向する場合：必修の補講5科目、後回し可能な3科目
+    description: >-
+      ソフトウェア、オートメーション、数学の各専攻からAIに転向する場合、「補講リスト」で迷いやすい。本記事は優先度順に必修科目と後回し可能な科目を紹介し、1学期の時間割案も掲載している。
+  ko-KR:
+    title: 'AI 전공으로 전과하기: 필수 보충 과목 5개, 미뤄도 되는 3개'
+    description: >-
+      소프트웨어, 자동화, 수학 전공에서 AI로 전과할 경우 '보충 과목 목록'에서 길을 잃기 쉽다. 본 글은 우선순위에 따라 필수 보충
+      과목과 미뤄도 되는 과목을 정리하고, 한 학기 시간표 초안도 함께 제공한다.
+  en-GB:
+    title: >-
+      Switching Majors to Study AI: 5 Required Make-Up Courses, 3 That Can Be
+      Postponed
+    description: >-
+      Students switching to AI from software, automation, or mathematics are
+      most likely to get lost on their "make-up course list". This article ranks
+      required and postponable courses by priority, and includes a draft
+      semester schedule.
 ---
 
 ## 一、别从「深度学习」开始

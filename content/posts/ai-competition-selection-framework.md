@@ -1,15 +1,50 @@
 ---
-title: "AI 赛事信息太杂？用一张筛选表把报名机会变成参赛计划"
-date: 2026-07-28T10:00:00+08:00
+title: AI 赛事信息太杂？用一张筛选表把报名机会变成参赛计划
+date: 2026-07-28T02:00:00.000Z
 draft: false
-description: "面对持续更新的 AI 赛事公告，用官方核验、机会评分、首周验证和提交前检查四步，把零散报名信息转化为可执行的参赛计划。"
-categories: ["events"]
-tags: ["AI赛事", "Kaggle", "Agent", "竞赛方法论", "作品集", "开源"]
-image: "covers/ai-competitions-2026.svg"
+description: 面对持续更新的 AI 赛事公告，用官方核验、机会评分、首周验证和提交前检查四步，把零散报名信息转化为可执行的参赛计划。
+categories:
+  - events
+tags:
+  - AI赛事
+  - Kaggle
+  - Agent
+  - 竞赛方法论
+  - 作品集
+  - 开源
+image: covers/ai-competitions-2026.svg
 cover:
-  image: "covers/ai-competitions-2026.svg"
-  alt: "AI 赛事筛选框架"
+  image: covers/ai-competitions-2026.svg
+  alt: AI 赛事筛选框架
   hidden: false
+translations:
+  ko-KR:
+    title: AI 대회 정보가 너무 복잡해? 필터표 하나로 참가 기회를 출전 계획으로 바꿔보세요.
+    description: >-
+      지속적으로 업데이트되는 AI 대회 공고에 대응해 공식 검증, 기회 평가, 첫 주 검증, 제출 전 검사 4단계를 활용하면 산발적인 접수
+      정보를 실행 가능한 참가 계획으로 전환할 수 있습니다.
+  en-US:
+    title: >-
+      Overwhelmed by messy AI competition info? Use a filtering table to turn
+      registration opportunities into your competition plan.
+    description: >-
+      Faced with continuously updated AI competition announcements, use the four
+      steps of official verification, opportunity scoring, first-week
+      verification, and pre-submission check to convert scattered registration
+      information into actionable competition plans.
+  ja-JP:
+    title: AIコンテストの情報が多すぎて整理しにくい？1枚のスクリーニング表を使ってエントリー機会を参加計画に変えよう
+    description: >-
+      常に更新されるAI大会の告知に対し、公式検証・機会スコアリング・初週検証・提出前チェックの4つのステップで、断片化された申込情報を実行可能な参加計画に変換する。
+  en-GB:
+    title: >-
+      Overwhelmed by messy AI competition info? Use a filtering table to turn
+      registration opportunities into your competition plan.
+    description: >-
+      Faced with continuously updated AI competition announcements, use the four
+      steps of official verification, opportunity scoring, first-week
+      verification, and pre-submission check to convert scattered registration
+      information into actionable competition plans.
 ---
 
 AI 赛事的难点通常不在于发现一条公告，而在于判断它是否值得投入。报名页面里的奖金、赛道和截止日期很醒目，真正影响结果的往往是题目匹配度、可交付性与剩余迭代周期。

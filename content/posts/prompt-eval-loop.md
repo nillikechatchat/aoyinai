@@ -1,15 +1,41 @@
 ---
-title: "提示词也要有回归：用 50 条样本管住「感觉更好了」"
-date: 2026-10-09T10:00:00+08:00
+title: 提示词也要有回归：用 50 条样本管住「感觉更好了」
+date: 2026-10-09T02:00:00.000Z
 draft: false
-description: "改一句提示词，线上就换一张脸。本文给出一套最小评测回路：样本、断言、对比、冻结，让提示词改动像代码一样可回滚。"
-categories: ["tutorials"]
-tags: ["提示词", "评测", "回归"]
-image: "covers/llm-basics.svg"
+description: 改一句提示词，线上就换一张脸。本文给出一套最小评测回路：样本、断言、对比、冻结，让提示词改动像代码一样可回滚。
+categories:
+  - tutorials
+tags:
+  - 提示词
+  - 评测
+  - 回归
+image: covers/llm-basics.svg
 cover:
-  image: "covers/llm-basics.svg"
-  alt: "格物致知，学而时习"
+  image: covers/llm-basics.svg
+  alt: 格物致知，学而时习
   hidden: false
+translations:
+  en-US:
+    title: 'Prompts Need Regression Too: Use 50 Samples to Rein In ''Feels Better'''
+    description: >-
+      Tweak a single prompt line and the live output changes entirely. This
+      article presents a minimal evaluation loop: samples, assertions,
+      comparison, and freezing, making prompt changes as rollbackable as code.
+  ja-JP:
+    title: プロンプトにも回帰が必要だ：50件のサンプルで「感じが良くなった」を押さえる
+    description: >-
+      プロンプトを1行変更するだけで、本番環境の出力がガラリと変わる。本記事では、サンプル・アサーション・比較・凍結からなる最小限の評価ループを紹介し、プロンプトの変更をコードと同じようにロールバック可能にする。
+  ko-KR:
+    title: '프롬프트에도 회귀가 필요하다: 50개 샘플로 ''더 좋아진 것 같다''는 느낌을 통제하다'
+    description: >-
+      프롬프트를 한 줄만 수정해도 실제 서비스의 출력이 완전히 바뀐다. 본 글에서는 샘플, 어설션, 비교, 동결로 구성된 최소 평가 루프를
+      소개해 프롬프트 수정을 코드처럼 롤백할 수 있도록 안내한다.
+  en-GB:
+    title: 'Prompts Need Regression Too: Use 50 Samples to Rein In ''Feels Better'''
+    description: >-
+      Tweak a single prompt line and the live output changes entirely. This
+      article presents a minimal evaluation loop: samples, assertions,
+      comparison, and freezing, making prompt changes as rollbackable as code.
 ---
 
 ## 一、体感是骗子

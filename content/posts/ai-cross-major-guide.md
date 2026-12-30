@@ -1,11 +1,42 @@
 ---
-title: "AI 跨考指南：非科班如何进入人工智能领域"
-date: 2026-07-11T11:00:00+08:00
+title: AI 跨考指南：非科班如何进入人工智能领域
+date: 2026-07-11T03:00:00.000Z
 draft: false
-description: "数学、物理、电子、自动化、甚至文科背景的同学，如何系统地跨考 AI 方向研究生？路径、资源和避坑指南。"
-categories: ["majors"]
-tags: ["升学", "跨考", "考研", "AI", "转行"]
-image: "covers/ai-major-guide.svg"
+description: 数学、物理、电子、自动化、甚至文科背景的同学，如何系统地跨考 AI 方向研究生？路径、资源和避坑指南。
+categories:
+  - majors
+tags:
+  - 升学
+  - 跨考
+  - 考研
+  - AI
+  - 转行
+image: covers/ai-major-guide.svg
+translations:
+  ja-JP:
+    title: AI他分野受験ガイド：非情報系がAI分野へ参入する方法
+    description: 数学、物理、電子、自動化、さらには文系背景の学生が、AI分野の大学院に系統的に跨受験するには？ ルート、リソース、落とし穴回避ガイド。
+  ko-KR:
+    title: 'AI 전과 가이드: 비전공자가 인공지능 분야에 진입하는 방법'
+    description: >-
+      수학, 물리, 전자, 자동화, 심지어 인문계열 배경의 학생들이 어떻게 체계적으로 AI 분야 대학원에 전과 진학할 수 있을까? 진로,
+      자료 및 피해야 할 함정 가이드.
+  en-US:
+    title: >-
+      AI Cross-Major Graduate Entrance Exam Guide: How Non-Computer Science
+      Majors Can Break Into the AI Field
+    description: >-
+      How can students with backgrounds in mathematics, physics, electronics,
+      automation, or even liberal arts systematically cross-apply for AI
+      graduate programs? Roadmap, Resources, and Pitfall Avoidance Guide.
+  en-GB:
+    title: >-
+      AI Cross-Major Graduate Entrance Exam Guide: How Non-Computer Science
+      Majors Can Break Into the AI Field
+    description: >-
+      How can students with backgrounds in mathematics, physics, electronics,
+      automation, or even liberal arts systematically cross-apply for AI
+      graduate programs? Roadmap, Resources, and Pitfall Avoidance Guide.
 ---
 
 ## 跨考 AI 的现实

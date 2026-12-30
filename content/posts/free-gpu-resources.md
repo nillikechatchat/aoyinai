@@ -1,15 +1,46 @@
 ---
-title: "2026 年免费 GPU 资源汇总：开发者的算力福利"
-date: 2026-07-02T15:00:00+08:00
+title: 2026 年免费 GPU 资源汇总：开发者的算力福利
+date: 2026-07-02T07:00:00.000Z
 draft: false
-description: "整理各大云平台、开源社区提供的免费 GPU 资源，帮助开发者零成本入门深度学习。"
-categories: ["cloud-deals"]
-tags: ["GPU", "免费资源", "云计算", "深度学习"]
-image: "covers/free-gpu.svg"
+description: 整理各大云平台、开源社区提供的免费 GPU 资源，帮助开发者零成本入门深度学习。
+categories:
+  - cloud-deals
+tags:
+  - GPU
+  - 免费资源
+  - 云计算
+  - 深度学习
+image: covers/free-gpu.svg
 cover:
-  image: "covers/free-gpu.svg"
-  alt: "免费GPU"
+  image: covers/free-gpu.svg
+  alt: 免费GPU
   hidden: false
+translations:
+  en-US:
+    title: >-
+      2026 Free GPU Resource Compilation: Computing Power Benefits for
+      Developers
+    description: >-
+      A compilation of free GPU resources from major cloud platforms and open
+      source communities to help developers get started with deep learning at
+      zero cost.
+  ja-JP:
+    title: 2026年 無料GPUリソースまとめ：開発者のための計算リソース特典
+    description: >-
+      主要なクラウドプラットフォームやオープンソースコミュニティが提供する無料GPUリソースを整理し、開発者がディープラーニングをゼロコストで始められるようサポートします。
+  ko-KR:
+    title: '2026년 무료 GPU 자원 총정리: 개발자를 위한 컴퓨팅 파워 혜택'
+    description: >-
+      주요 클라우드 플랫폼과 오픈소스 커뮤니티에서 제공하는 무료 GPU 자원을 정리하여, 개발자가 딥러닝을 무료로 시작할 수 있도록
+      돕습니다.
+  en-GB:
+    title: >-
+      2026 Free GPU Resource Compilation: Computing Power Benefits for
+      Developers
+    description: >-
+      A compilation of free GPU resources from major cloud platforms and open
+      source communities to help developers get started with deep learning at
+      zero cost.
 ---
 
 ## 一句话结论

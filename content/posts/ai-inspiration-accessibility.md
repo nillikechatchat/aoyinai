@@ -1,11 +1,45 @@
 ---
-title: "AI + 无障碍：让「找一个能进去的门」不再是一种奢望"
-date: 2026-07-02T14:00:00+08:00
+title: AI + 无障碍：让「找一个能进去的门」不再是一种奢望
+date: 2026-07-02T06:00:00.000Z
 draft: false
-description: "从轮椅用户找不到场馆入口的困境出发，探讨 AI 如何降低无障碍信息采集和适配的门槛，以及每个人为什么都应该关注这件事。"
-categories: ["inspiration"]
-tags: ["灵感", "无障碍", "AI公益", "渐冻症", "适老化"]
-image: "covers/ai-competitions-2026.svg"
+description: 从轮椅用户找不到场馆入口的困境出发，探讨 AI 如何降低无障碍信息采集和适配的门槛，以及每个人为什么都应该关注这件事。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 无障碍
+  - AI公益
+  - 渐冻症
+  - 适老化
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      AI + Accessibility: "Finding a door you can actually enter" is no longer a
+      luxury.
+    description: >-
+      Starting from the dilemma of wheelchair users being unable to find venue
+      entrances, it explores how AI can lower the barriers to accessibility
+      information collection and adaptation, and why everyone should care about
+      this issue.
+  ja-JP:
+    title: AI + バリアフリー：「入れるドアを見つけることがもはや贅沢ではなくなる」
+    description: >-
+      車椅子ユーザーが会場の入口を見つけられないという課題を出発点に、AIがバリアフリー情報の収集・適応のハードルをどう低減するかを探り、誰もがこの事柄に注目すべき理由についても考察する
+  ko-KR:
+    title: 'AI + 무장애: 이제 「들어갈 수 있는 문 찾기」가 더 이상 사치가 아니다'
+    description: >-
+      휠체어 사용자가 시설 출입구를 찾지 못하는 어려움을 출발점으로, AI가 무장애 정보 수집과 맞춤화의 장벽을 낮추는 방법을 살펴보고
+      모든 사람이 이 문제에 주목해야 하는 이유도 함께 다룹니다.
+  en-GB:
+    title: >-
+      AI + Accessibility: "Finding a door you can actually enter" is no longer a
+      luxury.
+    description: >-
+      Starting from the dilemma of wheelchair users being unable to find venue
+      entrances, it explores how AI can lower the barriers to accessibility
+      information collection and adaptation, and why everyone should care about
+      this issue.
 ---
 
 ## 一个进不去的门

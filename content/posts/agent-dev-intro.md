@@ -1,11 +1,44 @@
 ---
-title: "AI Agent 开发入门：从第一个工具调用到多步推理"
-date: 2026-07-11T10:00:00+08:00
+title: AI Agent 开发入门：从第一个工具调用到多步推理
+date: 2026-07-11T02:00:00.000Z
 draft: false
-description: "Agent 是 2026 年 AI 应用的核心范式。本文从零开始，带你理解 Agent 的本质、核心组件和第一个可运行的 Agent。"
-categories: ["tutorials"]
-tags: ["教程", "Agent", "Function Calling", "LangChain", "工具调用"]
-image: "covers/llm-basics.svg"
+description: Agent 是 2026 年 AI 应用的核心范式。本文从零开始，带你理解 Agent 的本质、核心组件和第一个可运行的 Agent。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - Agent
+  - Function Calling
+  - LangChain
+  - 工具调用
+image: covers/llm-basics.svg
+translations:
+  en-US:
+    title: >-
+      Getting Started with AI Agent Development: From the First Tool Call to
+      Multi-Step Reasoning
+    description: >-
+      Agent is the core paradigm of AI applications in 2026. This article starts
+      from scratch to walk you through the essence of Agent, its core
+      components, and the first runnable Agent.
+    available: true
+  ja-JP:
+    title: AI Agent 開発入門：最初のツール呼び出しから多段階推論まで
+    description: >-
+      Agentは2026年のAIアプリケーションの核心的パラダイムです。本記事はゼロから、Agentの本質・核心コンポーネント・そして最初に実行可能なAgentについて理解できるよう解説します。
+  en-GB:
+    title: >-
+      Getting Started with AI Agent Development: From the First Tool Call to
+      Multi-Step Reasoning
+    description: >-
+      Agent is the core paradigm of AI applications in 2026. This article starts
+      from scratch to walk you through the essence of Agent, its core
+      components, and the first runnable Agent.
+  ko-KR:
+    title: 'AI Agent 개발 입문: 첫 번째 도구 호출부터 다단계 추론까지'
+    description: >-
+      Agent는 2026년 AI 애플리케이션의 핵심 패러다임입니다. 이 글은 기초부터 시작해 Agent의 본질, 핵심 구성 요소는 물론
+      첫 실행 가능한 Agent까지 이해할 수 있도록 안내합니다.
 ---
 
 ## Agent 不是聊天机器人

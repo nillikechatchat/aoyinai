@@ -1,15 +1,46 @@
 ---
-title: "2026 年 AI Agent 市场爆发：从概念到落地的拐点"
-date: 2026-07-02T11:00:00+08:00
+title: 2026 年 AI Agent 市场爆发：从概念到落地的拐点
+date: 2026-07-02T03:00:00.000Z
 draft: false
-description: "深度分析 AI Agent 市场现状、主要玩家、商业模式和未来趋势，揭示从概念验证到规模化落地的关键转折点。"
-categories: ["market"]
-tags: ["市场分析", "Agent", "AI应用", "行业洞察"]
-image: "covers/agent-market.svg"
+description: 深度分析 AI Agent 市场现状、主要玩家、商业模式和未来趋势，揭示从概念验证到规模化落地的关键转折点。
+categories:
+  - market
+tags:
+  - 市场分析
+  - Agent
+  - AI应用
+  - 行业洞察
+image: covers/agent-market.svg
 cover:
-  image: "covers/agent-market.svg"
-  alt: "AI Agent 市场"
+  image: covers/agent-market.svg
+  alt: AI Agent 市场
   hidden: false
+translations:
+  en-US:
+    title: >-
+      The 2026 AI Agent Market Boom: The Turning Point from Concept to
+      Real-World Deployment
+    description: >-
+      In-Depth Analysis of the AI Agent Market: Current State, Key Players,
+      Business Models, and Future Trends, Uncovering the Critical Inflection
+      Point from Proof of Concept to Large-Scale Deployment
+    available: true
+  ja-JP:
+    title: 2026年 AI Agent 市場爆発：概念から実用化への転換点
+    description: AI Agent市場の現状、主要プレイヤー、ビジネスモデル、今後のトレンドを深く分析し、概念実証から大規模実用化への重要な転換点を明らかにします。
+  ko-KR:
+    title: '2026년 AI Agent 시장 폭발: 개념에서 실현으로의 전환점'
+    description: >-
+      AI Agent 시장 현황, 주요 플레이어, 비즈니스 모델, 미래 트렌드를 심층 분석하여 개념 증명에서 대규모 실현으로의 핵심
+      전환점을 밝힙니다.
+  en-GB:
+    title: >-
+      The 2026 AI Agent Market Boom: The Turning Point from Concept to
+      Real-World Deployment
+    description: >-
+      In-Depth Analysis of the AI Agent Market: Current State, Key Players,
+      Business Models, and Future Trends, Uncovering the Critical Inflection
+      Point from Proof of Concept to Large-Scale Deployment
 ---
 
 ## 一句话结论

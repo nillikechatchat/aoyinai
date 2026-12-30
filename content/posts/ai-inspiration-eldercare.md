@@ -1,11 +1,42 @@
 ---
-title: "AI + 养老：银发时代的普惠照护实验"
-date: 2026-08-17T09:00:00+08:00
+title: AI + 养老：银发时代的普惠照护实验
+date: 2026-08-17T01:00:00.000Z
 draft: false
-description: "老龄化社会里，AI 正在进入养老照护最吃紧的环节：跌倒监测、认知训练、慢病管理。从技术落地到人文边界，看看真实案例里 AI 怎么参与养老。"
-categories: ["inspiration"]
-tags: ["灵感", "养老", "银发经济", "康养", "AI 落地", "普惠科技"]
-image: "covers/inspiration.svg"
+description: 老龄化社会里，AI 正在进入养老照护最吃紧的环节：跌倒监测、认知训练、慢病管理。从技术落地到人文边界，看看真实案例里 AI 怎么参与养老。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 养老
+  - 银发经济
+  - 康养
+  - AI 落地
+  - 普惠科技
+image: covers/inspiration.svg
+translations:
+  en-US:
+    title: 'AI + Elderly Care: Inclusive Care Experiments in the Silver Age'
+    description: >-
+      In aging societies, AI is entering the most critical segments of elderly
+      care: fall monitoring, cognitive training, and chronic disease management.
+      From technology deployment to humanistic and ethical boundaries, see how
+      AI participates in elderly care through real cases.
+  ja-JP:
+    title: AI＋高齢者ケア：シルバー時代の包摂的ケア実験
+    description: >-
+      高齢化社会において、AIが高齢者ケアの最も緊急を要する部分に参入している：転倒監視、認知トレーニング、慢性疾患管理。技術の実装から人文的・倫理的境界まで、実際の事例でAIが高齢者ケアにどう関与しているかご覧ください。
+  ko-KR:
+    title: 'AI + 노인 돌봄: 실버 시대의 포용적 돌봄 실험'
+    description: >-
+      고령화 사회에서 AI가 노인 돌봄의 가장 시급한 부분에 진입하고 있다: 낙상 감지, 인지 훈련, 만성병 관리. 기술 적용에서
+      인문적·윤리적 경계까지, 실제 사례를 통해 AI가 노인 돌봄에 어떻게 참여하는지 살펴보자.
+  en-GB:
+    title: 'AI + Elderly Care: Inclusive Care Experiments in the Silver Age'
+    description: >-
+      In aging societies, AI is entering the most critical segments of elderly
+      care: fall monitoring, cognitive training, and chronic disease management.
+      From technology deployment to humanistic and ethical boundaries, see how
+      AI participates in elderly care through real cases.
 ---
 
 ## 养老的缺口，恰恰是 AI 最擅长的部分

@@ -1,15 +1,45 @@
 ---
-title: "让模型稳定吐 JSON：约束解码、校验与一次重试"
-date: 2026-10-10T10:00:00+08:00
+title: 让模型稳定吐 JSON：约束解码、校验与一次重试
+date: 2026-10-10T02:00:00.000Z
 draft: false
-description: "下游要的是对象，不是散文。本文把「稳定结构化输出」拆成三层：契约、约束、失败回补，并给出一套可抄的最小循环。"
-categories: ["tutorials"]
-tags: ["JSON", "结构化输出", "约束解码"]
-image: "covers/llm-basics.svg"
+description: 下游要的是对象，不是散文。本文把「稳定结构化输出」拆成三层：契约、约束、失败回补，并给出一套可抄的最小循环。
+categories:
+  - tutorials
+tags:
+  - JSON
+  - 结构化输出
+  - 约束解码
+image: covers/llm-basics.svg
 cover:
-  image: "covers/llm-basics.svg"
-  alt: "格物致知，学而时习"
+  image: covers/llm-basics.svg
+  alt: 格物致知，学而时习
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Make Models Reliably Output JSON: Constrained Decoding, Validation, and
+      One Retry
+    description: >-
+      Downstream needs objects, not prose. This article breaks down 'reliable
+      structured output' into three layers: contract, constraints, and failure
+      recovery, and provides a minimal copyable loop.
+  ja-JP:
+    title: モデルが安定してJSONを出力するように：制約付きデコード、検証、1回のリトライ
+    description: >-
+      下流工程が必要なのはオブジェクトであって、散文ではない。本記事では「安定した構造化出力」を3つの層（契約、制約、失敗回復）に分解し、コピー可能な最小ループを提案する。
+  ko-KR:
+    title: '모델이 안정적으로 JSON을 출력하도록 만들기: 제약 디코딩, 검증, 1회 재시도'
+    description: >-
+      다운스트림에서 필요한 것은 객체이지, 산문이 아니다. 본 문서는「안정적인 구조화된 출력」을 세 가지 계층(계약, 제약, 실패
+      회복)으로 분해하고, 복사 가능한 최소 루프를 제시한다.
+  en-GB:
+    title: >-
+      Make Models Reliably Output JSON: Constrained Decoding, Validation, and
+      One Retry
+    description: >-
+      Downstream needs objects, not prose. This article breaks down 'reliable
+      structured output' into three layers: contract, constraints, and failure
+      recovery, and provides a minimal copyable loop.
 ---
 
 ## 一、散文很美，程序很脆

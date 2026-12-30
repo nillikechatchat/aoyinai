@@ -1,15 +1,63 @@
 ---
-title: "AI 学习全景指南：专业、竞赛、算力与就业的 8 栏目地图"
-date: 2026-10-15T10:00:00+08:00
+title: AI 学习全景指南：专业、竞赛、算力与就业的 8 栏目地图
+date: 2026-10-15T02:00:00.000Z
 draft: false
-description: "把站点 8 个栏目串成一条从入门到就业的路：能力栈、行业信息素养、升学就业、竞赛活动、黑客松、算力优惠、T-agent 开源与灵感落地。以可核验的公开信息为据，教你在噪声里找到值得信的那一条。"
-categories: ["tutorials", "market", "majors", "events", "hackathons", "cloud-deals", "t-agent", "inspiration"]
-tags: ["学习路径", "AI", "升学就业", "竞赛", "信息素养"]
-image: "covers/ai-major.svg"
+description: >-
+  把站点 8 个栏目串成一条从入门到就业的路：能力栈、行业信息素养、升学就业、竞赛活动、黑客松、算力优惠、T-agent
+  开源与灵感落地。以可核验的公开信息为据，教你在噪声里找到值得信的那一条。
+categories:
+  - tutorials
+  - market
+  - majors
+  - events
+  - hackathons
+  - cloud-deals
+  - t-agent
+  - inspiration
+tags:
+  - 学习路径
+  - AI
+  - 升学就业
+  - 竞赛
+  - 信息素养
+image: covers/ai-major.svg
 cover:
-  image: "covers/ai-major.svg"
-  alt: "升学择业，知止而后定"
+  image: covers/ai-major.svg
+  alt: 升学择业，知止而后定
   hidden: false
+translations:
+  en-US:
+    title: >-
+      AI Learning Comprehensive Guide: 8-Column Map for Professional
+      Development, Competitions, Computing Power, and Employment
+    description: >-
+      Link the site's 8 columns into a clear path from beginner to employment:
+      skill stack, industry information literacy, further education and
+      employment, competition activities, hackathons, computing power discounts,
+      T-agent open source and inspiration implementation. Grounded in verifiable
+      public information, it teaches you to sift through noise to find reliable
+      content.
+  ja-JP:
+    title: AI学習総合ガイド：専門キャリア、コンテスト、演算リソース、就職の8カラムマップ
+    description: >-
+      サイトの8つのカラムを初心者から就職までの道のりに結びつけます：スキルスタック、業界情報リテラシー、進学・就職、コンテスト活動、ハッカソン、演算リソース割引、T-agentオープンソースとインスピレーションの実現。検証可能な公開情報に基づき、ノイズの中で信頼できる情報を見つける方法を解説します。
+  ko-KR:
+    title: 'AI 학습 종합 가이드: 전문 경력, 대회, 컴퓨팅 파워, 취업 8개 컬럼 맵'
+    description: >-
+      사이트의 8개 컬럼을 초보자에서 취업까지의 경로로 연결합니다: 스킬 스택, 산업 정보 리터러시, 진학·취업, 대회 활동, 해커톤,
+      컴퓨팅 파워 할인, T-agent 오픈소스 및 영감 실현. 검증 가능한 공개 정보를 바탕으로, 노이즈 속에서 신뢰할 만한 정보를 찾는
+      방법을 알려줍니다.
+  en-GB:
+    title: >-
+      AI Learning Comprehensive Guide: 8-Column Map for Professional
+      Development, Competitions, Computing Power, and Employment
+    description: >-
+      Link the site's 8 columns into a clear path from beginner to employment:
+      skill stack, industry information literacy, further education and
+      employment, competition activities, hackathons, computing power discounts,
+      T-agent open source and inspiration implementation. Grounded in verifiable
+      public information, it teaches you to sift through noise to find reliable
+      content.
 ---
 
 ## 一、地图与罗盘

@@ -1,11 +1,52 @@
 ---
-title: "GPT-5.6降价80%后的8月10日：AI学习、参赛与Agent项目怎么更新"
-date: 2026-08-10T10:00:00+08:00
+title: GPT-5.6降价80%后的8月10日：AI学习、参赛与Agent项目怎么更新
+date: 2026-08-10T02:00:00.000Z
 draft: false
-description: "基于 OpenAI、GOAI 与赛事主办方公开页面，更新模型成本、学习路径、近期赛事与 Agent 项目实践清单。"
-categories: ["tutorials", "market", "majors", "events", "hackathons", "cloud-deals", "t-agent", "inspiration"]
-tags: ["AI周报", "GPT-5.6", "GOAI", "AI赛事", "Agent", "学习", "算力"]
-image: "covers/agent-market-2026.svg"
+description: 基于 OpenAI、GOAI 与赛事主办方公开页面，更新模型成本、学习路径、近期赛事与 Agent 项目实践清单。
+categories:
+  - tutorials
+  - market
+  - majors
+  - events
+  - hackathons
+  - cloud-deals
+  - t-agent
+  - inspiration
+tags:
+  - AI周报
+  - GPT-5.6
+  - GOAI
+  - AI赛事
+  - Agent
+  - 学习
+  - 算力
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      August 10, After GPT-5.6's 80% Price Cut: How to Update AI Learning,
+      Competition Participation, and Agent Projects
+    description: >-
+      Based on public pages from OpenAI, GOAI and event organizers, update the
+      model cost, learning path, recent events, and Agent project practice
+      checklist.
+  ja-JP:
+    title: GPT-5.6が80%値下がりした8月10日：AI学習、コンテスト参加、Agentプロジェクトの更新方法
+    description: >-
+      OpenAI、GOAI、大会主催者の公開ページに基づき、モデルコスト、学習ロードマップ、最近の大会、Agentプロジェクト実践チェックリストを更新します。
+  ko-KR:
+    title: 'GPT-5.6 80% 가격 인하 후 8월 10일: AI 학습, 대회 참가 및 Agent 프로젝트 업데이트 방법'
+    description: >-
+      OpenAI, GOAI 및 대회 주최 측 공개 페이지를 기반으로 모델 비용, 학습 경로, 최근 대회, Agent 프로젝트 실습
+      체크리스트를 업데이트합니다.
+  en-GB:
+    title: >-
+      August 10, After GPT-5.6's 80% Price Cut: How to Update AI Learning,
+      Competition Participation, and Agent Projects
+    description: >-
+      Based on public pages from OpenAI, GOAI and event organizers, update the
+      model cost, learning path, recent events, and Agent project practice
+      checklist.
 ---
 
 ## 本周判断：把模型成本下降转成可验证的作品

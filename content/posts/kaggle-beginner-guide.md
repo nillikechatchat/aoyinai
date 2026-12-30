@@ -1,11 +1,44 @@
 ---
-title: "Kaggle 新手入门：从注册到第一枚奖牌的完整路径"
-date: 2026-07-11T15:30:00+08:00
+title: Kaggle 新手入门：从注册到第一枚奖牌的完整路径
+date: 2026-07-11T07:30:00.000Z
 draft: false
-description: "Kaggle 是全球最大的数据科学竞赛平台。本文为新手提供从注册账号到获得第一枚奖牌的完整指南。"
-categories: ["events"]
-tags: ["赛事", "Kaggle", "入门", "数据科学", "竞赛"]
-image: "covers/ai-competitions-2026.svg"
+description: Kaggle 是全球最大的数据科学竞赛平台。本文为新手提供从注册账号到获得第一枚奖牌的完整指南。
+categories:
+  - events
+tags:
+  - 赛事
+  - Kaggle
+  - 入门
+  - 数据科学
+  - 竞赛
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      Kaggle Beginner's Guide: The Complete Path from Registration to Your First
+      Medal
+    description: >-
+      Kaggle is the world's largest data science competition platform. This
+      article provides a complete guide for beginners, covering everything from
+      registering an account to earning your first medal.
+  ja-JP:
+    title: Kaggle 初心者入門：登録から最初のメダル獲得までの完全な道筋
+    description: >-
+      Kaggle
+      は世界最大のデータサイエンスコンペティションプラットフォームです。本記事は初心者向けに、アカウント登録から最初のメダルを獲得するまでの完全なガイドを提供します。
+  ko-KR:
+    title: 'Kaggle 초보자 입문: 가입부터 첫 메달 획득까지의 완전한 경로'
+    description: >-
+      Kaggle은 세계 최대의 데이터 과학 경쟁 플랫폼입니다. 본 글은 초보자를 위해 계정 가입부터 첫 메달을 획득하기까지의 완전한
+      가이드를 제공합니다.
+  en-GB:
+    title: >-
+      Kaggle Beginner's Guide: The Complete Path from Registration to Your First
+      Medal
+    description: >-
+      Kaggle is the world's largest data science competition platform. This
+      article provides a complete guide for beginners, covering everything from
+      registering an account to earning your first medal.
 ---
 
 ## Kaggle 是什么

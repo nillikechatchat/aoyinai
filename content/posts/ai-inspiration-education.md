@@ -1,11 +1,43 @@
 ---
-title: "AI + 教育：从「千人一面」到「千人千面」的学习革命"
-date: 2026-07-11T13:30:00+08:00
+title: AI + 教育：从「千人一面」到「千人千面」的学习革命
+date: 2026-07-11T05:30:00.000Z
 draft: false
-description: "传统教育是 1 个老师对 50 个学生讲同样的内容。AI 正在改变这个模式——每个学生都可以有一个理解自己的学习伙伴。"
-categories: ["inspiration"]
-tags: ["灵感", "教育", "个性化学习", "苏格拉底", "AI老师"]
-image: "covers/ai-competitions-2026.svg"
+description: 传统教育是 1 个老师对 50 个学生讲同样的内容。AI 正在改变这个模式——每个学生都可以有一个理解自己的学习伙伴。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 教育
+  - 个性化学习
+  - 苏格拉底
+  - AI老师
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      AI + Education: The Learning Revolution from 'One-Size-Fits-All' to
+      'Personalized for Every Learner'
+    description: >-
+      Traditional education has 1 teacher delivering the same content to 50
+      students. AI is changing this model — every student can have a learning
+      companion that understands them.
+  ja-JP:
+    title: AI + 教育：『画一的』から『個別最適化』への学習革命
+    description: >-
+      従来の教育では1人の教師が50人の生徒に同じ内容を教えていました。AIがこのモデルを変えようとしています——すべての生徒が自分を理解してくれる学習パートナーを持つことができるようになるのです。
+  ko-KR:
+    title: 'AI + 교육: ''획일적인 교육''에서 ''개인 맞춤형 교육''으로의 학습 혁명'
+    description: >-
+      전통적인 교육은 1명의 교사가 50명의 학생에게 같은 내용을 가르치는 방식이었습니다. AI가 이 방식을 바꾸고 있습니다 — 모든
+      학생이 자신을 이해해 주는 학습 파트너를 가질 수 있게 됩니다.
+  en-GB:
+    title: >-
+      AI + Education: The Learning Revolution from 'One-Size-Fits-All' to
+      'Personalized for Every Learner'
+    description: >-
+      Traditional education has 1 teacher delivering the same content to 50
+      students. AI is changing this model — every student can have a learning
+      companion that understands them.
 ---
 
 ## 一个老师 vs 五十个学生

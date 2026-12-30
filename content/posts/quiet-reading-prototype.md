@@ -1,11 +1,36 @@
 ---
-title: "为读到一半的人留个路标"
-date: "2026-12-17T07:50:00+08:00"
-categories: ["inspiration"]
-tags: ["灵感", "产品设计", "隐私"]
-description: "翻到文末的人也许只读了一半。给长文留一个本地段落标记，试试能否更快接上思路。"
-image: "/images/sky-cover-2.webp"
+title: 为读到一半的人留个路标
+date: '2026-12-17T07:50:00+08:00'
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 产品设计
+  - 隐私
+description: 翻到文末的人也许只读了一半。给长文留一个本地段落标记，试试能否更快接上思路。
+image: /images/sky-cover-2.webp
 draft: false
+translations:
+  en-US:
+    title: A Signpost for Those Who Stopped Reading Halfway
+    description: >-
+      People who flip to the end of an article may have only read half of it.
+      Leave a local paragraph marker for long-form content to see if you can
+      pick up the train of thought faster.
+  ja-JP:
+    title: 半分読んだ人への道しるべ
+    description: 記事の末尾に飛んだ人は、半分しか読んでいないかもしれません。長文にローカル段落マーカーを残して、思考の流れに早く沿えるか試してみましょう。
+  ko-KR:
+    title: 반만 읽은 사람들을 위한 이정표
+    description: >-
+      글 끝으로 넘어간 사람들은 아마 절반만 읽었을지도 몰라요. 장문에 로컬 단락 마커를 남겨서 생각의 흐름을 더 빨리 이어갈 수 있는지
+      확인해보세요.
+  en-GB:
+    title: A Signpost for Those Who Stopped Reading Halfway
+    description: >-
+      People who flip to the end of an article may have only read half of it.
+      Leave a local paragraph marker for long-form content to see if you can
+      pick up the train of thought faster.
 ---
 
 在公交车上读一篇拍夜景的教程，刚读到「手持时把快门再放慢一档」，你想知道作者用的是什么镜头。手指往下一拨，器材表果然在文末。车到站了，你锁上手机，另一只手去够背包的拉链。

@@ -1,11 +1,44 @@
 ---
-title: "AI + 方言就医：当奶奶用方言说出'哪里疼'，AI 能听懂吗？"
-date: 2026-07-02T17:00:00+08:00
+title: AI + 方言就医：当奶奶用方言说出'哪里疼'，AI 能听懂吗？
+date: 2026-07-02T09:00:00.000Z
 draft: false
-description: "中国有超过 7000 万人只说方言。当他们走进医院，语言障碍可能延误诊断。AI 方言理解正在打破这堵墙。"
-categories: ["inspiration"]
-tags: ["灵感", "方言", "医疗", "农村", "老龄化", "语音识别"]
-image: "covers/ai-competitions-2026.svg"
+description: 中国有超过 7000 万人只说方言。当他们走进医院，语言障碍可能延误诊断。AI 方言理解正在打破这堵墙。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 方言
+  - 医疗
+  - 农村
+  - 老龄化
+  - 语音识别
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      AI + Dialect Medical Consultation: Can AI Understand When Grandma Says
+      "Where Does It Hurt" in Dialect?
+    description: >-
+      In China, over 70 million people speak only dialects. When they go to
+      hospitals, language barriers can delay diagnosis. AI dialect understanding
+      is breaking down this barrier.
+  ja-JP:
+    title: AI＋方言での受診：おばあちゃんが方言で「どこが痛い」と言ったとき、AIは理解できる？
+    description: >-
+      中国には方言しか話さない人が7000万人以上いる。病院を訪れると、言語の壁が診断を遅らせる可能性がある。AIによる方言理解がその壁を打ち破りつつある。
+  ko-KR:
+    title: 'AI + 방언 진료: 할머니가 방언으로 "어디가 아프세요"라고 말할 때, AI가 알아들을 수 있을까?'
+    description: >-
+      중국에는 7천만 명 이상이 방언만 사용합니다. 그들이 병원을 방문할 때 언어 장벽이 진단을 지연시킬 수 있습니다. AI 방언 이해가
+      이 장벽을 허물고 있습니다.
+  en-GB:
+    title: >-
+      AI + Dialect Medical Consultation: Can AI Understand When Grandma Says
+      "Where Does It Hurt" in Dialect?
+    description: >-
+      In China, over 70 million people speak only dialects. When they go to
+      hospitals, language barriers can delay diagnosis. AI dialect understanding
+      is breaking down this barrier.
 ---
 
 ## 被语言挡住的就医路

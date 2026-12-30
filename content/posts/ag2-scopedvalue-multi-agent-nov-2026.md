@@ -1,15 +1,62 @@
 ---
-title: "AG2 1.3 把共享状态分成三种作用域：多智能体变量污染有了标准解法"
-date: 2026-11-10T15:00:00+08:00
+title: AG2 1.3 把共享状态分成三种作用域：多智能体变量污染有了标准解法
+date: 2026-11-10T07:00:00.000Z
 draft: false
-description: "AG2 v1.3.0（2026-11-04）引入 ScopedValue 显式作用域与跨委托树事件观测，把多智能体系统的共享状态问题变成了可声明的工程对象。本文讲清 COPIED、LOCAL、SHARED 三种语义与落地骨架；API 细节以官方文档为准。"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "AG2", "ScopedValue", "状态管理", "可观测性"]
-image: "covers/t-agent.svg"
+description: >-
+  AG2 v1.3.0（2026-11-04）引入 ScopedValue
+  显式作用域与跨委托树事件观测，把多智能体系统的共享状态问题变成了可声明的工程对象。本文讲清 COPIED、LOCAL、SHARED
+  三种语义与落地骨架；API 细节以官方文档为准。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - AG2
+  - ScopedValue
+  - 状态管理
+  - 可观测性
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "君子和而不同"
+  image: covers/t-agent.svg
+  alt: 君子和而不同
   hidden: false
+translations:
+  en-US:
+    title: >-
+      AG2 1.3 Splits Shared State into Three Scopes: Standard Solution for
+      Multi-Agent Variable Pollution
+    description: >-
+      AG2 v1.3.0 (2026-11-04) introduces ScopedValue with explicit scoping and
+      cross-delegation-tree event observation, transforming the shared state
+      problem in multi-agent systems into a declarative engineering artifact.
+      This article clarifies the three semantics of COPIED, LOCAL, and SHARED,
+      along with their implementation skeletons; for API specifics, refer to the
+      official documentation.
+    available: true
+  ko-KR:
+    title: 'AG2 1.3은 공유 상태를 세 가지 스코프로 분류합니다: 다중 에이전트 변수 오염에 대한 표준 해결책이 마련되었습니다.'
+    description: >-
+      AG2 v1.3.0（2026-11-04）는 명시적 스코프와 위임 트리 전체 이벤트 관측 기능을 도입한 ScopedValue를
+      공개하며, 다중 에이전트 시스템의 공유 상태 문제를 선언 가능한 엔지니어링 객체로 전환했습니다. 본 문서에서는 COPIED,
+      LOCAL, SHARED 세 가지 시맨틱과 구현 스켈레톤을 명확히 설명합니다. API 세부 내용은 공식 문서를 참조하시기 바랍니다.
+    available: true
+  ja-JP:
+    title: AG2 1.3 では共有状態を3つのスコープに分類：マルチエージェント変数の汚染問題に対する標準的な解決策が確立しました
+    description: >-
+      AG2
+      v1.3.0（2026-11-04）では、明示的なスコープを備えたScopedValueと委譲ツリーを横断するイベント監視機能が導入され、マルチエージェントシステムの共有状態の問題が宣言的に扱えるエンジニアリングオブジェクトに変わりました。本記事では、COPIED・LOCAL・SHAREDの3種類のセマンティクスと実装の骨子について解説します。APIの詳細は公式ドキュメントを参照してください。
+    available: true
+  en-GB:
+    title: >-
+      AG2 1.3 Splits Shared State into Three Scopes: Standard Solution for
+      Multi-Agent Variable Pollution
+    description: >-
+      AG2 v1.3.0 (2026-11-04) introduces ScopedValue with explicit scoping and
+      cross-delegation-tree event observation, transforming the shared state
+      problem in multi-agent systems into a declarative engineering artifact.
+      This article clarifies the three semantics of COPIED, LOCAL, and SHARED,
+      along with their implementation skeletons; for API specifics, refer to the
+      official documentation.
 ---
 
 ## 一、多智能体的「全局变量」难题

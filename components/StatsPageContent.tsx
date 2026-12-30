@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
+import { useI18n } from '@/lib/i18n/provider'
 import {
   competitionDataVerifiedAt,
   competitionRecords,
@@ -9,6 +10,9 @@ import {
   getArchivedCompetitions,
   getTimelineItems,
   getTotalPrize,
+  localizeCompetition,
+  localizeCompetitionText,
+  localizeTimelineItem,
   type CompetitionTimelineItem,
   type ResolvedCompetition,
 } from '@/lib/competitions'
@@ -21,22 +25,12 @@ const statusColors: Record<string, string> = {
   已结束: '#8c7044',
 }
 
-const timelineLabels: Record<CompetitionTimelineItem['type'], string> = {
-  deadline: '截止',
-  result: '结果',
-  final: '决赛',
-  award: '颁奖',
-}
-
-function formatDate(date: string): string {
-  return date.replace(/^(\d{4})-(\d{2})-(\d{2})$/, '$1年$2月$3日')
-}
-
 function Timeline({ items }: { items: CompetitionTimelineItem[] }) {
+  const { locale, t } = useI18n()
   return (
     <section aria-labelledby="timeline-heading">
       <h2 id="timeline-heading" className="font-serif text-xl font-bold text-ink-800 dark:text-ink-200 mb-6 flex items-center gap-2">
-        关键时间轴
+        {t('keyTimeline')}
       </h2>
       <div className="bamboo-timeline relative pl-6 sm:pl-8">
         {items.map((item) => {
@@ -51,12 +45,12 @@ function Timeline({ items }: { items: CompetitionTimelineItem[] }) {
               <Link href={`#competition-${item.competitionId}`} className="block group">
                 <div className="flex items-baseline gap-2">
                   <span className="font-mono text-xs text-ink-400 dark:text-ink-600 w-16 shrink-0">{item.date}</span>
-                  <span className="text-sm text-ink-700 dark:text-ink-300 group-hover:text-vermilion">{item.label}</span>
+                  <span className="text-sm text-ink-700 dark:text-ink-300 group-hover:text-vermilion">{localizeTimelineItem(item, locale).label}</span>
                   <span
                     className="text-[9px] px-1.5 py-0.5 rounded-full font-medium"
                     style={{ background: `${color}15`, color }}
                   >
-                    {timelineLabels[item.type]}
+                    {item.type === 'deadline' ? t('timelineDeadline') : item.type === 'result' ? t('timelineResult') : item.type === 'final' ? t('timelineFinal') : t('timelineAward')}
                   </span>
                 </div>
               </Link>
@@ -69,22 +63,24 @@ function Timeline({ items }: { items: CompetitionTimelineItem[] }) {
 }
 
 export function CompetitionTable({ competitions }: { competitions: ResolvedCompetition[] }) {
+  const { locale, t, formatDate } = useI18n()
   return (
     <div className="overflow-x-auto">
       <table className="ledger-table w-full text-sm">
         <thead>
           <tr className="border-b border-ink-200/30 dark:border-ink-800/30">
-            <th className="text-left py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">赛事</th>
-            <th className="text-left py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">赛道</th>
-            <th className="text-right py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">奖金</th>
-            <th className="text-center py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">截止类型</th>
-            <th className="text-center py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">截止日期</th>
-            <th className="text-center py-2 font-medium text-ink-600 dark:text-ink-400">状态</th>
+            <th className="text-left py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">{t('competitionName')}</th>
+            <th className="text-left py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">{t('track')}</th>
+            <th className="text-right py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">{t('prize')}</th>
+            <th className="text-center py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">{t('deadlineType')}</th>
+            <th className="text-center py-2 pr-3 font-medium text-ink-600 dark:text-ink-400">{t('deadlineDate')}</th>
+            <th className="text-center py-2 font-medium text-ink-600 dark:text-ink-400">{t('status')}</th>
           </tr>
         </thead>
         <tbody>
-          {competitions.map((competition) => {
-            const color = statusColors[competition.status] ?? '#8c7044'
+          {competitions.map((source) => {
+            const competition = localizeCompetition(source, locale)
+            const color = statusColors[source.status] ?? '#8c7044'
 
             return (
               <tr key={competition.id} id={`competition-${competition.id}`} className="border-b border-ink-100/30 align-top dark:border-ink-900/30">
@@ -92,15 +88,15 @@ export function CompetitionTable({ competitions }: { competitions: ResolvedCompe
                   <a href={competition.sourceUrl} target="_blank" rel="noreferrer" className="hover:text-vermilion hover:underline">
                     {competition.name}
                   </a>
-                  <div className="mt-1 text-[10px] font-normal text-ink-400">更新于 {formatDate(competition.lastUpdatedAt)}</div>
+                  <div className="mt-1 text-[10px] font-normal text-ink-400">{t('updatedAt', { date: formatDate(competition.lastUpdatedAt) })}</div>
                   {competition.changes.length > 0 && (
                     <details className="mt-2 text-xs font-normal text-ink-500 dark:text-ink-500">
-                      <summary className="cursor-pointer hover:text-vermilion">查看 {competition.changes.length} 条更新记录</summary>
+                      <summary className="cursor-pointer hover:text-vermilion">{t('changeRecords', { count: competition.changes.length })}</summary>
                       <ul className="mt-2 space-y-2 border-l border-ink-200/50 pl-3 dark:border-ink-700/50">
                         {[...competition.changes].sort((left, right) => right.date.localeCompare(left.date)).map((change) => (
                           <li key={`${competition.id}-${change.date}-${change.summary}`}>
                             <span>{formatDate(change.date)}：{change.summary}</span>
-                            <a href={change.sourceUrl} target="_blank" rel="noreferrer" className="ml-1 text-vermilion hover:underline">来源</a>
+                            <a href={change.sourceUrl} target="_blank" rel="noreferrer" className="ml-1 text-vermilion hover:underline">{t('source')}</a>
                           </li>
                         ))}
                       </ul>
@@ -126,6 +122,8 @@ export function CompetitionTable({ competitions }: { competitions: ResolvedCompe
 }
 
 export default function StatsPageContent() {
+  const { locale, t, formatDate } = useI18n()
+  const language = locale.startsWith('en') ? 'en-US' : locale
   const [asOf, setAsOf] = useState(competitionDataVerifiedAt)
 
   useEffect(() => {
@@ -145,17 +143,17 @@ export default function StatsPageContent() {
   return (
     <div className="content-page mx-auto max-w-5xl px-4 py-12 sm:px-6">
       <div className="mb-10 border-b border-ink-100 pb-8">
-        <p className="page-kicker mb-3">Competitions</p>
-        <h1 className="font-serif text-3xl font-semibold tracking-tight text-ink-900 mb-3">2026 AI 赛事统计</h1>
-        <p className="text-ink-500 max-w-xl text-sm">数据核验于 {formatDate(competitionDataVerifiedAt)}，当前收录 {activeCompetitions.length} 场可报名赛事。</p>
+        <p className="page-kicker mb-3">{t('statsKicker')}</p>
+        <h1 className="font-serif text-3xl font-semibold tracking-tight text-ink-900 mb-3">{t('statsTitle')}</h1>
+        <p className="text-ink-500 max-w-xl text-sm">{t('statsVerified', { date: formatDate(competitionDataVerifiedAt), count: activeCompetitions.length })}</p>
       </div>
 
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 mb-10">
         {[
-          { value: activeCompetitions.length, label: '可报名赛事', icon: '报' },
-          { value: `${getTotalPrize(activeCompetitions)}万`, label: '已公开奖金', icon: '金' },
-          { value: Object.keys(categoryCounts).length, label: '覆盖赛道', icon: '类' },
-          { value: formatDate(competitionDataVerifiedAt), label: '最近核验', icon: '校' },
+          { value: activeCompetitions.length, label: t('statsOpen') },
+          { value: `${getTotalPrize(activeCompetitions).toLocaleString(locale)}${language === 'zh-CN' ? '万' : ' × CNY 10,000'}`, label: t('statsPrize') },
+          { value: Object.keys(categoryCounts).length, label: t('statsTracks') },
+          { value: formatDate(competitionDataVerifiedAt), label: t('statsLastVerified') },
         ].map((item) => (
           <div key={item.label} className="stat-tile text-center">
             <div className="font-serif text-2xl font-bold text-vermilion">{item.value}</div>
@@ -167,7 +165,7 @@ export default function StatsPageContent() {
       <div className="grid gap-10 lg:grid-cols-12">
         <main className="lg:col-span-8">
           <section className="mb-12">
-            <h2 className="font-serif text-xl font-semibold tracking-tight text-ink-800 mb-6">奖金池对比（万元）</h2>
+            <h2 className="font-serif text-xl font-semibold tracking-tight text-ink-800 mb-6">{t('prizeComparison')}</h2>
             <div className="space-y-3">
               {prizeData.map((competition) => (
                 <div key={competition.id} className="flex items-center gap-3">
@@ -183,11 +181,11 @@ export default function StatsPageContent() {
           </section>
 
           <section className="mb-12">
-            <h2 className="font-serif text-xl font-semibold tracking-tight text-ink-800 mb-6">赛道分布</h2>
+            <h2 className="font-serif text-xl font-semibold tracking-tight text-ink-800 mb-6">{t('trackDistribution')}</h2>
             <div className="flex flex-wrap gap-2">
               {Object.entries(categoryCounts).sort((left, right) => right[1] - left[1]).map(([category, count]) => (
                 <div key={category} className="card px-3 py-2 flex items-center gap-2">
-                  <span className="font-medium text-sm text-ink-800 dark:text-ink-200">{category}</span>
+                  <span className="font-medium text-sm text-ink-800 dark:text-ink-200">{localizeCompetitionText(category, locale, 'category')}</span>
                   <span className="text-[10px] px-1.5 py-0.5 rounded-full bg-vermilion/10 text-vermilion font-medium">{count}</span>
                 </div>
               ))}
@@ -197,12 +195,12 @@ export default function StatsPageContent() {
           <div className="lg:hidden mb-12"><Timeline items={timelineItems} /></div>
 
           <section className="mb-12">
-            <h2 className="font-serif text-xl font-semibold tracking-tight text-ink-800 mb-6">当前可报名赛事</h2>
+            <h2 className="font-serif text-xl font-semibold tracking-tight text-ink-800 mb-6">{t('currentCompetitions')}</h2>
             <CompetitionTable competitions={activeCompetitions} />
           </section>
 
           <details className="card p-5 mb-12">
-            <summary className="cursor-pointer font-serif text-xl font-bold text-ink-800 dark:text-ink-200">历史赛事（{archivedCompetitions.length}）</summary>
+            <summary className="cursor-pointer font-serif text-xl font-bold text-ink-800 dark:text-ink-200">{t('archivedCompetitions', { count: archivedCompetitions.length })}</summary>
             <div className="mt-6"><CompetitionTable competitions={archivedCompetitions} /></div>
           </details>
         </main>
@@ -213,8 +211,8 @@ export default function StatsPageContent() {
       </div>
 
       <div className="text-center">
-        <p className="text-xs text-ink-400 dark:text-ink-600 mb-4">赛事信息以主办方或赛事平台来源为准。</p>
-        <Link href="/blog/ai-competitions-2026" className="text-sm text-vermilion hover:underline">查看完整赛事文章 →</Link>
+        <p className="text-xs text-ink-400 dark:text-ink-600 mb-4">{t('competitionSourceNote')}</p>
+        <Link href="/blog/ai-competitions-2026" className="text-sm text-vermilion hover:underline">{t('competitionGuideLink')} →</Link>
       </div>
     </div>
   )

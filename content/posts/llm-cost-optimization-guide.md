@@ -1,11 +1,44 @@
 ---
-title: "大模型调用成本优化：从 Token 计价到路由降级的完整省法"
-date: 2026-08-17T09:00:00+08:00
+title: 大模型调用成本优化：从 Token 计价到路由降级的完整省法
+date: 2026-08-17T01:00:00.000Z
 draft: false
-description: "Token 单价只是成本冰山一角。从模型路由、提示压缩到缓存与降级，用一套成本工程方法把大模型调用账单打下来。"
-categories: ["cloud-deals"]
-tags: ["算力", "成本优化", "Token", "模型路由", "缓存", "推理"]
-image: "covers/cloud-deals.svg"
+description: Token 单价只是成本冰山一角。从模型路由、提示压缩到缓存与降级，用一套成本工程方法把大模型调用账单打下来。
+categories:
+  - cloud-deals
+tags:
+  - 算力
+  - 成本优化
+  - Token
+  - 模型路由
+  - 缓存
+  - 推理
+image: covers/cloud-deals.svg
+translations:
+  en-US:
+    title: >-
+      Large Model API Call Cost Optimization: A Complete Cost-Saving Guide from
+      Token Billing to Routing Downgrade
+    description: >-
+      Token unit price is just the tip of the cost iceberg. From model routing,
+      prompt compression to caching and downgrade, this set of cost engineering
+      methods slashes your large model API bills.
+  ja-JP:
+    title: 大規模モデル呼び出しコスト最適化：Token課金からルーティングダウングレードまでの完全節約法
+    description: >-
+      Token単価はコストの氷山の一角に過ぎません。モデルルーティング、プロンプト圧縮からキャッシュとダウングレードまで、一連のコストエンジニアリング手法で大規模モデル呼び出しの請求額を削減します。
+  ko-KR:
+    title: '대규모 모델 호출 비용 최적화: Token 과금에서 라우팅 다운그레이드까지의 완전한 절약법'
+    description: >-
+      Token 단가는 비용의 빙산의 일각에 불과합니다. 모델 라우팅, 프롬프트 압축부터 캐시와 다운그레이드까지, 일련의 비용 엔지니어링
+      방법으로 대규모 모델 호출 청구서를 낮춥니다.
+  en-GB:
+    title: >-
+      Large Model API Call Cost Optimization: A Complete Cost-Saving Guide from
+      Token Billing to Routing Downgrade
+    description: >-
+      Token unit price is just the tip of the cost iceberg. From model routing,
+      prompt compression to caching and downgrade, this set of cost engineering
+      methods slashes your large model API bills.
 ---
 
 ## 账单超支的根源：只看单价，不看总量

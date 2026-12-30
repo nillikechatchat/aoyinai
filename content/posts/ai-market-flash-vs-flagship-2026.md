@@ -1,11 +1,46 @@
 ---
-title: "Flash 档追上旗舰分：9 月 API 选型按任务拆档"
-date: 2026-09-04T10:00:00+08:00
+title: Flash 档追上旗舰分：9 月 API 选型按任务拆档
+date: 2026-09-04T02:00:00.000Z
 draft: false
-description: "Gemini 3.8 Flash 以每百万 token 0.75 / 3.75 美元贴近独立指数上的旗舰模型，开发者选型从追最强变成按任务选档。"
-categories: ["market"]
-tags: ["市场", "行业动态", "Flash模型", "API价格", "Gemini"]
-image: "covers/market-2026.svg"
+description: Gemini 3.8 Flash 以每百万 token 0.75 / 3.75 美元贴近独立指数上的旗舰模型，开发者选型从追最强变成按任务选档。
+categories:
+  - market
+tags:
+  - 市场
+  - 行业动态
+  - Flash模型
+  - API价格
+  - Gemini
+image: covers/market-2026.svg
+translations:
+  en-US:
+    title: >-
+      Flash Tier Catches Up to Flagship Tier: September API Selection Split by
+      Task
+    description: >-
+      Gemini 3.8 Flash is priced at $0.75/$3.75 per million tokens, nearly
+      matching flagship models on independent benchmarks, so developer model
+      selection has shifted from chasing the strongest option to choosing tiers
+      based on specific tasks.
+  ja-JP:
+    title: Flashグレードがフラッグシップに追いつく：9月のAPI選定はタスクに応じてグレードを選択
+    description: >-
+      Gemini 3.8
+      Flashは100万トークンあたり0.75/3.75ドルと、独立したベンチマーク上のフラッグシップモデルに迫る価格となり、開発者の選定は最強モデルを追うことからタスクに応じてグレードを選ぶように変化しました。
+  ko-KR:
+    title: 'Flash 등급이 플래그십 등급을 따라잡다: 9월 API 선정은 작업별로 등급을 나눠 선택'
+    description: >-
+      Gemini 3.8 Flash는 100만 토큰당 0.75/3.75달러로 독립 벤치마크상 플래그십 모델에 가까워져, 개발자 모델 선정이
+      최강 모델을 쫓는 것에서 작업에 따라 등급을 선택하는 것으로 바뀌었다.
+  en-GB:
+    title: >-
+      Flash Tier Catches Up to Flagship Tier: September API Selection Split by
+      Task
+    description: >-
+      Gemini 3.8 Flash is priced at $0.75/$3.75 per million tokens, nearly
+      matching flagship models on independent benchmarks, so developer model
+      selection has shifted from chasing the strongest option to choosing tiers
+      based on specific tasks.
 ---
 
 ## 同一周里出现三个价带

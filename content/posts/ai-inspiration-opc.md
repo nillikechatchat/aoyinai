@@ -1,11 +1,39 @@
 ---
-title: "AI + 超级个体：一个人 + AI 能做什么？"
-date: 2026-07-02T15:30:00+08:00
+title: AI + 超级个体：一个人 + AI 能做什么？
+date: 2026-07-02T07:30:00.000Z
 draft: false
-description: "当 AI 把开发、设计、运营的门槛降到接近零，一个人能做的事情边界在哪里？从 OPC 能力模型到实际落地案例。"
-categories: ["inspiration"]
-tags: ["灵感", "OPC", "超级个体", "vibe coding", "AI创业"]
-image: "covers/ai-competitions-2026.svg"
+description: 当 AI 把开发、设计、运营的门槛降到接近零，一个人能做的事情边界在哪里？从 OPC 能力模型到实际落地案例。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - OPC
+  - 超级个体
+  - vibe coding
+  - AI创业
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: 'AI + Super Individual: What Can One Person Accomplish with AI?'
+    description: >-
+      When AI lowers the barriers to development, design, and operations to
+      nearly zero, where are the boundaries of what one person can do? From the
+      OPC capability model to real-world implementation cases.
+  ja-JP:
+    title: AI + スーパーインディビジュアル：AIと共に一人の人間ができることは？
+    description: >-
+      AIが開発、デザイン、運用の障壁をほぼゼロまで下げた今、一人の人間が成し遂げられることの境界はどこにあるのか？OPC能力モデルから実際の導入事例まで。
+  ko-KR:
+    title: 'AI + 슈퍼 개인: 한 사람과 AI가 함께 할 수 있는 일은?'
+    description: >-
+      AI가 개발, 디자인, 운영의 진입 장벽을 거의 제로에 가깝게 낮춘 지금, 한 사람이 할 수 있는 일의 경계는 어디에 있을까? OPC
+      역량 모델부터 실제 적용 사례까지。
+  en-GB:
+    title: 'AI + Super Individual: What Can One Person Accomplish with AI?'
+    description: >-
+      When AI lowers the barriers to development, design, and operations to
+      nearly zero, where are the boundaries of what one person can do? From the
+      OPC capability model to real-world implementation cases.
 ---
 
 ## 一个人 = 一个团队

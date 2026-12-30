@@ -1,11 +1,37 @@
 ---
-title: "AI + 性别偏见：语言里的隐形天花板，AI 帮你看见"
-date: 2026-07-02T16:00:00+08:00
+title: AI + 性别偏见：语言里的隐形天花板，AI 帮你看见
+date: 2026-07-02T08:00:00.000Z
 draft: false
-description: "'女生做技术已经很厉害了'——这句话是夸赞还是偏见？AI 文本分析工具 Genderly 试图让隐性歧视变得可见。"
-categories: ["inspiration"]
-tags: ["灵感", "性别平等", "NLP", "偏见检测", "文本分析"]
-image: "covers/ai-competitions-2026.svg"
+description: '''女生做技术已经很厉害了''——这句话是夸赞还是偏见？AI 文本分析工具 Genderly 试图让隐性歧视变得可见。'
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 性别平等
+  - NLP
+  - 偏见检测
+  - 文本分析
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: 'AI + Gender Bias: The Invisible Ceiling in Language, AI Helps You See It'
+    description: >-
+      'Girls are already amazing at tech'—is this a compliment or bias? The AI
+      text analysis tool Genderly aims to make implicit discrimination visible.
+  ja-JP:
+    title: AI＋ジェンダーバイアス：言語の中の見えない天井、AIが可視化する
+    description: >-
+      「女性が技術職をやっているだけですごい」――これは称賛なのか偏見なのか？AIテキスト分析ツール「Genderly」は隠れた差別を可視化しようとしています。
+  ko-KR:
+    title: 'AI + 성 편견: 언어 속 보이지 않는 천장, AI가 보여줍니다'
+    description: >-
+      '여자가 기술 분야에 종사하는 것만으로도 이미 훌륭하다'는 말은 칭찬일까, 편견일까? AI 텍스트 분석 도구 Genderly는 암묵적
+      차별을 가시화하려 합니다.
+  en-GB:
+    title: 'AI + Gender Bias: The Invisible Ceiling in Language, AI Helps You See It'
+    description: >-
+      'Girls are already amazing at tech'—is this a compliment or bias? The AI
+      text analysis tool Genderly aims to make implicit discrimination visible.
 ---
 
 ## 那些"不像夸奖"的夸奖

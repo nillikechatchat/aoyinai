@@ -1,11 +1,50 @@
 ---
-title: "WAIC 2026 落幕：AI 智能体、视觉推理与具身智能进入产业现场"
-date: 2026-07-22T10:00:00+08:00
+title: WAIC 2026 落幕：AI 智能体、视觉推理与具身智能进入产业现场
+date: 2026-07-22T02:00:00.000Z
 draft: false
-description: "WAIC 2026 收官后的最新动态显示，AI 竞争的重心正在从模型参数转向产业现场：视觉推理产品发布、工业智能体落地、具身智能与算力基础设施同步加速。"
-categories: ["market"]
-tags: ["市场", "行业动态", "WAIC 2026", "智能体", "视觉推理", "具身智能", "AI 应用"]
-image: "covers/agent-market-2026.svg"
+description: WAIC 2026 收官后的最新动态显示，AI 竞争的重心正在从模型参数转向产业现场：视觉推理产品发布、工业智能体落地、具身智能与算力基础设施同步加速。
+categories:
+  - market
+tags:
+  - 市场
+  - 行业动态
+  - WAIC 2026
+  - 智能体
+  - 视觉推理
+  - 具身智能
+  - AI 应用
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      WAIC 2026 Concludes: AI Agents, Visual Reasoning, and Embodied
+      Intelligence Enter Industrial Scenarios
+    description: >-
+      Latest updates following the conclusion of WAIC 2026 indicate that the
+      focus of AI competition is shifting from model parameters to industrial
+      scenarios: visual reasoning products have been released, industrial AI
+      agents are being deployed, and the development of embodied intelligence
+      and computing infrastructure is accelerating in tandem.
+  ja-JP:
+    title: WAIC 2026 閉幕：AIエージェント、視覚推論、具現知能が産業現場へ進出
+    description: >-
+      WAIC 2026
+      終了後の最新動向によると、AI競争の中心はモデルパラメータから産業現場へ移行している。視覚推論製品のリリース、産業用AIエージェントの実用化、具現知能と演算インフラの同時加速が進んでいる。
+  ko-KR:
+    title: 'WAIC 2026 폐막: AI 에이전트, 시각 추론, 체화지능이 산업 현장에 진출'
+    description: >-
+      WAIC 2026 종료 후 최신 동향에 따르면 AI 경쟁의 중심이 모델 파라미터에서 산업 현장으로 전환되고 있다. 시각 추론 제품
+      출시, 산업용 AI 에이전트 현장 적용, 체화지능과 컴퓨팅 인프라의 동시 가속화가 진행 중이다.
+  en-GB:
+    title: >-
+      WAIC 2026 Concludes: AI Agents, Visual Reasoning, and Embodied
+      Intelligence Enter Industrial Scenarios
+    description: >-
+      Latest updates following the conclusion of WAIC 2026 indicate that the
+      focus of AI competition is shifting from model parameters to industrial
+      scenarios: visual reasoning products have been released, industrial AI
+      agents are being deployed, and the development of embodied intelligence
+      and computing infrastructure is accelerating in tandem.
 ---
 
 ## WAIC 2026 收官后，AI 的焦点落在“能否进入现场”

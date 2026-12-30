@@ -1,15 +1,53 @@
 ---
-title: "先做五十条真实失败样本：评测集比换模型更能拦住幻觉"
-date: 2026-10-28T10:00:00+08:00
+title: 先做五十条真实失败样本：评测集比换模型更能拦住幻觉
+date: 2026-10-28T02:00:00.000Z
 draft: false
-description: "把大模型效果从感觉变成回归门禁：样本设计、指标、LLM-as-judge 的边界、人工抽检、发布门槛与失败归因。数字示例均标明假设；价格与榜单以官方公告为准。"
-categories: ["tutorials"]
-tags: ["评测", "回归测试", "幻觉", "工程实践", "LLM"]
-image: "covers/llm-basics.svg"
+description: >-
+  把大模型效果从感觉变成回归门禁：样本设计、指标、LLM-as-judge
+  的边界、人工抽检、发布门槛与失败归因。数字示例均标明假设；价格与榜单以官方公告为准。
+categories:
+  - tutorials
+tags:
+  - 评测
+  - 回归测试
+  - 幻觉
+  - 工程实践
+  - LLM
+image: covers/llm-basics.svg
 cover:
-  image: "covers/llm-basics.svg"
-  alt: "知止而后有定"
+  image: covers/llm-basics.svg
+  alt: 知止而后有定
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Start with 50 Real Failure Samples: Evaluation Sets Curb Hallucinations
+      Better Than Switching Models
+    description: >-
+      Turn large model performance from a gut feeling into a hard gate: sample
+      design, metrics, the boundaries of LLM-as-judge, manual spot checks,
+      release thresholds, and failure attribution. All numerical examples are
+      hypothetical; prices and leaderboard rankings are subject to official
+      announcements.
+  ja-JP:
+    title: 最初に50件の実際の失敗サンプルを作成する：評価セットはモデルを入れ替えるよりも幻覚を食い止める効果が高い
+    description: >-
+      大規模モデルの性能を感覚的な判断から厳格なゲートに変える：サンプル設計、評価指標、LLM-as-judgeの限界、人手による抜き取り検査、リリース基準、失敗の原因帰属。数値例はすべて仮定のもので、価格とランキングは公式発表に準じます。
+  ko-KR:
+    title: '먼저 50개의 실제 실패 샘플을 제작하세요: 평가 세트가 모델 교체보다 환각을 막는 효과가 더 뛰어납니다'
+    description: >-
+      대규모 모델 성능을 감각적인 수준에서 엄격한 게이트 수준으로 끌어올리기: 샘플 설계, 지표, LLM-as-judge의 한계, 수작업
+      표본 검사, 출시 기준, 실패 원인 규명. 모든 수치 예시는 가정이며, 가격과 리더보드 순위는 공식 발표를 따릅니다.
+  en-GB:
+    title: >-
+      Start with 50 Real Failure Samples: Evaluation Sets Curb Hallucinations
+      Better Than Switching Models
+    description: >-
+      Turn large model performance from a gut feeling into a hard gate: sample
+      design, metrics, the boundaries of LLM-as-judge, manual spot checks,
+      release thresholds, and failure attribution. All numerical examples are
+      hypothetical; prices and leaderboard rankings are subject to official
+      announcements.
 ---
 
 ## 一、为什么「感觉更好了」是事故温床

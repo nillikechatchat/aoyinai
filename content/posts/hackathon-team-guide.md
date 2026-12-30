@@ -1,11 +1,43 @@
 ---
-title: "黑客松团队组建指南：找到对的人比写对代码更重要"
-date: 2026-07-11T12:00:00+08:00
+title: 黑客松团队组建指南：找到对的人比写对代码更重要
+date: 2026-07-11T04:00:00.000Z
 draft: false
-description: "黑客松的核心不是技术，是团队。如何找到互补的队友、分工协作、在 48 小时内做出可演示的产品。"
-categories: ["hackathons"]
-tags: ["黑客松", "团队", "协作", "产品", "vibe coding"]
-image: "covers/hackathon-winning-tips.svg"
+description: 黑客松的核心不是技术，是团队。如何找到互补的队友、分工协作、在 48 小时内做出可演示的产品。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 团队
+  - 协作
+  - 产品
+  - vibe coding
+image: covers/hackathon-winning-tips.svg
+translations:
+  en-US:
+    title: >-
+      Hackathon Team Building Guide: Finding the Right People Is More Important
+      Than Writing Correct Code
+    description: >-
+      The core of a hackathon is not technology, but the team. Learn how to find
+      complementary teammates, divide responsibilities and collaborate, and
+      build a demoable product within 48 hours.
+  ja-JP:
+    title: ハッカソン チーム結成ガイド：適切な人材を見つけることは、正しいコードを書くことよりも重要です
+    description: >-
+      ハッカソンの核心は技術ではなく、チームにあります。補完し合えるチームメイトの見つけ方、役割分担と協業、そして48時間以内にデモ可能なプロダクトを作る方法を解説します。
+  ko-KR:
+    title: '해커톤 팀 구성 가이드: 적합한 인재를 찾는 것이 정확한 코드를 작성하는 것보다 중요합니다'
+    description: >-
+      해커톤의 핵심은 기술이 아니라 팀입니다. 상호 보완적인 팀원을 찾는 방법, 역할 분담과 협업, 그리고 48시간 내 데모 가능한 제품을
+      만드는 방법을 안내합니다.
+  en-GB:
+    title: >-
+      Hackathon Team Building Guide: Finding the Right People Is More Important
+      Than Writing Correct Code
+    description: >-
+      The core of a hackathon is not technology, but the team. Learn how to find
+      complementary teammates, divide responsibilities and collaborate, and
+      build a demoable product within 48 hours.
 ---
 
 ## 团队比技术重要

@@ -1,11 +1,28 @@
 ---
-title: "用五个问题验收知识库"
-date: "2026-12-17T09:00:00+08:00"
-categories: ["tutorials"]
-tags: ["RAG", "检索", "评测"]
-description: "用借书证规则查出错答的原因。"
-image: "/images/sky-cover-1.webp"
+title: 用五个问题验收知识库
+date: '2026-12-17T09:00:00+08:00'
+categories:
+  - tutorials
+tags:
+  - RAG
+  - 检索
+  - 评测
+description: 用借书证规则查出错答的原因。
+image: /images/sky-cover-1.webp
 draft: false
+translations:
+  en-US:
+    title: Verify the Knowledge Base with Five Questions
+    description: Use library card rules to identify the cause of incorrect answers.
+  ja-JP:
+    title: 5つの質問でナレッジベースを検証する
+    description: 図書館カードのルールを使って誤回答の原因を特定する。
+  ko-KR:
+    title: 5개의 질문으로 지식 베이스 검증하기
+    description: 도서관 카드 규칙을 활용해 오답의 원인을 파악합니다.
+  en-GB:
+    title: Verify the Knowledge Base with Five Questions
+    description: Use library card rules to identify the cause of incorrect answers.
 ---
 
 “书还没到期，已经有人预约了，我能续借吗？”如果知识库答“可以续借一次”，还附上了措辞相近的原文，你会给这条回答打几分？在图书馆柜台，读者听完可能就把书带回家了。验收时，得看引用里有没有那句会改变决定的话。

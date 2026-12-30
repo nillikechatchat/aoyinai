@@ -1,15 +1,54 @@
 ---
-title: "免费额度用完才开始省：API、GPU 与学生云的成本工程手册"
-date: 2026-10-28T15:00:00+08:00
+title: 免费额度用完才开始省：API、GPU 与学生云的成本工程手册
+date: 2026-10-28T07:00:00.000Z
 draft: false
-description: "把算力与模型 API 当成工程预算来管：额度领取顺序、token 账单拆分、路由降级、Spot 中断、学生云与观测告警。不转述具体单价与免费额度数字，一律提示以云厂商与模型厂商官网为准。"
-categories: ["cloud-deals"]
-tags: ["算力", "API", "成本", "GPU", "学生云"]
-image: "covers/cloud-deals.svg"
+description: >-
+  把算力与模型 API 当成工程预算来管：额度领取顺序、token 账单拆分、路由降级、Spot
+  中断、学生云与观测告警。不转述具体单价与免费额度数字，一律提示以云厂商与模型厂商官网为准。
+categories:
+  - cloud-deals
+tags:
+  - 算力
+  - API
+  - 成本
+  - GPU
+  - 学生云
+image: covers/cloud-deals.svg
 cover:
-  image: "covers/cloud-deals.svg"
-  alt: "量入为出"
+  image: covers/cloud-deals.svg
+  alt: 量入为出
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Start Saving Only After Free Quota Runs Out: Cost Engineering Handbook for
+      APIs, GPUs, and Student Clouds
+    description: >-
+      Treat computing power and model APIs as engineering budgets: quota claim
+      order, token bill splitting, routing degradation, Spot interruptions,
+      student clouds, and monitoring alerts. Do not quote specific unit prices
+      or free quota figures; always refer to the official websites of cloud and
+      model vendors for the latest information.
+  ja-JP:
+    title: 無料枠を使い切ってから節約を始める：API・GPU・学生クラウドのコストエンジニアリングハンドブック
+    description: >-
+      演算力とモデルAPIを工学分野の予算として管理する：枠取得順序、トークン請求の分割、ルーティングのダウングレード、Spot中断、学生クラウド、監視アラート。具体的な単価や無料枠の数値を転記せず、常にクラウドベンダーとモデルベンダーの公式サイトを参照するよう案内する。
+  ko-KR:
+    title: '무료 할당량 소진 후 절약 시작: API, GPU, 학생 클라우드 비용 공학 핸드북'
+    description: >-
+      연산력과 모델 API를 엔지니어링 예산으로 관리하세요: 할당량 신청 순서, 토큰 청구서 분할, 라우팅 다운그레이드, Spot 중단,
+      학생 클라우드, 모니터링 알림. 구체적인 단가나 무료 할당량 수치는 인용하지 말고, 항상 클라우드 벤더와 모델 벤더 공식 사이트를
+      참고하세요.
+  en-GB:
+    title: >-
+      Start Saving Only After Free Quota Runs Out: Cost Engineering Handbook for
+      APIs, GPUs, and Student Clouds
+    description: >-
+      Treat computing power and model APIs as engineering budgets: quota claim
+      order, token bill splitting, routing degradation, Spot interruptions,
+      student clouds, and monitoring alerts. Do not quote specific unit prices
+      or free quota figures; always refer to the official websites of cloud and
+      model vendors for the latest information.
 ---
 
 额度用完的那一天，才是成本工程真正开始的日子。此前你看到的是演示、是排行榜、是同学群里的截图；此后你看到的是账单、是限流、是训练到一半被 Spot 回收、是评测集还没跑完额度已经归零。把算力与模型 API 当成工程预算来管，才能把「能跑起来」变成「能连续跑一个月」。

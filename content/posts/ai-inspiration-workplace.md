@@ -1,11 +1,43 @@
 ---
-title: "AI + 职场权益：用一个游戏学会保护自己"
-date: 2026-07-02T15:00:00+08:00
+title: AI + 职场权益：用一个游戏学会保护自己
+date: 2026-07-02T07:00:00.000Z
 draft: false
-description: "裁员恐惧是职场人最普遍的焦虑之一。一个没学过编程的人用 vibe coding 做了一个裁员谈判模拟游戏，意外成了一座桥。"
-categories: ["inspiration"]
-tags: ["灵感", "职场", "裁员", "法律", "vibe coding", "游戏化"]
-image: "covers/ai-competitions-2026.svg"
+description: 裁员恐惧是职场人最普遍的焦虑之一。一个没学过编程的人用 vibe coding 做了一个裁员谈判模拟游戏，意外成了一座桥。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 职场
+  - 裁员
+  - 法律
+  - vibe coding
+  - 游戏化
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: 'AI + Workplace Rights: Learn to Protect Yourself Through a Game'
+    description: >-
+      Layoff anxiety is one of the most common worries for working
+      professionals. A person with no programming background used vibe coding to
+      create a layoff negotiation simulation game, which unexpectedly became a
+      bridge.
+  ja-JP:
+    title: AI + 職場権利：ゲームで自分を守る方法を学ぼう
+    description: >-
+      解雇の不安は労働者にとって最も一般的な不安の1つです。プログラミングを学んだことのない人がvibe
+      codingを使って解雇交渉シミュレーションゲームを作ったところ、思いがけず架け橋となりました。
+  ko-KR:
+    title: 'AI + 직장 권리: 게임으로 자신을 보호하는 법 배우기'
+    description: >-
+      해고 불안은 직장인들이 가장 흔히 느끼는 불안 중 하나입니다. 프로그래밍을 배운 적이 없는 사람이 vibe coding으로 해고 협상
+      시뮬레이션 게임을 만들었고, 예상치 못하게 가교 역할을 하게 되었습니다.
+  en-GB:
+    title: 'AI + Workplace Rights: Learn to Protect Yourself Through a Game'
+    description: >-
+      Layoff anxiety is one of the most common worries for working
+      professionals. A person with no programming background used vibe coding to
+      create a layoff negotiation simulation game, which unexpectedly became a
+      bridge.
 ---
 
 ## 恐惧来自"不知道怎么办"

@@ -1,15 +1,47 @@
 ---
-title: "Spot 卡中断怎么扛：检查点、队列与什么时候该改包月"
-date: 2026-10-08T10:00:00+08:00
+title: Spot 卡中断怎么扛：检查点、队列与什么时候该改包月
+date: 2026-10-08T02:00:00.000Z
 draft: false
-description: "竞价实例便宜，也随时会被收回。本文给出一套可落地的中断应对：检查点频率、任务切片、多区容错，以及从 Spot 切到包月的判断阈值。"
-categories: ["cloud-deals"]
-tags: ["Spot", "GPU", "检查点"]
-image: "covers/cloud-deals.svg"
+description: 竞价实例便宜，也随时会被收回。本文给出一套可落地的中断应对：检查点频率、任务切片、多区容错，以及从 Spot 切到包月的判断阈值。
+categories:
+  - cloud-deals
+tags:
+  - Spot
+  - GPU
+  - 检查点
+image: covers/cloud-deals.svg
 cover:
-  image: "covers/cloud-deals.svg"
-  alt: "算力折扣，善用云端"
+  image: covers/cloud-deals.svg
+  alt: 算力折扣，善用云端
   hidden: false
+translations:
+  en-US:
+    title: >-
+      How to Handle Spot Instance Interruptions: Checkpoints, Queues, and When
+      to Switch to On-Demand
+    description: >-
+      Spot instances are low-cost, but can be reclaimed at any time. This
+      article provides a practical, actionable interruption response plan:
+      checkpoint frequency, task sharding, multi-region fault tolerance, and the
+      threshold for switching from Spot to On-Demand.
+  ja-JP:
+    title: Spotインスタンスの中断への対処法：チェックポイント、キュー、オンデマンドインスタンスへの切り替え時期
+    description: >-
+      スポットインスタンスは低価格ですが、いつでも回収される可能性があります。本記事では、実践的な中断対策を紹介します：チェックポイントの設定頻度、タスクのシャーディング、マルチリージョンの障害耐性、そしてスポットインスタンスからオンデマンドインスタンスへ切り替える判断基準です。
+  ko-KR:
+    title: '스팟 인스턴스 중단 대응 방법: 체크포인트, 큐, 그리고 온디맨드 인스턴스로 전환해야 할 시점'
+    description: >-
+      스팟 인스턴스는 저렴하지만 언제든지 회수될 수 있습니다. 이 글에서는 실행 가능한 중단 대응 방안을 제시합니다: 체크포인트 주기,
+      작업 분할, 다중 리전 장애 허용, 그리고 스팟 인스턴스에서 온디맨드 인스턴스로 전환하는 판단 기준입니다.
+  en-GB:
+    title: >-
+      How to Handle Spot Instance Interruptions: Checkpoints, Queues, and When
+      to Switch to On-Demand
+    description: >-
+      Spot instances are low-cost, but can be reclaimed at any time. This
+      article provides a practical, actionable interruption response plan:
+      checkpoint frequency, task sharding, multi-region fault tolerance, and the
+      threshold for switching from Spot to On-Demand.
 ---
 
 ## 一、便宜的前提是你扛得住收回

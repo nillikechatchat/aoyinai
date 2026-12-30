@@ -1,15 +1,56 @@
 ---
-title: "没有 GPU 也能起推理服务：vLLM CPU 模式与结构化决策端点实战"
-date: 2026-11-10T09:00:00+08:00
+title: 没有 GPU 也能起推理服务：vLLM CPU 模式与结构化决策端点实战
+date: 2026-11-10T01:00:00.000Z
 draft: false
-description: "vLLM 0.33 提供 x86_64、arm64 与 macOS 的 CPU wheel，SGLang 0.5.23 的 Paged Experts 让单卡跑动超显存 MoE。本文给出零显卡起步、把大模型当分类器用的完整路径；版本号与参数以官方文档为准。"
-categories: ["tutorials"]
-tags: ["vLLM", "SGLang", "CPU推理", "结构化输出", "MoE", "入门实战"]
-image: "covers/llm-basics.svg"
+description: >-
+  vLLM 0.33 提供 x86_64、arm64 与 macOS 的 CPU wheel，SGLang 0.5.23 的 Paged Experts
+  让单卡跑动超显存 MoE。本文给出零显卡起步、把大模型当分类器用的完整路径；版本号与参数以官方文档为准。
+categories:
+  - tutorials
+tags:
+  - vLLM
+  - SGLang
+  - CPU推理
+  - 结构化输出
+  - MoE
+  - 入门实战
+image: covers/llm-basics.svg
 cover:
-  image: "covers/llm-basics.svg"
-  alt: "工欲善其事，必先利其器"
+  image: covers/llm-basics.svg
+  alt: 工欲善其事，必先利其器
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Run Inference Services Without a GPU: vLLM CPU Mode and Structured
+      Decision Endpoint Hands-On Practice
+    description: >-
+      vLLM 0.33 provides CPU wheels for x86_64, arm64 and macOS; SGLang 0.5.23's
+      Paged Experts enables running out-of-memory MoE models on a single GPU.
+      This article offers a complete path to start with zero GPUs and use large
+      language models as classifiers; version numbers and parameters are subject
+      to the official documentation.
+  ja-JP:
+    title: GPUなしでも推論サービスを起動：vLLM CPUモードと構造化決定エンドポイントの実践
+    description: >-
+      vLLM 0.33はx86_64、arm64、macOS向けのCPU wheelを提供しています。SGLang 0.5.23のPaged
+      Expertsにより、単一GPUでメモリを超えるMoEモデルを実行可能です。本記事では、GPUなしで始め、大規模言語モデルを分類器として使用する完全な手順を紹介します。バージョン番号とパラメータは公式ドキュメントに準じます。
+  ko-KR:
+    title: 'GPU 없이도 추론 서비스 실행: vLLM CPU 모드 및 구조화된 결정 엔드포인트 실전'
+    description: >-
+      vLLM 0.33은 x86_64, arm64, macOS용 CPU wheel을 제공합니다. SGLang 0.5.23의 Paged
+      Experts를 통해 단일 GPU로 메모리를 초과하는 MoE 모델을 실행할 수 있습니다. 본 문서는 GPU 없이 시작하여 대규모 언어
+      모델을 분류기로 사용하는 전체 경로를 제시합니다. 버전 번호와 매개변수는 공식 문서를 따릅니다.
+  en-GB:
+    title: >-
+      Run Inference Services Without a GPU: vLLM CPU Mode and Structured
+      Decision Endpoint Hands-On Practice
+    description: >-
+      vLLM 0.33 provides CPU wheels for x86_64, arm64 and macOS; SGLang 0.5.23's
+      Paged Experts enables running out-of-memory MoE models on a single GPU.
+      This article offers a complete path to start with zero GPUs and use large
+      language models as classifiers; version numbers and parameters are subject
+      to the official documentation.
 ---
 
 ## 一、门槛重估：没有显卡，也能起推理服务

@@ -1,11 +1,38 @@
 ---
-title: "黑客松获奖复盘：他们做对了什么"
-date: 2026-07-11T16:00:00+08:00
+title: 黑客松获奖复盘：他们做对了什么
+date: 2026-07-11T08:00:00.000Z
 draft: false
-description: "分析多个黑客松获奖项目的共同特征，总结出获奖团队在选题、实现和演示三个环节的关键决策。"
-categories: ["hackathons"]
-tags: ["黑客松", "获奖", "复盘", "产品", "AI"]
-image: "covers/hackathon-winning-tips.svg"
+description: 分析多个黑客松获奖项目的共同特征，总结出获奖团队在选题、实现和演示三个环节的关键决策。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 获奖
+  - 复盘
+  - 产品
+  - AI
+image: covers/hackathon-winning-tips.svg
+translations:
+  en-US:
+    title: 'Hackathon Winning Retrospective: What They Did Right'
+    description: >-
+      Analyzes the common characteristics of multiple award-winning hackathon
+      projects, summarizing the key decisions winning teams made in the three
+      stages of topic selection, implementation, and presentation.
+  ja-JP:
+    title: ハッカソン受賞プロジェクトの振り返り：彼らが正しかった点
+    description: 複数のハッカソン受賞プロジェクトの共通点を分析し、受賞チームがテーマ選定、実装、プレゼンテーションの各段階で下した重要な意思決定をまとめます。
+  ko-KR:
+    title: '해커톤 수상 프로젝트 회고: 그들이 잘한 점'
+    description: >-
+      다수의 해커톤 수상 프로젝트의 공통 특징을 분석하여, 수상 팀이 주제 선정, 구현, 발표 세 단계에서 내린 핵심 의사결정을
+      정리합니다.
+  en-GB:
+    title: 'Hackathon Winning Retrospective: What They Did Right'
+    description: >-
+      Analyzes the common characteristics of multiple award-winning hackathon
+      projects, summarizing the key decisions winning teams made in the three
+      stages of topic selection, implementation, and presentation.
 ---
 
 ## 获奖项目的共性

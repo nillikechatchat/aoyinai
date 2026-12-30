@@ -1,11 +1,43 @@
 ---
-title: "AI + 亲密关系：那些说不出口的爱，让 AI 帮你传个话"
-date: 2026-07-02T14:30:00+08:00
+title: AI + 亲密关系：那些说不出口的爱，让 AI 帮你传个话
+date: 2026-07-02T06:30:00.000Z
 draft: false
-description: "中国有 1.3 亿空巢老人和大量在外打工的子女，'说多了就吵'是很多家庭的常态。AI 能不能成为爱的翻译器？"
-categories: ["inspiration"]
-tags: ["灵感", "亲情", "空巢老人", "AI宠物", "代际沟通"]
-image: "covers/ai-competitions-2026.svg"
+description: 中国有 1.3 亿空巢老人和大量在外打工的子女，'说多了就吵'是很多家庭的常态。AI 能不能成为爱的翻译器？
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 亲情
+  - 空巢老人
+  - AI宠物
+  - 代际沟通
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      AI + Intimate Relationships: Let AI Help You Pass Along Those Unspoken
+      Affections
+    description: >-
+      China has 130 million empty-nest elderly and a large number of children
+      working away from home. 'Too much talking leads to arguments' is the norm
+      for many families. Can AI become a translator of love?
+  ja-JP:
+    title: AI + 親密な関係：言い出せない愛を、AIがあなたに代わって届けます
+    description: >-
+      中国には1億3000万人の空巣老人と、故郷を離れて働く多くの子供たちがいます。「話しすぎると喧嘩になる」は多くの家庭の常態です。AIは愛の翻訳機になれるのでしょうか？
+  ko-KR:
+    title: 'AI + 친밀한 관계: 차마 꺼내지 못하는 사랑, AI가 대신 전해드려요'
+    description: >-
+      중국에는 1억 3000만 명의 독거노인과 고향을 떠나 일하는 자녀들이 많습니다. "말이 너무 많으면 싸운다"는 것은 많은 가정의
+      일상입니다. AI가 사랑의 번역기가 될 수 있을까요?
+  en-GB:
+    title: >-
+      AI + Intimate Relationships: Let AI Help You Pass Along Those Unspoken
+      Affections
+    description: >-
+      China has 130 million empty-nest elderly and a large number of children
+      working away from home. 'Too much talking leads to arguments' is the norm
+      for many families. Can AI become a translator of love?
 ---
 
 ## 一只狗改变了一个妈妈

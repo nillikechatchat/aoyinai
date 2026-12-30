@@ -1,11 +1,53 @@
 ---
-title: "8 月第四周 AI 动态：赛事收官潮、开学季备战与 Agent 可审计化"
-date: 2026-08-27T09:00:00+08:00
+title: 8 月第四周 AI 动态：赛事收官潮、开学季备战与 Agent 可审计化
+date: 2026-08-27T01:00:00.000Z
 draft: false
-description: "覆盖全部 8 个栏目的本周更新：赛事统计核验至 8 月 27 日，8 月 31 日截止潮来袭，开学季与秋招窗口同步开启，Agent 工程化进入可审计阶段。"
-categories: ["tutorials", "market", "majors", "events", "hackathons", "cloud-deals", "t-agent", "inspiration"]
-tags: ["AI周报", "赛事统计", "开学季", "Agent", "截止提醒", "开源模型"]
-image: "covers/market-2026.svg"
+description: 覆盖全部 8 个栏目的本周更新：赛事统计核验至 8 月 27 日，8 月 31 日截止潮来袭，开学季与秋招窗口同步开启，Agent 工程化进入可审计阶段。
+categories:
+  - tutorials
+  - market
+  - majors
+  - events
+  - hackathons
+  - cloud-deals
+  - t-agent
+  - inspiration
+tags:
+  - AI周报
+  - 赛事统计
+  - 开学季
+  - Agent
+  - 截止提醒
+  - 开源模型
+image: covers/market-2026.svg
+translations:
+  en-US:
+    title: >-
+      Week 4 of August AI Updates: Season Finale Wave, Back-to-School Prep, and
+      Agent Auditability
+    description: >-
+      This week's updates covering all 8 columns: event statistics verified up
+      to August 27, the August 31 deadline wave is here, back-to-school season
+      and fall recruitment windows open simultaneously, Agent engineering enters
+      the auditable stage.
+  ja-JP:
+    title: 8月第4週 AI動向：シーズン最終戦ラッシュ、新学期準備、エージェントの監査可能性
+    description: >-
+      全8つのコラムをカバーする今週の更新：大会統計は8月27日まで検証済み、8月31日締切のラッシュが到来、新学期と秋採用のウィンドウが同時にオープン、エージェントエンジニアリングが監査可能な段階に入りました。
+  ko-KR:
+    title: '8월 4주차 AI 동향: 시즌 피날레 물결, 개학 준비, 에이전트 감사 가능화'
+    description: >-
+      전체 8개 칼럼을 다루는 이번 주 업데이트: 대회 통계는 8월 27일까지 검증 완료, 8월 31일 마감 물결이 몰아오고, 개학 시즌과
+      가을 채용 기간이 동시에 시작되며, 에이전트 엔지니어링이 감사 가능한 단계에 진입했습니다.
+  en-GB:
+    title: >-
+      Week 4 of August AI Updates: Season Finale Wave, Back-to-School Prep, and
+      Agent Auditability
+    description: >-
+      This week's updates covering all 8 columns: event statistics verified up
+      to August 27, the August 31 deadline wave is here, back-to-school season
+      and fall recruitment windows open simultaneously, Agent engineering enters
+      the auditable stage.
 ---
 
 ## 本周主线：收官、开学与可审计

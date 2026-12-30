@@ -1,11 +1,45 @@
 ---
-title: "2026 年开源模型格局：为什么「开源首超闭源」会重塑企业选型"
-date: 2026-08-17T10:00:00+08:00
+title: 2026 年开源模型格局：为什么「开源首超闭源」会重塑企业选型
+date: 2026-08-17T02:00:00.000Z
 draft: false
-description: "开源模型在能力与成本上形成合力，闭源模型转向生态与安全差异化。从格局、选型与趋势三个角度拆解 2026 年大模型市场的新分水岭。"
-categories: ["market"]
-tags: ["市场", "开源模型", "闭源模型", "模型选型", "行业分析"]
-image: "covers/market-2026.svg"
+description: 开源模型在能力与成本上形成合力，闭源模型转向生态与安全差异化。从格局、选型与趋势三个角度拆解 2026 年大模型市场的新分水岭。
+categories:
+  - market
+tags:
+  - 市场
+  - 开源模型
+  - 闭源模型
+  - 模型选型
+  - 行业分析
+image: covers/market-2026.svg
+translations:
+  en-US:
+    title: >-
+      2026 Open-Source Model Landscape: Why 'Open Source Overtaking Closed
+      Source for the First Time' Will Reshape Enterprise Selection
+    description: >-
+      Open-source models create synergy in capability and cost, while
+      closed-source models differentiate through ecosystem and security. This
+      piece breaks down the new watershed in the 2026 large model market from
+      three dimensions: landscape, selection, and trends.
+  ja-JP:
+    title: 2026年 オープンソースモデルの市場構図：「オープンソースが初めてクローズドソースを超える」ことが企業の選定を再構築する理由
+    description: >-
+      オープンソースモデルは能力とコストの面で相乗効果を発揮しており、クローズドソースモデルはエコシステムとセキュリティを軸に差別化を図っている。2026年の大規模モデル市場における新たな分岐点を、市場構図・選定・トレンドの3つの観点から解説する。
+  ko-KR:
+    title: '2026년 오픈소스 모델 시장 판도: ''오픈소스가 처음으로 클로즈드소스를 추월''하는 것이 기업 선택을 재편하는 이유'
+    description: >-
+      오픈소스 모델은 역량과 비용 측면에서 시너지를 창출하는 반면, 클로즈드소스 모델은 생태계와 보안을 통해 차별화를 꾀하고 있다.
+      2026년 대규모 모델 시장의 새로운 분수령을 시장 판도, 선택, 트렌드 세 가지 관점에서 분석한다.
+  en-GB:
+    title: >-
+      2026 Open-Source Model Landscape: Why 'Open Source Overtaking Closed
+      Source for the First Time' Will Reshape Enterprise Selection
+    description: >-
+      Open-source models create synergy in capability and cost, while
+      closed-source models differentiate through ecosystem and security. This
+      piece breaks down the new watershed in the 2026 large model market from
+      three dimensions: landscape, selection, and trends.
 ---
 
 ## 一个正在发生的事实

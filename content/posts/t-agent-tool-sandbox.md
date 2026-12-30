@@ -1,15 +1,47 @@
 ---
-title: "T-agent 设计笔记（五）：工具沙箱——权限、超时、副作用"
-date: 2026-10-09T10:00:00+08:00
+title: T-agent 设计笔记（五）：工具沙箱——权限、超时、副作用
+date: 2026-10-09T02:00:00.000Z
 draft: false
-description: "工具一接到模型手上，就要当它会乱按。本文记录 T-agent 的沙箱三件套：最小权限、硬超时、副作用清单，以及一次差点写穿数据库的教训。"
-categories: ["t-agent"]
-tags: ["T-agent", "沙箱", "工具"]
-image: "covers/t-agent.svg"
+description: 工具一接到模型手上，就要当它会乱按。本文记录 T-agent 的沙箱三件套：最小权限、硬超时、副作用清单，以及一次差点写穿数据库的教训。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 沙箱
+  - 工具
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "智能体协作，工具在环"
+  image: covers/t-agent.svg
+  alt: 智能体协作，工具在环
   hidden: false
+translations:
+  en-US:
+    title: >-
+      T-agent Design Notes (5): Tool Sandbox — Permissions, Timeouts, Side
+      Effects
+    description: >-
+      Once a tool is handed over to the model, assume it will press buttons at
+      random. This article documents T-agent's sandbox trio: least privilege,
+      hard timeouts, and side effect list, along with a near-miss lesson of
+      almost writing through a database.
+  ja-JP:
+    title: T-agent 設計ノート（5）：ツールサンドボックス ― 権限、タイムアウト、副作用
+    description: >-
+      ツールをモデルに渡したら、適当にボタンを押しまくると想定する必要がある。本記事では、T-agentのサンドボックス三原則である「最小権限」「ハードタイムアウト」「副作用リスト」、そしてデータベースを書き損なうところだった教訓を記録する。
+  ko-KR:
+    title: 'T-agent 디자인 노트 (5): 도구 샌드박스 — 권한, 타임아웃, 부작용'
+    description: >-
+      도구를 모델에 넘기면 마구 버튼을 누를 거라고 가정해야 한다. 이 글에서는 T-agent의 샌드박스 3대 핵심 요소인 최소 권한,
+      하드 타임아웃, 부작용 목록, 그리고 데이터베이스를 거의 손상시킬 뻔했던 교훈을 정리한다。
+  en-GB:
+    title: >-
+      T-agent Design Notes (5): Tool Sandbox — Permissions, Timeouts, Side
+      Effects
+    description: >-
+      Once a tool is handed over to the model, assume it will press buttons at
+      random. This article documents T-agent's sandbox trio: least privilege,
+      hard timeouts, and side effect list, along with a near-miss lesson of
+      almost writing through a database.
 ---
 
 ## 一、模型会按所有它够得着的按钮

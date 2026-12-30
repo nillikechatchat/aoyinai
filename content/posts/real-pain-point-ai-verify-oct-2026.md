@@ -1,15 +1,53 @@
 ---
-title: "从真实痛点选题：医疗、养老、乡村与无障碍一周能验证的 AI"
-date: 2026-10-28T18:00:00+08:00
+title: 从真实痛点选题：医疗、养老、乡村与无障碍一周能验证的 AI
+date: 2026-10-28T10:00:00.000Z
 draft: false
-description: "把灵感落到可验证的一周实验：如何选真实痛点、如何不做摄像头依赖、如何处理医疗与未成年人红线、如何证明有人用。不编造救助数字与临床结论；涉及健康信息只讨论方法与伦理边界。"
-categories: ["inspiration"]
-tags: ["灵感", "无障碍", "养老", "乡村", "伦理"]
-image: "covers/ai-major.svg"
+description: >-
+  把灵感落到可验证的一周实验：如何选真实痛点、如何不做摄像头依赖、如何处理医疗与未成年人红线、如何证明有人用。不编造救助数字与临床结论；涉及健康信息只讨论方法与伦理边界。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 无障碍
+  - 养老
+  - 乡村
+  - 伦理
+image: covers/ai-major.svg
 cover:
-  image: "covers/ai-major.svg"
-  alt: "切问而近思"
+  image: covers/ai-major.svg
+  alt: 切问而近思
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Selecting Topics from Real User Pain Points: AI That Can Be Validated in
+      One Week for Healthcare, Elderly Care, Rural Areas, and Accessibility
+    description: >-
+      Turn inspiration into verifiable one-week experiments: how to select real
+      pain points, how to avoid relying on cameras, how to handle red lines in
+      healthcare and for minors, how to prove that people actually use it. Do
+      not fabricate rescue figures or clinical conclusions; only discuss methods
+      and ethical boundaries when involving health information.
+  ja-JP:
+    title: 実際のユーザーの痛点からテーマ選定：医療、介護、農村、バリアフリー分野で1週間で検証可能なAI
+    description: >-
+      アイデアを検証可能な1週間の実験に具体化する：実際の痛点の選定方法、カメラへの依存を避ける方法、医療・未成年者に関するレッドラインの扱い方、実際に利用者が存在することを証明する方法。救助数値や臨床結論の捏造は行わない；健康情報を扱う際は方法と倫理的境界線についてのみ議論する。
+  ko-KR:
+    title: '실제 사용자의 고통 포인트에서 주제 선정: 의료, 요양, 농촌, 배리어프리 분야에서 1주일 내 검증 가능한 AI'
+    description: >-
+      영감을 검증 가능한 1주일 실험으로 구체화한다: 실제 고통 포인트 선정 방법, 카메라에 의존하지 않는 방법, 의료 및 미성년자 관련
+      레드라인 처리 방법, 실제 사용자가 존재함을 증명하는 방법. 구제 수치나 임상 결과를 조작하지 않으며, 건강 정보를 다룰 때는 방법과
+      윤리적 경계에 대해서만 논의한다.
+  en-GB:
+    title: >-
+      Selecting Topics from Real User Pain Points: AI That Can Be Validated in
+      One Week for Healthcare, Elderly Care, Rural Areas, and Accessibility
+    description: >-
+      Turn inspiration into verifiable one-week experiments: how to select real
+      pain points, how to avoid relying on cameras, how to handle red lines in
+      healthcare and for minors, how to prove that people actually use it. Do
+      not fabricate rescue figures or clinical conclusions; only discuss methods
+      and ethical boundaries when involving health information.
 ---
 
 灵感栏目最容易写成口号。口号的典型句式是「用人工智能改变某某」。改变是结果，不是起点。起点是：有没有一个具体的人，在一个具体的场景里，反复碰到同一类麻烦；你能不能在七天内见到这个人、记下这个麻烦、做一个最小干预、留下可复核的证据。

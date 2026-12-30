@@ -1,11 +1,43 @@
 ---
-title: "Kaggle 金牌方法论：从特征工程到模型集成的完整套路"
-date: 2026-08-17T12:00:00+08:00
+title: Kaggle 金牌方法论：从特征工程到模型集成的完整套路
+date: 2026-08-17T04:00:00.000Z
 draft: false
-description: "拆解 Kaggle 高排位方案背后可复制的流程：数据理解、特征工程、模型基线与集成策略，一份能直接套用的方法论。"
-categories: ["events"]
-tags: ["赛事", "Kaggle", "特征工程", "集成学习", "方法论"]
-image: "covers/ai-competition.svg"
+description: 拆解 Kaggle 高排位方案背后可复制的流程：数据理解、特征工程、模型基线与集成策略，一份能直接套用的方法论。
+categories:
+  - events
+tags:
+  - 赛事
+  - Kaggle
+  - 特征工程
+  - 集成学习
+  - 方法论
+image: covers/ai-competition.svg
+translations:
+  en-US:
+    title: >-
+      Kaggle Gold Medal Methodology: The Complete Playbook from Feature
+      Engineering to Model Ensembling
+    description: >-
+      Break down the replicable process behind high-ranking Kaggle solutions:
+      data understanding, feature engineering, model baselines, and ensembling
+      strategies — a methodology you can apply directly.
+  ja-JP:
+    title: Kaggle 金メダル獲得のメソドロジー：特徴量エンジニアリングからモデルアンサンブルまでの完全な手順
+    description: >-
+      高ランクのKaggleソリューションの背景にある再現可能なプロセスを解説：データ理解、特徴量エンジニアリング、モデルベースライン、アンサンブル戦略。すぐに活用できるメソドロジーです。
+  ko-KR:
+    title: 'Kaggle 금메달 방법론: 피처 엔지니어링부터 모델 앙상블까지의 완전한 노하우'
+    description: >-
+      높은 순위의 Kaggle 솔루션 뒤에 숨겨진 재현 가능한 프로세스를 분석합니다: 데이터 이해, 피처 엔지니어링, 모델 베이스라인,
+      앙상블 전략. 바로 적용할 수 있는 방법론입니다.
+  en-GB:
+    title: >-
+      Kaggle Gold Medal Methodology: The Complete Playbook from Feature
+      Engineering to Model Ensembling
+    description: >-
+      Break down the replicable process behind high-ranking Kaggle solutions:
+      data understanding, feature engineering, model baselines, and ensembling
+      strategies — a methodology you can apply directly.
 ---
 
 ## 金牌方案与银牌方案差在哪

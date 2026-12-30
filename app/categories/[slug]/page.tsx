@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation'
 import { JournalIndex } from '@/components/PostCard'
 import { getPostsByCategory } from '@/lib/posts'
-import { categoryMeta } from '@/lib/categories'
+import { categoryMeta, getCategoryMeta } from '@/lib/categories'
 import { siteConfig } from '@/lib/site'
 
 export function generateStaticParams() {
@@ -9,7 +9,7 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: { slug: string } }) {
-  const meta = categoryMeta[params.slug]
+  const meta = getCategoryMeta(params.slug, 'en-US')
   return {
     title: meta?.label || params.slug,
     description: meta?.desc,

@@ -1,11 +1,44 @@
 ---
-title: "开学评测预算：Flash 档跑回归，旗舰档只跑关键步"
-date: 2026-09-04T13:00:00+08:00
+title: 开学评测预算：Flash 档跑回归，旗舰档只跑关键步
+date: 2026-09-04T05:00:00.000Z
 draft: false
-description: "把免费额度和低价 Flash API 用在评测回归上，旗舰模型只留给评测通过后的长程步骤，避免一上来就把额度烧在演示。"
-categories: ["cloud-deals"]
-tags: ["算力优惠", "Flash模型", "评测", "API", "成本"]
-image: "covers/cloud-deals.svg"
+description: 把免费额度和低价 Flash API 用在评测回归上，旗舰模型只留给评测通过后的长程步骤，避免一上来就把额度烧在演示。
+categories:
+  - cloud-deals
+tags:
+  - 算力优惠
+  - Flash模型
+  - 评测
+  - API
+  - 成本
+image: covers/cloud-deals.svg
+translations:
+  en-US:
+    title: >-
+      Back-to-School Evaluation Budget: Run Regression on Flash Tier, Reserve
+      Flagship Tier for Key Steps Only
+    description: >-
+      Use free credits and low-cost Flash APIs for evaluation regression tasks,
+      reserve flagship models for long-form steps after evaluation passes to
+      avoid burning through credits on demos right from the start.
+  ja-JP:
+    title: 新学期評価予算：回帰テストはFlashグレードで実行、フラッグシップグレードは重要なステップのみに使用
+    description: >-
+      無料クレジットと低価格のFlash
+      APIを評価の回帰テストに使用し、評価に合格した後の長いステップにはフラッグシップモデルを予約することで、最初からデモでクレジットを使い果たすのを避けます。
+  ko-KR:
+    title: '개학 평가 예산: 회귀 테스트는 Flash 등급으로 실행, 플래그십 등급은 주요 단계에만 사용'
+    description: >-
+      무료 크레딧과 저가 Flash API를 평가 회귀 테스트에 사용하고, 평가 통과 후 장기 단계에는 플래그십 모델을 예약하여 처음부터
+      데모에 크레딧을 소모하는 것을 피합니다.
+  en-GB:
+    title: >-
+      Back-to-School Evaluation Budget: Run Regression on Flash Tier, Reserve
+      Flagship Tier for Key Steps Only
+    description: >-
+      Use free credits and low-cost Flash APIs for evaluation regression tasks,
+      reserve flagship models for long-form steps after evaluation passes to
+      avoid burning through credits on demos right from the start.
 ---
 
 ## 额度要花在能复跑的地方

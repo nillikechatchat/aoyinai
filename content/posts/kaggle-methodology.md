@@ -1,11 +1,46 @@
 ---
-title: "Kaggle 竞赛完整方法论：从 EDA 到模型集成的系统策略"
-date: 2026-07-11T18:00:00+08:00
+title: Kaggle 竞赛完整方法论：从 EDA 到模型集成的系统策略
+date: 2026-07-11T10:00:00.000Z
 draft: false
-description: "基于 Kaggle Grandmaster 的经验，系统梳理竞赛全流程：EDA、特征工程、模型选择、超参调优、模型集成、提交策略，附实战代码模板。"
-categories: ["events"]
-tags: ["赛事", "Kaggle", "特征工程", "模型集成", "数据科学"]
-image: "covers/ai-competitions-2026.svg"
+description: 基于 Kaggle Grandmaster 的经验，系统梳理竞赛全流程：EDA、特征工程、模型选择、超参调优、模型集成、提交策略，附实战代码模板。
+categories:
+  - events
+tags:
+  - 赛事
+  - Kaggle
+  - 特征工程
+  - 模型集成
+  - 数据科学
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: >-
+      Complete Kaggle Competition Methodology: Systematic Strategies from EDA to
+      Model Ensembling
+    description: >-
+      Based on the experience of Kaggle Grandmasters, this systematically
+      outlines the full competition workflow: EDA, feature engineering, model
+      selection, hyperparameter tuning, model ensembling, submission strategies,
+      and includes practical code templates.
+  ja-JP:
+    title: Kaggle コンペ完全攻略法：EDAからモデルアンサンブルまでの体系的な戦略
+    description: >-
+      Kaggle
+      グランドマスターの経験に基づき、コンペの全プロセスを体系的に整理：EDA、特徴量エンジニアリング、モデル選択、ハイパーパラメータチューニング、モデルアンサンブル、提出戦略、実践用コードテンプレート付き。
+  ko-KR:
+    title: 'Kaggle 대회 완전 방법론: EDA부터 모델 앙상블까지의 체계적 전략'
+    description: >-
+      Kaggle 그랜드마스터의 경험을 바탕으로 대회 전체 프로세스를 체계적으로 정리: EDA, 피처 엔지니어링, 모델 선택,
+      하이퍼파라미터 튜닝, 모델 앙상블, 제출 전략, 실전 코드 템플릿을 포함합니다.
+  en-GB:
+    title: >-
+      Complete Kaggle Competition Methodology: Systematic Strategies from EDA to
+      Model Ensembling
+    description: >-
+      Based on the experience of Kaggle Grandmasters, this systematically
+      outlines the full competition workflow: EDA, feature engineering, model
+      selection, hyperparameter tuning, model ensembling, submission strategies,
+      and includes practical code templates.
 ---
 
 ## 引言

@@ -1,11 +1,45 @@
 ---
-title: "Prompt Engineering 进阶：从 Few-shot 到 Chain-of-Thought 的系统方法论"
-date: 2026-07-11T16:00:00+08:00
+title: Prompt Engineering 进阶：从 Few-shot 到 Chain-of-Thought 的系统方法论
+date: 2026-07-11T08:00:00.000Z
 draft: false
-description: "系统梳理 Prompt Engineering 的核心技术路线：Zero-shot、Few-shot、Chain-of-Thought、Tree-of-Thought、ReAct，以及在实际工程中的应用模式和局限性分析。"
-categories: ["tutorials"]
-tags: ["教程", "Prompt", "Chain-of-Thought", "ReAct", "LLM"]
-image: "covers/llm-basics.svg"
+description: >-
+  系统梳理 Prompt Engineering
+  的核心技术路线：Zero-shot、Few-shot、Chain-of-Thought、Tree-of-Thought、ReAct，以及在实际工程中的应用模式和局限性分析。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - Prompt
+  - Chain-of-Thought
+  - ReAct
+  - LLM
+image: covers/llm-basics.svg
+translations:
+  en-US:
+    title: >-
+      Advanced Prompt Engineering: A Systematic Methodology from Few-shot to
+      Chain-of-Thought
+    description: >-
+      Systematically outlines the core technical roadmap of Prompt Engineering:
+      Zero-shot, Few-shot, Chain-of-Thought, Tree-of-Thought, ReAct, along with
+      analysis of practical engineering application patterns and limitations.
+  ja-JP:
+    title: プロンプトエンジニアリング 上級編：Few-shotからChain-of-Thoughtまでの体系的方法論
+    description: >-
+      プロンプトエンジニアリングの中核技術ロードマップを体系的に整理：Zero-shot、Few-shot、Chain-of-Thought、Tree-of-Thought、ReAct、および実務における応用パターンと限界の分析。
+  ko-KR:
+    title: '프롬프트 엔지니어링 심화: Few-shot에서 Chain-of-Thought까지의 체계적 방법론'
+    description: >-
+      프롬프트 엔지니어링의 핵심 기술 로드맵을 체계적으로 정리: Zero-shot, Few-shot, Chain-of-Thought,
+      Tree-of-Thought, ReAct, 그리고 실제 엔지니어링 적용 패턴과 한계 분석。
+  en-GB:
+    title: >-
+      Advanced Prompt Engineering: A Systematic Methodology from Few-shot to
+      Chain-of-Thought
+    description: >-
+      Systematically outlines the core technical roadmap of Prompt Engineering:
+      Zero-shot, Few-shot, Chain-of-Thought, Tree-of-Thought, ReAct, along with
+      analysis of practical engineering application patterns and limitations.
 ---
 
 ## 引言

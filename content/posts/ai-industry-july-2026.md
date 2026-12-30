@@ -1,11 +1,51 @@
 ---
-title: "2026 年 7 月 AI 行业动态：腾讯 Hy3、GPT-5.6、中国大模型十周领跑"
-date: 2026-07-11T12:30:00+08:00
+title: 2026 年 7 月 AI 行业动态：腾讯 Hy3、GPT-5.6、中国大模型十周领跑
+date: 2026-07-11T04:30:00.000Z
 draft: false
-description: "2026 年 7 月 AI 行业大事：腾讯混元 Hy3、GPT-5.6、苹果拟收购 Mistral、Gemini 数学奥赛金牌、GPT-4o-Realtime 全双工语音。"
-categories: ["market"]
-tags: ["市场", "行业动态", "腾讯", "OpenAI", "Anthropic", "DeepSeek", "智谱", "苹果", "谷歌", "Meta"]
-image: "covers/agent-market-2026.svg"
+description: >-
+  2026 年 7 月 AI 行业大事：腾讯混元 Hy3、GPT-5.6、苹果拟收购 Mistral、Gemini
+  数学奥赛金牌、GPT-4o-Realtime 全双工语音。
+categories:
+  - market
+tags:
+  - 市场
+  - 行业动态
+  - 腾讯
+  - OpenAI
+  - Anthropic
+  - DeepSeek
+  - 智谱
+  - 苹果
+  - 谷歌
+  - Meta
+image: covers/agent-market-2026.svg
+translations:
+  ja-JP:
+    title: 2026年7月 AI業界動向：テンセントHy3、GPT-5.6、中国の大規模モデルが10週連続で首位を走る
+    description: >-
+      2026年7月
+      AI業界の重大ニュース：Tencentの混元Hy3、GPT-5.6、AppleがMistralの買収を検討中、Geminiが数学オリンピックで金メダル、GPT-4o-Realtimeの全二重音声。
+  en-US:
+    title: >-
+      July 2026 AI Industry Updates: Tencent Hy3, GPT-5.6, Chinese Large Models
+      Leading for Ten Consecutive Weeks
+    description: >-
+      July 2026 AI Industry Major Events: Tencent Hunyuan Hy3, GPT-5.6, Apple
+      plans to acquire Mistral, Gemini wins gold medal in the Mathematical
+      Olympiad, GPT-4o-Realtime full-duplex voice.
+  ko-KR:
+    title: '2026년 7월 AI 업계 동향: 텐센트 Hy3, GPT-5.6, 중국 대형 모델 10주 연속 선도'
+    description: >-
+      2026년 7월 AI 업계 주요 사건: 텐센트 훈위안 Hy3, GPT-5.6, 애플이 Mistral 인수 추진, Gemini 수학
+      올림피아드 금메달, GPT-4o-Realtime 전이중 음성.
+  en-GB:
+    title: >-
+      July 2026 AI Industry Updates: Tencent Hy3, GPT-5.6, Chinese Large Models
+      Leading for Ten Consecutive Weeks
+    description: >-
+      July 2026 AI Industry Major Events: Tencent Hunyuan Hy3, GPT-5.6, Apple
+      plans to acquire Mistral, Gemini wins gold medal in the Mathematical
+      Olympiad, GPT-4o-Realtime full-duplex voice.
 ---
 
 ## 本周核心事件

@@ -1,16 +1,44 @@
 ---
-title: "2026 上半年大模型市场格局：价格战白热化，推理进入「厘时代」"
-date: 2026-06-20T09:00:00+08:00
-updated: 2026-07-01T14:00:00+08:00
+title: 2026 上半年大模型市场格局：价格战白热化，推理进入「厘时代」
+date: 2026-06-20T01:00:00.000Z
+updated: 2026-07-01T06:00:00.000Z
 draft: false
-description: "盘点 2026 年 7 月大模型 API 价格战、六大厂商最新动向、开源模型逆袭趋势。"
-categories: ["market"]
-tags: ["市场分析", "行业洞察", "价格战", "DeepSeek", "豆包", "通义千问"]
-image: "covers/market-2026.svg"
+description: 盘点 2026 年 7 月大模型 API 价格战、六大厂商最新动向、开源模型逆袭趋势。
+categories:
+  - market
+tags:
+  - 市场分析
+  - 行业洞察
+  - 价格战
+  - DeepSeek
+  - 豆包
+  - 通义千问
+image: covers/market-2026.svg
 cover:
-  image: "covers/market-2026.svg"
-  alt: "市场分析图表"
+  image: covers/market-2026.svg
+  alt: 市场分析图表
   hidden: false
+translations:
+  en-US:
+    title: >-
+      2026 H1 Large Model Market Landscape: Price Wars Reach Fever Pitch,
+      Inference Enters the 'Cent Era'
+    description: >-
+      A roundup of the July 2026 large model API price war, latest moves from
+      six major vendors, and the rising trend of open-source models.
+  ja-JP:
+    title: 2026年上半期 大規模言語モデル市場の構図：価格戦が激化、推論が「セント時代」に突入
+    description: 2026年7月の大規模言語モデルAPI価格戦、6大ベンダーの最新動向、オープンソースモデルの逆襲トレンドを振り返る
+  ko-KR:
+    title: '2026년 상반기 대형 모델 시장 구도: 가격 전쟁이 백열화되고, 추론이 ''센트 시대''에 진입'
+    description: '2026년 7월 대형 모델 API 가격 전쟁, 6대 벤더의 최신 동향, 오픈소스 모델 역전 트렌드를 정리한다'
+  en-GB:
+    title: >-
+      2026 H1 Large Model Market Landscape: Price Wars Reach Fever Pitch,
+      Inference Enters the 'Cent Era'
+    description: >-
+      A roundup of the July 2026 large model API price war, latest moves from
+      six major vendors, and the rising trend of open-source models.
 ---
 
 ## 一句话结论

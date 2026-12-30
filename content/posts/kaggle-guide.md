@@ -1,15 +1,42 @@
 ---
-title: "Kaggle 竞赛入门指南：从零开始打比赛"
-date: 2026-07-02T13:00:00+08:00
+title: Kaggle 竞赛入门指南：从零开始打比赛
+date: 2026-07-02T05:00:00.000Z
 draft: false
-description: "系统讲解 Kaggle 竞赛的参与流程、技巧策略和进阶路径，帮助新手快速上手数据科学竞赛。"
-categories: ["events"]
-tags: ["Kaggle", "竞赛", "数据科学", "入门"]
-image: "covers/kaggle-guide.svg"
+description: 系统讲解 Kaggle 竞赛的参与流程、技巧策略和进阶路径，帮助新手快速上手数据科学竞赛。
+categories:
+  - events
+tags:
+  - Kaggle
+  - 竞赛
+  - 数据科学
+  - 入门
+image: covers/kaggle-guide.svg
 cover:
-  image: "covers/kaggle-guide.svg"
-  alt: "Kaggle 指南"
+  image: covers/kaggle-guide.svg
+  alt: Kaggle 指南
   hidden: false
+translations:
+  en-US:
+    title: 'Kaggle Competition Beginner''s Guide: Start Competing from Scratch'
+    description: >-
+      Systematically explains the participation process, tips and strategies,
+      and advanced paths of Kaggle competitions, helping beginners quickly get
+      started with data science competitions.
+  ja-JP:
+    title: Kaggleコンテスト入門ガイド：ゼロからコンテストに挑戦する
+    description: >-
+      Kaggleコンテストの参加プロセス、コツ・戦略、上級者への道筋を体系的に解説し、初心者がデータサイエンスコンテストにすぐに取り組めるようサポートします。
+  ko-KR:
+    title: 'Kaggle 대회 입문 가이드: 처음부터 대회에 도전하기'
+    description: >-
+      Kaggle 대회의 참가 절차, 노하우·전략, 고급 경로를 체계적으로 설명하여 초보자가 데이터 과학 대회에 빠르게 적응할 수 있도록
+      돕습니다.
+  en-GB:
+    title: 'Kaggle Competition Beginner''s Guide: Start Competing from Scratch'
+    description: >-
+      Systematically explains the participation process, tips and strategies,
+      and advanced paths of Kaggle competitions, helping beginners quickly get
+      started with data science competitions.
 ---
 
 ## 什么是 Kaggle

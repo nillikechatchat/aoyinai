@@ -1,15 +1,53 @@
 ---
-title: "RAG 上线两周开始胡编：先把切片、引用和评估集钉死"
-date: 2026-10-28T09:00:00+08:00
+title: RAG 上线两周开始胡编：先把切片、引用和评估集钉死
+date: 2026-10-28T01:00:00.000Z
 draft: false
-description: "把检索增强生成写成可上线的工程：文档治理、切片、索引、引用、拒答、评估回归与成本延迟。结论只依据公开论文与工程常识；价格、额度、版本号一律提示以官方公告为准。"
-categories: ["tutorials"]
-tags: ["RAG", "检索增强", "评估", "引用", "工程实践"]
-image: "covers/rag-system.svg"
+description: >-
+  把检索增强生成写成可上线的工程：文档治理、切片、索引、引用、拒答、评估回归与成本延迟。结论只依据公开论文与工程常识；价格、额度、版本号一律提示以官方公告为准。
+categories:
+  - tutorials
+tags:
+  - RAG
+  - 检索增强
+  - 评估
+  - 引用
+  - 工程实践
+image: covers/rag-system.svg
 cover:
-  image: "covers/rag-system.svg"
-  alt: "格物致知，检索有据"
+  image: covers/rag-system.svg
+  alt: 格物致知，检索有据
   hidden: false
+translations:
+  en-US:
+    title: >-
+      RAG Goes Live for 2 Weeks, Starts Hallucinating: First Nail Down Chunking,
+      Citations, and Evaluation Sets
+    description: >-
+      Build Retrieval-Augmented Generation into production-ready engineering:
+      document governance, chunking, indexing, citations, answer rejection,
+      evaluation regression, and cost latency. All conclusions are based solely
+      on publicly available papers and engineering common sense; pricing,
+      quotas, and version numbers are subject to official announcements.
+  ja-JP:
+    title: RAGローンチから2週間で虚偽生成が発生：まずチャンク分割、引用、評価データセットを固定する
+    description: >-
+      検索拡張生成を本番運用可能なエンジニアリングに構築する：ドキュメントガバナンス、チャンク分割、インデックス作成、引用、回答拒否、評価回帰、コストとレイテンシ。得られた結論は公開論文とエンジニアリングの常識に基づくものであり、価格、利用枠、バージョン番号は公式アナウンスに従うものとします。
+  ko-KR:
+    title: 'RAG 론칭 후 2주 만에 허위 생성이 발생: 먼저 청크 분할, 인용, 평가 데이터셋을 고정한다'
+    description: >-
+      검색 증강 생성을 본선 배포 가능한 엔지니어링으로 구축한다: 문서 거버넌스, 청크 분할, 인덱싱, 인용, 답변 거절, 평가 회귀,
+      비용 및 지연 시간. 해당 결론은 공개 논문과 엔지니어링 상식에만 근거하며, 가격, 이용 한도, 버전 번호는 공식 공지사항을 따르도록
+      안내한다.
+  en-GB:
+    title: >-
+      RAG Goes Live for 2 Weeks, Starts Hallucinating: First Nail Down Chunking,
+      Citations, and Evaluation Sets
+    description: >-
+      Build Retrieval-Augmented Generation into production-ready engineering:
+      document governance, chunking, indexing, citations, answer rejection,
+      evaluation regression, and cost latency. All conclusions are based solely
+      on publicly available papers and engineering common sense; pricing,
+      quotas, and version numbers are subject to official announcements.
 ---
 
 ## 一、演示惊艳、上线胡编：问题定义

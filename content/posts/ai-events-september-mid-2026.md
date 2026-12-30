@@ -1,11 +1,48 @@
 ---
-title: "9 月中旬双截止：CCF BDCI 与 CUHK-X 怎么选主赛"
-date: 2026-09-04T11:00:00+08:00
+title: 9 月中旬双截止：CCF BDCI 与 CUHK-X 怎么选主赛
+date: 2026-09-04T03:00:00.000Z
 draft: false
-description: "赛事统计核验至 9 月 4 日。8 月 31 日截止潮已过，9 月 15 日 CCF BDCI 初赛与 CUHK-X Kaggle 提交同期收口，建议只保一场主赛。"
-categories: ["events"]
-tags: ["赛事", "CCF BDCI", "CUHK-X", "选赛", "九月"]
-image: "covers/ai-competition.svg"
+description: >-
+  赛事统计核验至 9 月 4 日。8 月 31 日截止潮已过，9 月 15 日 CCF BDCI 初赛与 CUHK-X Kaggle
+  提交同期收口，建议只保一场主赛。
+categories:
+  - events
+tags:
+  - 赛事
+  - CCF BDCI
+  - CUHK-X
+  - 选赛
+  - 九月
+image: covers/ai-competition.svg
+translations:
+  ko-KR:
+    title: '9월 중순 두 개의 마감일이 겹치는 상황: CCF BDCI와 CUHK-X 주요 대회 선택 방법'
+    description: >-
+      대회 통계 검증은 9월 4일까지 진행됩니다. 8월 31일 마감 기한이 지났으며, 9월 15일 CCF BDCI 예선과 CUHK-X
+      Kaggle 제출이 동시에 마감되므로, 메인 대회 한 개만 참가하는 것을 권장합니다.
+  ja-JP:
+    title: 9月中旬に2つの締切が重なる：CCF BDCIとCUHK-Xのメインコンテストをどう選ぶか
+    description: >-
+      大会の統計検証は9月4日まで行われます。8月31日の締切ピークは過ぎ去り、9月15日にCCF BDCIの予選とCUHK-X
+      Kaggleの提出期限が重なっているため、メインの大会は1つだけに絞ることをお勧めします。
+  en-US:
+    title: >-
+      Mid-September Dual Deadlines: How to Choose Between the Main Competitions
+      of CCF BDCI and CUHK-X
+    description: >-
+      Competition statistics verification is valid through September 4. The
+      August 31 submission deadline rush has passed. Both the CCF BDCI
+      preliminary round and the CUHK-X Kaggle submission close on September 15.
+      It is recommended to only retain one main competition.
+  en-GB:
+    title: >-
+      Mid-September Dual Deadlines: How to Choose Between the Main Competitions
+      of CCF BDCI and CUHK-X
+    description: >-
+      Competition statistics verification is valid through September 4. The
+      August 31 submission deadline rush has passed. Both the CCF BDCI
+      preliminary round and the CUHK-X Kaggle submission close on September 15.
+      It is recommended to only retain one main competition.
 ---
 
 ## 窗口收到月中

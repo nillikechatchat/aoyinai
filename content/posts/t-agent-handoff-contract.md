@@ -1,11 +1,39 @@
 ---
-title: "多 Agent 协作总丢上下文：一份交接契约让任务稳定流转"
-date: 2026-08-07T11:00:00+08:00
+title: 多 Agent 协作总丢上下文：一份交接契约让任务稳定流转
+date: 2026-08-07T03:00:00.000Z
 draft: false
-description: "定义任务目标、已知事实、工具结果、风险和下一步动作，让多 Agent 在交接时保留可验证的上下文。"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "上下文", "工作流"]
-image: "covers/t-agent.svg"
+description: 定义任务目标、已知事实、工具结果、风险和下一步动作，让多 Agent 在交接时保留可验证的上下文。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - 上下文
+  - 工作流
+image: covers/t-agent.svg
+translations:
+  en-US:
+    title: >-
+      Multi-Agent Collaboration Keeps Losing Context: A Handover Contract for
+      Stable Task Flow
+    description: >-
+      Define task objectives, known facts, tool results, risks, and next steps
+      to ensure multi-agents retain verifiable context during handovers.
+  ja-JP:
+    title: マルチエージェント協業でコンテキストが失われる問題：タスクの安定した受け渡しを実現する引き継ぎ契約
+    description: タスク目標、既知の事実、ツールの結果、リスク、次のアクションを定義し、マルチエージェントが引き継ぎ時に検証可能なコンテキストを保持できるようにする。
+  ko-KR:
+    title: '다중 에이전트 협업에서 문맥이 유실되는 문제: 안정적인 작업 흐름을 위한 인수인계 계약'
+    description: >-
+      작업 목표, 알려진 사실, 도구 결과, 위험, 다음 조치를 정의하여 다중 에이전트가 인수인계 시 검증 가능한 문맥을 유지할 수 있도록
+      합니다.
+  en-GB:
+    title: >-
+      Multi-Agent Collaboration Keeps Losing Context: A Handover Contract for
+      Stable Task Flow
+    description: >-
+      Define task objectives, known facts, tool results, risks, and next steps
+      to ensure multi-agents retain verifiable context during handovers.
 ---
 
 ## 交接需要结构化信息

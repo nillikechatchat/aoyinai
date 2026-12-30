@@ -1,11 +1,51 @@
 ---
-title: "2026 年 7 月 AI 大乱斗：GPT-5.6、Grok 4.5、Gemini 3.5 Pro、DeepSeek V4 同期发布"
-date: 2026-07-11T14:00:00+08:00
+title: 2026 年 7 月 AI 大乱斗：GPT-5.6、Grok 4.5、Gemini 3.5 Pro、DeepSeek V4 同期发布
+date: 2026-07-11T06:00:00.000Z
 draft: false
-description: "7 月全球 AI 大模型竞赛进入密集发布窗口：GPT-5.6 Sol、Grok 4.5、Gemini 3.5 Pro、DeepSeek V4 正式版同期落地，一场横跨性能、成本与生态的全面角力。"
-categories: ["market"]
-tags: ["市场", "行业动态", "OpenAI", "GPT", "Gemini", "DeepSeek", "Grok", "Claude"]
-image: "covers/agent-market-2026.svg"
+description: >-
+  7 月全球 AI 大模型竞赛进入密集发布窗口：GPT-5.6 Sol、Grok 4.5、Gemini 3.5 Pro、DeepSeek V4
+  正式版同期落地，一场横跨性能、成本与生态的全面角力。
+categories:
+  - market
+tags:
+  - 市场
+  - 行业动态
+  - OpenAI
+  - GPT
+  - Gemini
+  - DeepSeek
+  - Grok
+  - Claude
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      July 2026 AI Showdown: GPT-5.6, Grok 4.5, Gemini 3.5 Pro, DeepSeek V4
+      Released Simultaneously
+    description: >-
+      In July, the global AI large model competition enters a concentrated
+      release window: the official versions of GPT-5.6 Sol, Grok 4.5, Gemini 3.5
+      Pro, and DeepSeek V4 all launch simultaneously, kicking off a
+      comprehensive contest spanning performance, cost, and ecosystem.
+  ja-JP:
+    title: 2026年7月 AIの大乱戦：GPT-5.6、Grok 4.5、Gemini 3.5 Pro、DeepSeek V4が同時リリース
+    description: >-
+      7月、世界のAI大規模モデル競争がリリース集中期を迎える：GPT-5.6 Sol、Grok 4.5、Gemini 3.5 Pro、DeepSeek
+      V4の正式版が同時にリリースされ、性能・コスト・エコシステムを横断する総合的な競い合いが繰り広げられる。
+  ko-KR:
+    title: '2026년 7월 AI 대격전: GPT-5.6, Grok 4.5, Gemini 3.5 Pro, DeepSeek V4 동시 발표'
+    description: >-
+      7월 글로벌 AI 대형 모델 경쟁이 집중 출시 기간에 들어섰고, GPT-5.6 Sol, Grok 4.5, Gemini 3.5 Pro,
+      DeepSeek V4 정식 버전이 동시에 공개되며 성능·비용·생태계를 아우르는 전면적인 경쟁이 펼쳐지고 있다.
+  en-GB:
+    title: >-
+      July 2026 AI Showdown: GPT-5.6, Grok 4.5, Gemini 3.5 Pro, DeepSeek V4
+      Released Simultaneously
+    description: >-
+      In July, the global AI large model competition enters a concentrated
+      release window: the official versions of GPT-5.6 Sol, Grok 4.5, Gemini 3.5
+      Pro, and DeepSeek V4 all launch simultaneously, kicking off a
+      comprehensive contest spanning performance, cost, and ecosystem.
 ---
 
 ## 7 月，AI 行业最热闹的一周

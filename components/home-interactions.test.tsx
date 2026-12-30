@@ -39,8 +39,8 @@ describe('首页交互', () => {
   it('构建时从全部发布文章计算时长与标签，不向客户端传递正文', () => {
     const source = getSortedPosts()
     const { posts, categories, tagCount }: ComponentProps<typeof HomeEditorial> = HomePage().props
-    expect(posts.map(p => p.id)).toEqual(source.map(p => p.id))
     expect(posts.map(p => p.minutes)).toEqual(source.map(p => calculateReadingTime(p.content)))
+    expect(posts.map(p => p.id)).toEqual(source.map(p => p.id))
     expect(posts.some(p => 'content' in p)).toBe(false)
     expect(categories).toEqual(Object.keys(categoryMeta))
     expect(tagCount).toBe(new Set(source.flatMap(p => p.tags)).size)
@@ -54,7 +54,7 @@ describe('首页交互', () => {
     const links = Array.from(html.matchAll(/href="\/blog\/([^"]+)"/g), match => match[1])
     expect(links).toEqual(posts.slice(0, 5).map(p => p.id))
     expect(html).toContain('start="6"')
-    expect(html).toContain('加载更多文章')
+    expect(html).toContain('Load more articles')
     expect(html).toContain('sky-steps-mobile.jpg')
     expect(html).toContain('sky-steps-world.jpg')
     for (const slug of categories) expect(html).toContain(`href="/categories/${slug}"`)
@@ -67,17 +67,17 @@ describe('首页交互', () => {
     const html = renderToStaticMarkup(createElement(HomeEditorial, {
       posts: [], categories: Object.keys(categoryMeta), tagCount: 0,
     }))
-    expect(html).toContain('暂无文章')
-    expect(html.includes('加载更多文章')).toBe(false)
+    expect(html).toContain('No articles yet.')
+    expect(html.includes('Load more articles')).toBe(false)
   })
 
   it('首页和文章列表保留各自的导航与阅读入口，根布局不请求 Google 字体', () => {
     const home = renderToStaticMarkup(createElement(RootLayout, { children: createElement(HomePage) }))
     expect(home).toContain('aria-current="page"')
     expect(home).toContain('aria-controls="sky-nav"')
-    expect(home).toContain('保存到本机')
-    expect(home).toContain('仅保存于本浏览器')
-    expect(home).toContain('开始阅读')
+    expect(home).toContain('Save note')
+    expect(home).toContain('Saved only in this browser. Nothing is published.')
+    expect(home).toContain('Start reading')
 
     vi.mocked(usePathname).mockReturnValueOnce('/blog')
     const blog = renderToStaticMarkup(createElement(RootLayout, { children: createElement(BlogPage) }))

@@ -1,11 +1,39 @@
 ---
-title: "T-agent 工具调用实战：让 Agent 学会使用外部工具"
-date: 2026-07-11T13:00:00+08:00
+title: T-agent 工具调用实战：让 Agent 学会使用外部工具
+date: 2026-07-11T05:00:00.000Z
 draft: false
-description: "工具调用是 Agent 的核心能力。本文通过实战案例，演示如何让 T-agent 调用搜索、数据库和 API 等外部工具。"
-categories: ["t-agent"]
-tags: ["T-agent", "工具调用", "MCP", "Function Calling", "Agent"]
-image: "covers/t-agent-architecture.svg"
+description: 工具调用是 Agent 的核心能力。本文通过实战案例，演示如何让 T-agent 调用搜索、数据库和 API 等外部工具。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 工具调用
+  - MCP
+  - Function Calling
+  - Agent
+image: covers/t-agent-architecture.svg
+translations:
+  en-US:
+    title: 'T-agent Tool Invocation Practice: Teach Agents to Use External Tools'
+    description: >-
+      Tool invocation is a core capability of Agents. This article uses
+      practical cases to demonstrate how to enable T-agent to call external
+      tools such as search, databases, and APIs.
+  ja-JP:
+    title: T-agent ツール呼び出し実践：エージェントに外部ツールの使い方を学ばせる
+    description: >-
+      ツール呼び出しはエージェントの核心的な能力です。本記事では実践的な事例を通じて、T-agentが検索、データベース、APIなどの外部ツールを呼び出す方法を解説します。
+  ko-KR:
+    title: 'T-agent 도구 호출 실전: 에이전트가 외부 도구를 사용하도록 하기'
+    description: >-
+      도구 호출은 에이전트의 핵심 역량입니다. 본 문서는 실전 사례를 통해 T-agent가 검색, 데이터베이스, API 등 외부 도구를
+      호출하는 방법을 시연합니다.
+  en-GB:
+    title: 'T-agent Tool Invocation Practice: Teach Agents to Use External Tools'
+    description: >-
+      Tool invocation is a core capability of Agents. This article uses
+      practical cases to demonstrate how to enable T-agent to call external
+      tools such as search, databases, and APIs.
 ---
 
 ## 工具调用的本质

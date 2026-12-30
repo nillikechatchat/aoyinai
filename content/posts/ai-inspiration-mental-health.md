@@ -1,11 +1,39 @@
 ---
-title: "AI + 心理健康：当 AI 成为你的第一个倾听者"
-date: 2026-07-11T17:30:00+08:00
+title: AI + 心理健康：当 AI 成为你的第一个倾听者
+date: 2026-07-11T09:30:00.000Z
 draft: false
-description: "心理咨询资源严重不足，很多人在最需要帮助时找不到人说话。AI 能否成为心理健康的第一道防线？"
-categories: ["inspiration"]
-tags: ["灵感", "心理健康", "心理咨询", "AI陪伴", "抑郁"]
-image: "covers/ai-competitions-2026.svg"
+description: 心理咨询资源严重不足，很多人在最需要帮助时找不到人说话。AI 能否成为心理健康的第一道防线？
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 心理健康
+  - 心理咨询
+  - AI陪伴
+  - 抑郁
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: 'AI + Mental Health: When AI Becomes Your First Listener'
+    description: >-
+      Mental health counseling resources are severely insufficient, and many
+      people can't find someone to talk to when they need help the most. Can AI
+      serve as the first line of defense for mental health?
+  ja-JP:
+    title: AI + メンタルヘルス：AIがあなたの最初の聞き手になるとき
+    description: >-
+      メンタルヘルスのカウンセリングリソースは深刻に不足しており、助けが必要なときに話せる相手が見つからない人が多くいます。AIはメンタルヘルスの第一の防衛線となり得るのでしょうか？
+  ko-KR:
+    title: 'AI + 정신 건강: AI가 당신의 첫 번째 경청자가 될 때'
+    description: >-
+      심리 상담 자원이 심각하게 부족해, 가장 도움이 필요할 때 이야기할 사람을 찾지 못하는 사람이 많습니다. AI가 정신 건강의 첫 번째
+      방어선이 될 수 있을까요?
+  en-GB:
+    title: 'AI + Mental Health: When AI Becomes Your First Listener'
+    description: >-
+      Mental health counseling resources are severely insufficient, and many
+      people can't find someone to talk to when they need help the most. Can AI
+      serve as the first line of defense for mental health?
 ---
 
 ## 说不出口的求助

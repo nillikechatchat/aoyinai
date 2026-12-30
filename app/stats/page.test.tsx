@@ -15,8 +15,8 @@ describe('赛事统计页', () => {
   it('渲染活跃统计、来源链接、折叠归档区和响应式时间轴', () => {
     const html = renderToStaticMarkup(createElement(StatsPage))
 
-    expect(html).toContain('当前可报名赛事')
-    expect(html).toContain('历史赛事（')
+    expect(html).toContain('Open for registration')
+    expect(html).toContain('Archived competitions (')
     expect(html).toContain('https://www.drivendata.org/competitions/306/competition-doe-gems/')
     expect(html).toContain('lg:hidden')
     expect(html).toContain('sticky top-24')
@@ -36,7 +36,7 @@ describe('赛事统计页', () => {
     }))
     const html = renderToStaticMarkup(createElement(CompetitionTable, { competitions: [competition] }))
 
-    expect(html).toContain('查看 1 条更新记录')
+    expect(html).toContain('View 1 updates')
     expect(html).toContain('更新报名截止日期')
     expect(html).toContain('https://example.com/update')
   })

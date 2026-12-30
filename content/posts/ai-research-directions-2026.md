@@ -1,15 +1,43 @@
 ---
-title: "AI 研究生方向选择指南：2026 年哪些方向最有前景"
-date: 2026-07-02T12:00:00+08:00
+title: AI 研究生方向选择指南：2026 年哪些方向最有前景
+date: 2026-07-02T04:00:00.000Z
 draft: false
-description: "从就业、科研、薪资三个维度分析 AI 各研究方向，帮助研究生做出明智的方向选择。"
-categories: ["majors"]
-tags: ["高校专业", "研究生", "方向选择", "就业"]
-image: "covers/ai-research-directions.svg"
+description: 从就业、科研、薪资三个维度分析 AI 各研究方向，帮助研究生做出明智的方向选择。
+categories:
+  - majors
+tags:
+  - 高校专业
+  - 研究生
+  - 方向选择
+  - 就业
+image: covers/ai-research-directions.svg
 cover:
-  image: "covers/ai-research-directions.svg"
-  alt: "AI 研究方向"
+  image: covers/ai-research-directions.svg
+  alt: AI 研究方向
   hidden: false
+translations:
+  en-US:
+    title: >-
+      AI Graduate Specialization Selection Guide: Which Specializations Have the
+      Best Prospects in 2026
+    description: >-
+      Analyzes various AI research specializations across three dimensions:
+      employment, academic research, and salary, to help graduate students make
+      informed specialization choices.
+  ja-JP:
+    title: AI 大学院生向け専攻選択ガイド：2026年に最も将来性のある専攻は？
+    description: 就職、研究、給与の3つの観点からAIの各研究専攻を分析し、大学院生が賢明な専攻選択ができるよう支援します。
+  ko-KR:
+    title: 'AI 대학원 전공 선택 가이드: 2026년 가장 전망이 좋은 전공은?'
+    description: '취업, 연구, 급여 3가지 측면에서 AI 각 연구 전공을 분석해 대학원생이 현명한 전공 선택을 할 수 있도록 돕습니다.'
+  en-GB:
+    title: >-
+      AI Graduate Specialization Selection Guide: Which Specializations Have the
+      Best Prospects in 2026
+    description: >-
+      Analyzes various AI research specializations across three dimensions:
+      employment, academic research, and salary, to help graduate students make
+      informed specialization choices.
 ---
 
 ## 一句话结论

@@ -1,11 +1,43 @@
 ---
-title: "8 月下旬 AI 赛事冲刺清单：抓住暑期最后的高价值比赛"
-date: 2026-08-17T11:00:00+08:00
+title: 8 月下旬 AI 赛事冲刺清单：抓住暑期最后的高价值比赛
+date: 2026-08-17T03:00:00.000Z
 draft: false
-description: "梳理 8 月 17 日核验后仍可报名的 AI 赛事，按截止日期排出优先级，帮你把剩下的两周变成冲刺窗口。"
-categories: ["events"]
-tags: ["赛事", "冲刺", "报名", "2026", "Kaggle", "DataFountain"]
-image: "covers/ai-competition.svg"
+description: 梳理 8 月 17 日核验后仍可报名的 AI 赛事，按截止日期排出优先级，帮你把剩下的两周变成冲刺窗口。
+categories:
+  - events
+tags:
+  - 赛事
+  - 冲刺
+  - 报名
+  - '2026'
+  - Kaggle
+  - DataFountain
+image: covers/ai-competition.svg
+translations:
+  en-US:
+    title: >-
+      Late August AI Competition Sprint Checklist: Grab the Last High-Value
+      Competitions of the Summer Break
+    description: >-
+      Curate AI competitions still open for registration after the August 17
+      verification, prioritize them by deadline, and help you turn the remaining
+      two weeks into a sprint window.
+  ja-JP:
+    title: 8月下旬 AIコンテスト ラストスパートリスト：夏休み最後の高賞金コンテストを逃さない
+    description: 8月17日の審査後にまだ申し込み可能なAIコンテストを整理し、締切日順に優先順位をつけて、残り2週間を追い込み期間に変えるお手伝いをします。
+  ko-KR:
+    title: '8월 하순 AI 대회 마감 임박 체크리스트: 여름 방학 마지막 고가치 대회를 잡아라'
+    description: >-
+      8월 17일 검증 후에도 신청 가능한 AI 대회를 정리해 마감일 순으로 우선순위를 매겨드리고, 남은 2주를 마감 임박 스퍼트 기간으로
+      만들어드립니다.
+  en-GB:
+    title: >-
+      Late August AI Competition Sprint Checklist: Grab the Last High-Value
+      Competitions of the Summer Break
+    description: >-
+      Curate AI competitions still open for registration after the August 17
+      verification, prioritize them by deadline, and help you turn the remaining
+      two weeks into a sprint window.
 ---
 
 ## 暑期赛事的最后窗口

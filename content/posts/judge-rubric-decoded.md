@@ -1,15 +1,47 @@
 ---
-title: "评委打分表拆解：30 场黑客松里反复出现的五条"
-date: 2026-10-09T10:00:00+08:00
+title: 评委打分表拆解：30 场黑客松里反复出现的五条
+date: 2026-10-09T02:00:00.000Z
 draft: false
-description: "奖金和主题每年不同，打分表很像。本文从若干场 AI 黑客松的公开 rubric 与评审笔记里，抽出五条几乎总会被加权的标准，以及对应的做题方式。"
-categories: ["hackathons"]
-tags: ["评审", "黑客松", "打分"]
-image: "covers/hackathon.svg"
+description: 奖金和主题每年不同，打分表很像。本文从若干场 AI 黑客松的公开 rubric 与评审笔记里，抽出五条几乎总会被加权的标准，以及对应的做题方式。
+categories:
+  - hackathons
+tags:
+  - 评审
+  - 黑客松
+  - 打分
+image: covers/hackathon.svg
 cover:
-  image: "covers/hackathon.svg"
-  alt: "黑客松夜战，限期成事"
+  image: covers/hackathon.svg
+  alt: 黑客松夜战，限期成事
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Breakdown of Judge Scoring Sheets: 5 Criteria That Repeatedly Appear
+      Across 30 Hackathons
+    description: >-
+      Prizes and themes change every year, but scoring sheets are nearly
+      identical. This article extracts 5 criteria that are almost always
+      weighted, along with corresponding approaches to tackling hackathon
+      projects, from public rubrics and judges' notes of multiple AI hackathons.
+  ja-JP:
+    title: 審査員採点表の内訳：30回のハッカソンで繰り返し現れる5つの評価基準
+    description: >-
+      賞金とテーマは年ごとに異なりますが、採点表は非常に似通っています。本記事では、複数のAIハッカソンの公開rubricと審査員のメモから、ほぼ必ず重視される5つの評価基準と、それに対応するプロジェクトの進め方を抽出しました。
+  ko-KR:
+    title: '심사위원 채점표 분석: 30회 해커톤에서 반복해서 등장하는 5가지 기준'
+    description: >-
+      상금과 주제는 해마다 바뀌지만 채점표는 매우 유사합니다. 본 글에서는 여러 AI 해커톤의 공개 rubric과 심사위원 노트에서 거의
+      항상 가중치가 부여되는 5가지 기준과 이에 대응하는 프로젝트 준비 방식을 추출했습니다.
+  en-GB:
+    title: >-
+      Breakdown of Judge Scoring Sheets: 5 Criteria That Repeatedly Appear
+      Across 30 Hackathons
+    description: >-
+      Prizes and themes change every year, but scoring sheets are nearly
+      identical. This article extracts 5 criteria that are almost always
+      weighted, along with corresponding approaches to tackling hackathon
+      projects, from public rubrics and judges' notes of multiple AI hackathons.
 ---
 
 ## 一、评委时间极短

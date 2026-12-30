@@ -1,15 +1,47 @@
 ---
-title: "选实验室比选学校难：三个信号，避开四个坑"
-date: 2026-10-10T10:00:00+08:00
+title: 选实验室比选学校难：三个信号，避开四个坑
+date: 2026-10-10T02:00:00.000Z
 draft: false
-description: "同一所学校里，实验室之间的差距可以大过学校之间的差距。本文给准备读研或转组的同学三条可核验的信号，以及四个常见的自我说服。"
-categories: ["majors"]
-tags: ["实验室", "读研", "择校"]
-image: "covers/ai-major.svg"
+description: 同一所学校里，实验室之间的差距可以大过学校之间的差距。本文给准备读研或转组的同学三条可核验的信号，以及四个常见的自我说服。
+categories:
+  - majors
+tags:
+  - 实验室
+  - 读研
+  - 择校
+image: covers/ai-major.svg
 cover:
-  image: "covers/ai-major.svg"
-  alt: "升学择业，知止而后定"
+  image: covers/ai-major.svg
+  alt: 升学择业，知止而后定
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Choosing a Lab Is Harder Than Choosing a School: 3 Signals to Spot, 4
+      Pitfalls to Avoid
+    description: >-
+      The gap between labs within the same university can be larger than the gap
+      between different universities. This article provides 3 verifiable signals
+      for students preparing for graduate school or switching research groups,
+      along with 4 common self-persuasion traps to avoid.
+  ja-JP:
+    title: 研究室選びは学校選びより難しい：見極めるべき3つのサイン、避けるべき4つの落とし穴
+    description: >-
+      同じ大学内でも、研究室間の差は大学間の差より大きくなることがあります。大学院進学を考えている方や、研究室を移動しようとしている方に向けて、検証可能な3つのサインと、よくある自己正当化の4つを紹介します。
+  ko-KR:
+    title: '연구실 선택이 학교 선택보다 더 어렵다: 확인할 수 있는 3가지 신호, 피해야 할 4가지 함정'
+    description: >-
+      같은 학교 내 연구실 간의 격차는 학교 간 격차보다 클 수 있습니다. 대학원 진학을 준비하거나 연구실을 옮기려는 학생들을 위해 검증
+      가능한 3가지 신호와 흔한 자기 합리화 4가지를 소개합니다.
+  en-GB:
+    title: >-
+      Choosing a Lab Is Harder Than Choosing a School: 3 Signals to Spot, 4
+      Pitfalls to Avoid
+    description: >-
+      The gap between labs within the same university can be larger than the gap
+      between different universities. This article provides 3 verifiable signals
+      for students preparing for graduate school or switching research groups,
+      along with 4 common self-persuasion traps to avoid.
 ---
 
 ## 一、学校是门牌，实验室是灶

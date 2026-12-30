@@ -1,11 +1,46 @@
 ---
-title: "AI + 无障碍 + 医疗 + 教育：2026 年 8 月社会应用进展"
-date: 2026-08-12T06:00:00+08:00
+title: AI + 无障碍 + 医疗 + 教育：2026 年 8 月社会应用进展
+date: 2026-08-11T22:00:00.000Z
 draft: false
-description: "从国务院'人工智能+'行动意见到各地助残设备落地，AI 在无障碍、医疗、教育等社会领域的应用正在从试点走向常态。"
-categories: ["inspiration"]
-tags: ["AI灵感", "无障碍", "医疗", "教育", "社会", "科技向善"]
-image: "covers/ai-competition.svg"
+description: 从国务院'人工智能+'行动意见到各地助残设备落地，AI 在无障碍、医疗、教育等社会领域的应用正在从试点走向常态。
+categories:
+  - inspiration
+tags:
+  - AI灵感
+  - 无障碍
+  - 医疗
+  - 教育
+  - 社会
+  - 科技向善
+image: covers/ai-competition.svg
+translations:
+  en-US:
+    title: >-
+      AI + Accessibility + Healthcare + Education: Social Application Progress
+      in August 2026
+    description: >-
+      From the State Council's 'AI+' action guidelines to the deployment of
+      assistive devices across regions, AI applications in social sectors such
+      as accessibility, healthcare, and education are transitioning from pilot
+      programs to regular operation.
+  ja-JP:
+    title: AI + バリアフリー + 医療 + 教育：2026年8月 社会応用の進捗
+    description: >-
+      国務院の「AI+」行動意見から各地の障害者支援機器の導入まで、バリアフリー・医療・教育などの社会分野におけるAI応用は、パイロットから通常運用へ移行しつつある。
+  ko-KR:
+    title: 'AI + 접근성 + 의료 + 교육: 2026년 8월 사회 적용 진전'
+    description: >-
+      국무원의 'AI+' 행동 지침에서부터 각 지역의 장애인 보조 기기 도입에 이르기까지, 접근성·의료·교육 등 사회 분야의 AI 적용이
+      시범 사업에서 정상 운영으로 전환되고 있다.
+  en-GB:
+    title: >-
+      AI + Accessibility + Healthcare + Education: Social Application Progress
+      in August 2026
+    description: >-
+      From the State Council's 'AI+' action guidelines to the deployment of
+      assistive devices across regions, AI applications in social sectors such
+      as accessibility, healthcare, and education are transitioning from pilot
+      programs to regular operation.
 ---
 
 ## 政策顶层设计落地

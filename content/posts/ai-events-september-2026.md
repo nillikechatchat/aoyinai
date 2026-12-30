@@ -1,11 +1,46 @@
 ---
-title: "9 月 AI 赛事前瞻：8 月收官潮之后的 15 场可报名赛事"
-date: 2026-08-27T11:00:00+08:00
+title: 9 月 AI 赛事前瞻：8 月收官潮之后的 15 场可报名赛事
+date: 2026-08-27T03:00:00.000Z
 draft: false
-description: "赛事统计核验至 8 月 27 日：B 站公开赛与 GOAI 初赛收官，8 月 31 日五场赛事同日截止，9 月从 A 超交通到书生国智的完整接力节点清单。"
-categories: ["events"]
-tags: ["赛事", "九月", "截止提醒", "报名", "CCF BDCI", "DataFountain"]
-image: "covers/ai-competition.svg"
+description: 赛事统计核验至 8 月 27 日：B 站公开赛与 GOAI 初赛收官，8 月 31 日五场赛事同日截止，9 月从 A 超交通到书生国智的完整接力节点清单。
+categories:
+  - events
+tags:
+  - 赛事
+  - 九月
+  - 截止提醒
+  - 报名
+  - CCF BDCI
+  - DataFountain
+image: covers/ai-competition.svg
+translations:
+  en-US:
+    title: >-
+      September AI Competition Preview: 15 Open-for-Registration Events After
+      the August Season-Finale Rush
+    description: >-
+      Event statistics verified as of August 27: Bilibili Open and GOAI
+      Preliminary Round have concluded, five events will all close on August 31,
+      and the full relay node list from A Chao Traffic to Shusheng Guozhi for
+      September.
+  ja-JP:
+    title: 9月AIコンテスト展望：8月の締めくくりラッシュ後のエントリー可能な15のコンテスト
+    description: >-
+      大会統計の検証は8月27日時点まで：B站オープン大会とGOAI予選が終了し、8月31日に5つの大会が同日締め切り、9月はA超交通から書生国智までの完全なリレーノード一覧です。
+  ko-KR:
+    title: '9월 AI 대회 전망: 8월 마감 물결 이후 신청 가능한 15개 대회'
+    description: >-
+      대회 통계 검증은 8월 27일까지 완료되었습니다: B站 공개대회와 GOAI 예선이 마무리되었으며, 8월 31일 5개 대회가 동시에
+      마감되고, 9월 A超交通부터 书生国智까지의 전체 릴레이 노드 목록입니다.
+  en-GB:
+    title: >-
+      September AI Competition Preview: 15 Open-for-Registration Events After
+      the August Season-Finale Rush
+    description: >-
+      Event statistics verified as of August 27: Bilibili Open and GOAI
+      Preliminary Round have concluded, five events will all close on August 31,
+      and the full relay node list from A Chao Traffic to Shusheng Guozhi for
+      September.
 ---
 
 ## 暑期收官，9 月接力

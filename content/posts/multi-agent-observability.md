@@ -1,11 +1,47 @@
 ---
-title: "多智能体系统可观测性：从日志到追踪的生产运维实战"
-date: 2026-08-17T09:00:00+08:00
+title: 多智能体系统可观测性：从日志到追踪的生产运维实战
+date: 2026-08-17T01:00:00.000Z
 draft: false
-description: "Agent 系统的失败模式与传统服务完全不同。用链路追踪、状态快照、评估反馈三层可观测设计，让多智能体系统从黑盒变成可排查。"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "可观测性", "追踪", "运维", "LangSmith", "生产环境"]
-image: "covers/t-agent.svg"
+description: Agent 系统的失败模式与传统服务完全不同。用链路追踪、状态快照、评估反馈三层可观测设计，让多智能体系统从黑盒变成可排查。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - 可观测性
+  - 追踪
+  - 运维
+  - LangSmith
+  - 生产环境
+image: covers/t-agent.svg
+translations:
+  en-US:
+    title: >-
+      Multi-Agent System Observability: Production Operations & Maintenance
+      Practice from Logs to Traces
+    description: >-
+      Failure modes of Agent systems are completely different from those of
+      traditional services. A three-layer observability design combining
+      distributed tracing, state snapshots, and evaluation feedback turns
+      multi-agent systems from black boxes into easily troubleshootable ones.
+  ja-JP:
+    title: 多智能体システムの可観測性：ログからトレースへの本番運用実践
+    description: >-
+      エージェントシステムの障害モードは従来のサービスと全く異なります。分散トレーシング、状態スナップショット、評価フィードバックの3層の可観測設計により、多智能体システムをブラックボックスから調査可能な状態に変換できます。
+  ko-KR:
+    title: '다중 에이전트 시스템 관측 가능성: 로그에서 트레이스로의 프로덕션 운영 실전'
+    description: >-
+      에이전트 시스템의 장애 모드는 기존 서비스와 전혀 다릅니다. 분산 트레이싱, 상태 스냅샷, 평가 피드백의 3층 관측 가능성 설계를
+      통해 다중 에이전트 시스템을 블랙박스에서 조사 가능한 상태로 만들 수 있습니다.
+  en-GB:
+    title: >-
+      Multi-Agent System Observability: Production Operations & Maintenance
+      Practice from Logs to Traces
+    description: >-
+      Failure modes of Agent systems are completely different from those of
+      traditional services. A three-layer observability design combining
+      distributed tracing, state snapshots, and evaluation feedback turns
+      multi-agent systems from black boxes into easily troubleshootable ones.
 ---
 
 ## Agent 系统的失败模式不一样

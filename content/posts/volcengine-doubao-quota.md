@@ -1,15 +1,47 @@
 ---
-title: "火山引擎豆包：免费额度怎么用，限速陷阱怎么躲"
-date: 2026-10-10T10:00:00+08:00
+title: 火山引擎豆包：免费额度怎么用，限速陷阱怎么躲
+date: 2026-10-10T02:00:00.000Z
 draft: false
-description: "豆包系列在个人项目里很香，账单意外也常见。本文梳理额度类型、限速表现和三条稳妥用法，避免演示当天突然 429。"
-categories: ["cloud-deals"]
-tags: ["火山引擎", "豆包", "额度"]
-image: "covers/cloud-deals.svg"
+description: 豆包系列在个人项目里很香，账单意外也常见。本文梳理额度类型、限速表现和三条稳妥用法，避免演示当天突然 429。
+categories:
+  - cloud-deals
+tags:
+  - 火山引擎
+  - 豆包
+  - 额度
+image: covers/cloud-deals.svg
 cover:
-  image: "covers/cloud-deals.svg"
-  alt: "算力折扣，善用云端"
+  image: covers/cloud-deals.svg
+  alt: 算力折扣，善用云端
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Volcano Engine Doubao: How to Use Free Quotas, How to Avoid Rate Limiting
+      Traps
+    description: >-
+      The Doubao series works great for personal projects, but unexpected
+      charges are common. This article breaks down quota types, rate limiting
+      behaviors, and three reliable usage tips to avoid a 429 error right before
+      your demo.
+  ja-JP:
+    title: ボルケーノエンジンドウバオ：無料枠の使い方、レートリミットの罠の回避方法
+    description: >-
+      ドウバオシリーズは個人プロジェクトで非常に便利ですが、予期しない請求が発生することも多いです。本記事では枠の種類、レートリミットの症状、デモの直前に429エラーが発生しないための3つの確実な利用方法を解説します。
+  ko-KR:
+    title: '화산엔진 두바오: 무료 할당량 사용 방법, 속도 제한 함정 피하는 방법'
+    description: >-
+      두바오 시리즈는 개인 프로젝트에 매우 유용하지만 예기치 않은 요금이 발생하는 경우도 많습니다. 본 글에서는 할당량 유형, 속도 제한
+      증상, 데모 직전 429 오류를 피할 수 있는 3가지 안정적인 사용 방법을 정리했습니다.
+  en-GB:
+    title: >-
+      Volcano Engine Doubao: How to Use Free Quotas, How to Avoid Rate Limiting
+      Traps
+    description: >-
+      The Doubao series works great for personal projects, but unexpected
+      charges are common. This article breaks down quota types, rate limiting
+      behaviors, and three reliable usage tips to avoid a 429 error right before
+      your demo.
 ---
 
 ## 一、免费不是无限

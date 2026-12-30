@@ -1,11 +1,45 @@
 ---
-title: "MCP 协议深度解析：Agent 工具调用的标准化之路"
-date: 2026-07-11T19:30:00+08:00
+title: MCP 协议深度解析：Agent 工具调用的标准化之路
+date: 2026-07-11T11:30:00.000Z
 draft: false
-description: "深度解析 Model Context Protocol (MCP) 的技术架构、设计理念和工程实践，以及它如何成为 Agent 工具调用的事实标准。"
-categories: ["t-agent"]
-tags: ["T-agent", "MCP", "协议", "工具调用", "Agent", "标准化"]
-image: "covers/t-agent-architecture.svg"
+description: 深度解析 Model Context Protocol (MCP) 的技术架构、设计理念和工程实践，以及它如何成为 Agent 工具调用的事实标准。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - MCP
+  - 协议
+  - 工具调用
+  - Agent
+  - 标准化
+image: covers/t-agent-architecture.svg
+translations:
+  en-US:
+    title: >-
+      Deep Dive into the MCP Protocol: The Path to Standardizing Agent Tool
+      Calls
+    description: >-
+      A deep analysis of the technical architecture, design philosophy, and
+      engineering practices of Model Context Protocol (MCP), and how it is
+      becoming the de facto standard for Agent tool calls.
+  ja-JP:
+    title: MCPプロトコル徹底解説：エージェントツール呼び出しの標準化への道
+    description: >-
+      Model Context Protocol
+      (MCP)の技術アーキテクチャ、設計思想、エンジニアリングの実践を徹底解説し、エージェントツール呼び出しの事実上の標準となる過程を説明します。
+  ko-KR:
+    title: 'MCP 프로토콜 심층 분석: 에이전트 도구 호출 표준화의 길'
+    description: >-
+      Model Context Protocol (MCP)의 기술 아키텍처, 설계 철학, 엔지니어링 실무를 심층 분석하고, 에이전트 도구
+      호출의 사실상 표준이 되는 과정을 설명합니다.
+  en-GB:
+    title: >-
+      Deep Dive into the MCP Protocol: The Path to Standardizing Agent Tool
+      Calls
+    description: >-
+      A deep analysis of the technical architecture, design philosophy, and
+      engineering practices of Model Context Protocol (MCP), and how it is
+      becoming the de facto standard for Agent tool calls.
 ---
 
 ## 引言

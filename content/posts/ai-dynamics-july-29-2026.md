@@ -1,11 +1,48 @@
 ---
-title: "7 月最后一周 AI 动态：科学计算 Agent、Claude Opus 5 与 ChatGPT Health"
-date: 2026-07-29T10:00:00+08:00
+title: 7 月最后一周 AI 动态：科学计算 Agent、Claude Opus 5 与 ChatGPT Health
+date: 2026-07-29T02:00:00.000Z
 draft: false
-description: "整理 2026 年 7 月 23 日至 28 日公开发布的 AI 动态：科学计算中的编码 Agent、Claude Opus 5、GPT Transcribe 与 ChatGPT Health。"
-categories: ["market"]
-tags: ["市场", "行业动态", "OpenAI", "Anthropic", "Claude", "ChatGPT", "Agent"]
-image: "covers/agent-market-2026.svg"
+description: >-
+  整理 2026 年 7 月 23 日至 28 日公开发布的 AI 动态：科学计算中的编码 Agent、Claude Opus 5、GPT
+  Transcribe 与 ChatGPT Health。
+categories:
+  - market
+tags:
+  - 市场
+  - 行业动态
+  - OpenAI
+  - Anthropic
+  - Claude
+  - ChatGPT
+  - Agent
+image: covers/agent-market-2026.svg
+translations:
+  ja-JP:
+    title: 7月最終週 AI動向：科学計算エージェント、Claude Opus 5とChatGPT Health
+    description: >-
+      2026年7月23日から28日までに公開されたAI動向を整理：科学計算向けコーディングエージェント、Claude Opus 5、GPT
+      Transcribe、ChatGPT Health
+  ko-KR:
+    title: '7월 마지막 주 AI 동향: 과학 계산 Agent, Claude Opus 5 및 ChatGPT Health'
+    description: >-
+      정리: 2026년 7월 23일부터 28일까지 공개된 AI 동향: 과학 계산에서의 코딩 에이전트, Claude Opus 5, GPT
+      Transcribe 및 ChatGPT Health.
+  en-US:
+    title: >-
+      Last Week of July AI Updates: Scientific Computing Agent, Claude Opus 5,
+      and ChatGPT Health
+    description: >-
+      Compile publicly released AI updates from July 23 to 28, 2026: coding
+      agents for scientific computing, Claude Opus 5, GPT Transcribe, and
+      ChatGPT Health.
+  en-GB:
+    title: >-
+      Last Week of July AI Updates: Scientific Computing Agent, Claude Opus 5,
+      and ChatGPT Health
+    description: >-
+      Compile publicly released AI updates from July 23 to 28, 2026: coding
+      agents for scientific computing, Claude Opus 5, GPT Transcribe, and
+      ChatGPT Health.
 ---
 
 ## 本周重点

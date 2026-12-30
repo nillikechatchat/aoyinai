@@ -1,11 +1,58 @@
 ---
-title: "2026 年 7 月模型动态：Kimi K3 登顶编程榜、八天四款前沿模型、开源首超闭源"
-date: 2026-07-11T23:30:00+08:00
+title: 2026 年 7 月模型动态：Kimi K3 登顶编程榜、八天四款前沿模型、开源首超闭源
+date: 2026-07-11T15:30:00.000Z
 draft: false
-description: "2026 年 7 月模型竞争白热化：Kimi K3 2.8T 开源模型登顶 Frontend Code Arena、八天四款前沿模型发布、开源首次在编程基准上超越闭源、月之暗面筹备港股上市。"
-categories: ["market"]
-tags: ["市场", "行业动态", "Kimi", "月之暗面", "OpenAI", "Anthropic", "开源", "模型"]
-image: "covers/agent-market-2026.svg"
+description: >-
+  2026 年 7 月模型竞争白热化：Kimi K3 2.8T 开源模型登顶 Frontend Code
+  Arena、八天四款前沿模型发布、开源首次在编程基准上超越闭源、月之暗面筹备港股上市。
+categories:
+  - market
+tags:
+  - 市场
+  - 行业动态
+  - Kimi
+  - 月之暗面
+  - OpenAI
+  - Anthropic
+  - 开源
+  - 模型
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      July 2026 Model Updates: Kimi K3 Tops Programming Rankings, 4 Cutting-Edge
+      Models Released in 8 Days, Open Source Surpasses Closed Source for the
+      First Time
+    description: >-
+      July 2026 model competition intensifies: Kimi K3 2.8T open-source model
+      tops Frontend Code Arena, 4 cutting-edge models released in 8 days, open
+      source surpasses closed source on programming benchmarks for the first
+      time, Moonshot AI prepares for Hong Kong Stock Exchange listing
+  ja-JP:
+    title: >-
+      2026年7月モデル動向：Kimi
+      K3がプログラミングランキング1位、8日間で4つの最先端モデルリリース、オープンソースが初めてクローズドソースを上回る
+    description: >-
+      2026年7月のモデル競争が激化：Kimi K3 2.8TオープンソースモデルがFrontend Code
+      Arenaで1位を獲得、8日間で4つの最先端モデルがリリース、オープンソースがプログラミングベンチマークで初めてクローズドソースを上回る、月の暗面が香港証券取引所への上場を準備中
+  ko-KR:
+    title: >-
+      2026년 7월 모델 동향: Kimi K3가 프로그래밍 랭킹 1위, 8일 만에 4개의 최첨단 모델 출시, 오픈소스가 처음으로
+      클로즈드소스를 추월
+    description: >-
+      2026년 7월 모델 경쟁이 가열화되고 있습니다: Kimi K3 2.8T 오픈소스 모델이 Frontend Code Arena에서
+      1위를 차지, 8일 만에 4개의 최첨단 모델이 출시, 오픈소스가 프로그래밍 벤치마크에서 처음으로 클로즈드소스를 추월, 문샷 AI가
+      홍콩 증시 상장을 준비 중입니다
+  en-GB:
+    title: >-
+      July 2026 Model Updates: Kimi K3 Tops Programming Rankings, 4 Cutting-Edge
+      Models Released in 8 Days, Open Source Surpasses Closed Source for the
+      First Time
+    description: >-
+      July 2026 model competition intensifies: Kimi K3 2.8T open-source model
+      tops Frontend Code Arena, 4 cutting-edge models released in 8 days, open
+      source surpasses closed source on programming benchmarks for the first
+      time, Moonshot AI prepares for Hong Kong Stock Exchange listing
 ---
 
 ## 7 月：模型竞争最激烈的一个月

@@ -1,15 +1,53 @@
 ---
-title: "竞赛不是简历装饰：选题、基线、提交与含金量对照全年手册"
-date: 2026-10-28T13:00:00+08:00
+title: 竞赛不是简历装饰：选题、基线、提交与含金量对照全年手册
+date: 2026-10-28T05:00:00.000Z
 draft: false
-description: "面向学生与在职参赛者的全年竞赛作战手册：如何判断含金量、读懂规则、做基线、管理提交、写复盘。具体赛事截止日期、奖金、名次一律提示以官网为准，本文给方法不给过期名单。"
-categories: ["events"]
-tags: ["竞赛", "Kaggle", "顶会", "方法论", "复盘"]
-image: "covers/ai-competition.svg"
+description: >-
+  面向学生与在职参赛者的全年竞赛作战手册：如何判断含金量、读懂规则、做基线、管理提交、写复盘。具体赛事截止日期、奖金、名次一律提示以官网为准，本文给方法不给过期名单。
+categories:
+  - events
+tags:
+  - 竞赛
+  - Kaggle
+  - 顶会
+  - 方法论
+  - 复盘
+image: covers/ai-competition.svg
 cover:
-  image: "covers/ai-competition.svg"
-  alt: "先胜而后求战"
+  image: covers/ai-competition.svg
+  alt: 先胜而后求战
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Competitions Are Not Resume Decor: A Year-Round Handbook Comparing Topic
+      Selection, Baselines, Submissions and Competition Value
+    description: >-
+      A year-round competition playbook for students and working professionals:
+      learn how to assess competition value, understand rules, set baselines,
+      manage submissions, and write post-competition reviews. Note that specific
+      event deadlines, prize money, and rankings are subject to official
+      websites; this guide provides methods, not outdated lists.
+  ja-JP:
+    title: コンテストは履歴書の装飾ではない：テーマ選び、ベースライン設定、提出管理、価値比較をまとめた年間ハンドブック
+    description: >-
+      学生と現役の参加者向けの年間コンテスト攻略ハンドブック：価値の判断、ルールの理解、ベースラインの設定、提出の管理、振り返りレポートの書き方を解説。各イベントの締め切り、賞金、順位は公式サイトを優先とし、本書は方法論を提供し、古いリストは掲載しません。
+  ko-KR:
+    title: '대회는 이력서 꾸미기가 아니다: 주제 선정, 베이스라인 설정, 제출 관리, 가치 비교를 담은 연간 핸드북'
+    description: >-
+      학생과 재직 참가자를 위한 연간 대회 공략 핸드북: 가치 판단, 규칙 이해, 베이스라인 설정, 제출 관리, 회고록 작성 방법을
+      안내합니다. 각 대회의 마감일, 상금, 순위는 공식 홈페이지를 우선으로 하며, 본 핸드북은 방법론을 제공할 뿐 오래된 목록은 수록하지
+      않습니다.
+  en-GB:
+    title: >-
+      Competitions Are Not Resume Decor: A Year-Round Handbook Comparing Topic
+      Selection, Baselines, Submissions and Competition Value
+    description: >-
+      A year-round competition playbook for students and working professionals:
+      learn how to assess competition value, understand rules, set baselines,
+      manage submissions, and write post-competition reviews. Note that specific
+      event deadlines, prize money, and rankings are subject to official
+      websites; this guide provides methods, not outdated lists.
 ---
 
 竞赛把人分成两类。一类把报名当收藏夹，赛季结束只剩截图；一类把赛题当实验室，走完选题、基线、验证、提交、复盘，把方法写进自己的系统。差别很少来自天赋，更多来自顺序：先问这场比赛为你服务什么，再决定投入多少周。

@@ -1,11 +1,45 @@
 ---
-title: "黑客松作品设计方法论：从问题定义到可演示原型"
-date: 2026-07-11T18:30:00+08:00
+title: 黑客松作品设计方法论：从问题定义到可演示原型
+date: 2026-07-11T10:30:00.000Z
 draft: false
-description: "基于多个黑客松获奖项目的复盘，总结作品设计的系统方法论：问题定义、方案设计、技术选型、演示准备，附避坑清单。"
-categories: ["hackathons"]
-tags: ["黑客松", "产品设计", "原型", "演示", "AI"]
-image: "covers/hackathon-winning-tips.svg"
+description: 基于多个黑客松获奖项目的复盘，总结作品设计的系统方法论：问题定义、方案设计、技术选型、演示准备，附避坑清单。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 产品设计
+  - 原型
+  - 演示
+  - AI
+image: covers/hackathon-winning-tips.svg
+translations:
+  en-US:
+    title: >-
+      Hackathon Project Design Methodology: From Problem Definition to
+      Demo-Ready Prototype
+    description: >-
+      Based on reviews of multiple award-winning hackathon projects, this
+      summarizes a systematic project design methodology covering problem
+      definition, solution design, technology selection, and demo preparation,
+      plus a common pitfalls checklist.
+  ja-JP:
+    title: ハッカソン作品設計手法：問題定義からデモ可能なプロトタイプまで
+    description: >-
+      複数のハッカソン受賞プロジェクトの振り返りに基づき、作品設計の体系的手法をまとめました：問題定義、方案設計、技術選定、デモ準備、落とし穴回避チェックリスト付き。
+  ko-KR:
+    title: '해커톤 작품 설계 방법론: 문제 정의부터 시연 가능한 프로토타입까지'
+    description: >-
+      다수의 해커톤 수상 프로젝트 회고를 바탕으로, 작품 설계의 체계적 방법론을 정리했습니다: 문제 정의, 방안 설계, 기술 선정, 시연
+      준비, 함정 회피 체크리스트 포함.
+  en-GB:
+    title: >-
+      Hackathon Project Design Methodology: From Problem Definition to
+      Demo-Ready Prototype
+    description: >-
+      Based on reviews of multiple award-winning hackathon projects, this
+      summarizes a systematic project design methodology covering problem
+      definition, solution design, technology selection, and demo preparation,
+      plus a common pitfalls checklist.
 ---
 
 ## 引言

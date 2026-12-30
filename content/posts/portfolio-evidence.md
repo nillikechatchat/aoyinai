@@ -1,11 +1,28 @@
 ---
-title: "把课程作业写成作品集"
-date: "2026-12-17T08:40:00+08:00"
-categories: ["majors"]
-tags: ["作品集", "求职", "课程设计"]
-description: "让面试官看见你做过的判断。"
-image: "/images/sky-cover-3.webp"
+title: 把课程作业写成作品集
+date: '2026-12-17T08:40:00+08:00'
+categories:
+  - majors
+tags:
+  - 作品集
+  - 求职
+  - 课程设计
+description: 让面试官看见你做过的判断。
+image: /images/sky-cover-3.webp
 draft: false
+translations:
+  en-US:
+    title: Turn Course Assignments into Portfolio Pieces
+    description: Let interviewers see the judgment calls you’ve made.
+  ja-JP:
+    title: 授業の課題をポートフォリオ作品に仕上げる
+    description: 面接官に、あなたがこれまで下してきた判断を見せましょう
+  ko-KR:
+    title: 과제를 포트폴리오 작품으로 만들기
+    description: 면접관이 당신이 내렸던 판단을 볼 수 있게 하세요
+  en-GB:
+    title: Turn Course Assignments into Portfolio Pieces
+    description: Let interviewers see the judgment calls you’ve made.
 ---
 
 你把小组作业的答辩幻灯片压到一页，留下了架构图、搜索框和一排技术名词。轮到介绍个人贡献，指着那个搜索框，你发现页面是同学画的，数据是大家录的，自己花了好几晚调整的搜索顺序，截图上一点也看不出来。

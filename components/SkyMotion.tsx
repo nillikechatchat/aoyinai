@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Pause, Play } from 'lucide-react'
 import styles from './SkyMotion.module.css'
+import { useI18n } from '@/lib/i18n/provider'
 
 /** 只在指针、滚动位置改变时申请下一帧，停稳后不让整幅插画持续重绘。 */
 function trackScene(hero: HTMLElement, paused: boolean) {
@@ -90,9 +91,10 @@ function trackScene(hero: HTMLElement, paused: boolean) {
 
 /** 环境光和水流与底图共用一个坐标系，交互按钮单独处在可点击的前景。 */
 export function SkyMotion() {
+  const { t } = useI18n()
   const layer = useRef<HTMLDivElement>(null)
   const [paused, setPaused] = useState(false)
-  const label = paused ? '继续场景动效' : '暂停场景动效'
+  const label = paused ? t('motionResume') : t('motionPause')
   const Icon = paused ? Play : Pause
 
   useEffect(() => {

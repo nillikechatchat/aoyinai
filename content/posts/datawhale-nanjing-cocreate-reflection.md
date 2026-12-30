@@ -1,16 +1,54 @@
 ---
-title: "25 人的 AI 共创现场：我期待把想法做成作品"
-date: 2026-07-24T14:00:00+08:00
-updated: 2026-07-24T14:00:00+08:00
+title: 25 人的 AI 共创现场：我期待把想法做成作品
+date: 2026-07-24T06:00:00.000Z
+updated: 2026-07-24T06:00:00.000Z
 draft: false
-description: "Datawhale 共创会南京站参会前感想：在 25 人的小规模现场，与 Rumata Founder 一起 Build、测试、获得直接反馈，感受 AI 创业的真实节奏。"
-categories: ["events"]
-tags: ["Datawhale", "南京", "AI创业", "共创会", "Agent", "线下活动"]
-image: "covers/datawhale-nanjing-cocreate.svg"
+description: >-
+  Datawhale 共创会南京站参会前感想：在 25 人的小规模现场，与 Rumata Founder 一起 Build、测试、获得直接反馈，感受 AI
+  创业的真实节奏。
+categories:
+  - events
+tags:
+  - Datawhale
+  - 南京
+  - AI创业
+  - 共创会
+  - Agent
+  - 线下活动
+image: covers/datawhale-nanjing-cocreate.svg
 cover:
-  image: "covers/datawhale-nanjing-cocreate.svg"
-  alt: "Datawhale 南京 AI 共创会插画"
+  image: covers/datawhale-nanjing-cocreate.svg
+  alt: Datawhale 南京 AI 共创会插画
   hidden: false
+translations:
+  en-US:
+    title: >-
+      25-Person AI Co-Creation On-Site: I'm Eager to Turn My Ideas into Actual
+      Works
+    description: >-
+      Pre-event thoughts for the Datawhale Co-Creation Conference Nanjing stop:
+      At this small-scale 25-person on-site event, I will build, test, and get
+      direct feedback alongside the Rumata Founder, and experience the real pace
+      of AI entrepreneurship.
+  ja-JP:
+    title: 25人のAI共創現場：アイデアを作品にするのが楽しみです
+    description: >-
+      Datawhale共創会南京開催前の感想：25人の小規模な現場で、Rumata
+      Founderとともにビルド、テスト、直接的なフィードバックを得て、AI起業のリアルなリズムを感じたい。
+  ko-KR:
+    title: '25명의 AI 공동 창작 현장: 아이디어를 작품으로 만드는 게 기대돼요'
+    description: >-
+      Datawhale 공동 창작 회의 Nanjing 참가 전 소감: 25명의 소규모 현장에서 Rumata Founder와 함께 빌드,
+      테스트, 직접 피드백을 받으며 AI 창업의 실제 속도를 경험해보고 싶어요.
+  en-GB:
+    title: >-
+      25-Person AI Co-Creation On-Site: I'm Eager to Turn My Ideas into Actual
+      Works
+    description: >-
+      Pre-event thoughts for the Datawhale Co-Creation Conference Nanjing stop:
+      At this small-scale 25-person on-site event, I will build, test, and get
+      direct feedback alongside the Rumata Founder, and experience the real pace
+      of AI entrepreneurship.
 ---
 
 ![Datawhale 南京 AI 共创会插画](/covers/datawhale-nanjing-cocreate.svg)

@@ -1,6 +1,54 @@
-# 敖胤AI
+# 鸿渐Space
 
-一个聚焦人工智能的中文博客，覆盖 **8 大主题分类**，持续更新。
+一个聚焦人工智能的多语言博客，覆盖 **8 大主题分类**，持续更新。
+
+## 语言与朗读
+
+- 支持 **English (US)、English (UK)、简体中文、日本語、한국어** 五种地区语言，默认始终为 **English (US)**，不跟随浏览器语言自动切换。
+- 页眉的地球按钮可切换语言；选择保存在 `localStorage` 的 `hongjian:locale:v1` 中，刷新后继续使用。
+- 英国英语复用美国英语正文，但朗读优先选择 `en-GB` 语音；中文、日文、韩文分别使用 `zh-CN`、`ja-JP`、`ko-KR` 语音。
+- 文章提供朗读、暂停、继续、停止、进度与语音选择。正文按语言加载译文；暂无正文译文时明确提示并朗读原文。
+- 朗读使用浏览器 Web Speech API，不依赖付费服务。设备需要安装对应语言的语音；没有匹配语音时会提示，并尽可能回退到原文语音。
+- 界面、导航、分类、首页、搜索、归档、标签、路线图、社区、关于和赛事页均随语言切换。收藏条目优先显示已有译文，未翻译条目保留原文。RSS 默认输出英文标题与摘要。
+
+### 文章译文格式
+
+中文原稿放在 `content/posts/`。译文标题和摘要写在 frontmatter 的 `translations` 中，完整正文放在 `public/translations/<locale>/<post-id>.json`：
+
+```yaml
+translations:
+  en-US:
+    title: "English title"
+    description: "English summary"
+    available: true
+  ja-JP:
+    title: "日本語のタイトル"
+    description: "日本語の要約"
+    available: true
+```
+
+```json
+{
+  "title": "English title",
+  "description": "English summary",
+  "content": "## Markdown body\n\nTranslated article content."
+}
+```
+
+可用翻译工具（可选，运行网站不需要翻译服务）：
+
+```bash
+# 补齐缺失的标题与摘要；en-GB 自动复用 en-US
+node scripts/translate-metadata.cjs en-US,ja-JP,ko-KR
+
+# 翻译指定文章的完整正文
+node scripts/translate-posts.cjs en-US,ja-JP,ko-KR llm-basics
+
+# 覆盖已有译文；限制并发可避免触发服务限流
+TRANSLATION_FORCE=1 TRANSLATION_CONCURRENCY=2 node scripts/translate-posts.cjs en-US,ja-JP,ko-KR llm-basics
+```
+
+脚本支持 `TRANSLATION_BASE_URL`、`TRANSLATION_MODEL`、`TRANSLATION_API_KEY` 和 `TRANSLATION_ACTOR_AUTHORIZATION` 环境变量。未翻译的文章会保留原文，并显示回退提示。
 
 ## 内容栏目
 
@@ -27,7 +75,7 @@
 
 ## 核心功能
 
-- **7 大主题分类** — 教程 / 市场 / 高校 / 赛事 / 黑客松 / 云厂商 / T-agent
+- **8 大主题分类** — 教程 / 市场 / 高校 / 赛事 / 黑客松 / 云厂商 / T-agent / 灵感
 - **暗/亮色主题切换** — Header 右上角一键切换 + localStorage 持久化 + 系统偏好检测
 - **代码高亮** — rehype-pretty-code + Shiki 双主题，标题栏 + 行号 + 高亮行
 - **本地全文搜索** — `/search` 页面，标题/描述/标签/分类/正文多字段加权匹配 + 高亮
@@ -50,11 +98,11 @@ npm run dev
 # 构建生产版本
 npm run build
 
-# 预览生产构建
-npm start
+# 预览生产构建（需要可用的静态文件服务器）
+npx serve out -l 3000
 ```
 
-打开 http://localhost:3000 即可预览。
+打开 http://localhost:3000 即可预览。生产部署直接发布 `out/` 目录。
 
 ## 写新文章
 
@@ -87,6 +135,8 @@ draft: false
 3. Framework Preset 自动识别为 Next.js
 4. 部署完成后得到 `aoyinai.vercel.app` 域名
 
+项目使用 `output: 'export'`，构建产物在 `out/`。本地预览时请用静态服务器托管 `out/`（例如 `npx serve out`）；`next start` 不适用于静态导出配置。
+
 ## 项目结构
 
 ```
@@ -115,7 +165,10 @@ draft: false
 ├── lib/
 │   ├── posts.ts             # 文章处理
 │   └── categories.ts        # 分类配置
-├── content/posts/           # 文章（Markdown，当前 146 篇）
+├── content/posts/           # 文章（Markdown）
+├── lib/i18n/                # 五语言配置、词典与本地化状态
+├── public/translations/     # 文章完整译文（按语言分目录）
+├── scripts/translate-*.cjs  # 可选的标题、摘要与正文翻译工具
 ├── public/covers/           # 文章封面 SVG
 └── package.json
 ```

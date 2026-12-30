@@ -1,15 +1,60 @@
 ---
-title: "B200 每小时降到 7.69 美元：Lambda 11 月 16 日调价与零成本三件套"
-date: 2026-11-10T14:00:00+08:00
+title: B200 每小时降到 7.69 美元：Lambda 11 月 16 日调价与零成本三件套
+date: 2026-11-10T06:00:00.000Z
 draft: false
-description: "Lambda 官方定价页确认 11 月 16 日 00:00 UTC 起全线云 GPU 调价，8 卡 B200 降至 7.69 美元/GPU/小时；同期 Google 免费层、OpenRouter :free 模型与 GitHub 学生包构成零成本三件套。价格随时变动，以官方最新公告为准。"
-categories: ["cloud-deals"]
-tags: ["算力优惠", "GPU云", "Lambda", "免费额度", "学生包", "成本优化"]
-image: "covers/cloud-deals.svg"
+description: >-
+  Lambda 官方定价页确认 11 月 16 日 00:00 UTC 起全线云 GPU 调价，8 卡 B200 降至 7.69 美元/GPU/小时；同期
+  Google 免费层、OpenRouter :free 模型与 GitHub 学生包构成零成本三件套。价格随时变动，以官方最新公告为准。
+categories:
+  - cloud-deals
+tags:
+  - 算力优惠
+  - GPU云
+  - Lambda
+  - 免费额度
+  - 学生包
+  - 成本优化
+image: covers/cloud-deals.svg
 cover:
-  image: "covers/cloud-deals.svg"
-  alt: "君子生非异也，善假于物也"
+  image: covers/cloud-deals.svg
+  alt: 君子生非异也，善假于物也
   hidden: false
+translations:
+  en-US:
+    title: >-
+      B200 drops to $7.69 per hour: Lambda's November 16 price adjustment and
+      zero-cost trio
+    description: >-
+      Lambda's official pricing page confirms that all cloud GPU prices will be
+      adjusted starting 00:00 UTC on November 16, with 8-card B200 dropping to
+      $7.69 per GPU per hour; at the same time, Google Free Tier, OpenRouter
+      :free models and GitHub Student Pack form a zero-cost trio. Prices are
+      subject to change at any time, please refer to the latest official
+      announcements for the latest information.
+  ja-JP:
+    title: B200が1時間あたり7.69ドルに値下がり：Lambdaの11月16日価格改定とゼロコスト3点セット
+    description: >-
+      Lambdaの公式価格ページでは、11月16日午前0時UTCより全クラウドGPUの価格改定が実施され、8枚構成のB200が1GPUあたり1時間7.69ドルに値下がりすることが確認されました。同時に、Google無料層、OpenRouter
+      :freeモデル、GitHub Student
+      Packの3つでゼロコスト3点セットが構成されます。価格は随時変更される場合があり、最新情報は公式の最新告知をご確認ください。
+  ko-KR:
+    title: 'B200이 시간당 7.69달러로 인하: Lambda 11월 16일 가격 조정 및 무료 3종 세트'
+    description: >-
+      Lambda 공식 가격 페이지에서 11월 16일 00:00 UTC부터 전체 클라우드 GPU 가격 조정이 시행되며, 8카드 B200이
+      GPU당 시간당 7.69달러로 인하된다고 확인했습니다. 동시에 Google 무료 티어, OpenRouter :free 모델,
+      GitHub Student Pack로 무료 3종 세트가 구성됩니다. 가격은 언제든지 변경될 수 있으며, 최신 정보는 공식 최신 공지를
+      참고해 주세요.
+  en-GB:
+    title: >-
+      B200 drops to $7.69 per hour: Lambda's November 16 price adjustment and
+      zero-cost trio
+    description: >-
+      Lambda's official pricing page confirms that all cloud GPU prices will be
+      adjusted starting 00:00 UTC on November 16, with 8-card B200 dropping to
+      $7.69 per GPU per hour; at the same time, Google Free Tier, OpenRouter
+      :free models and GitHub Student Pack form a zero-cost trio. Prices are
+      subject to change at any time, please refer to the latest official
+      announcements for the latest information.
 ---
 
 ## 一、一张生效日为 11 月 16 日的价目表

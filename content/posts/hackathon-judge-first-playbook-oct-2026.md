@@ -1,15 +1,49 @@
 ---
-title: "评委打分表倒推四十八小时：演示、边界和可复现比模型更大"
-date: 2026-10-28T14:00:00+08:00
+title: 评委打分表倒推四十八小时：演示、边界和可复现比模型更大
+date: 2026-10-28T06:00:00.000Z
 draft: false
-description: "从评委视角倒推黑客松：选题、组队、技术栈、演示、安全边界、可复现材料与远程协作。不编造某场赛事奖金与截止日，方法可复用。"
-categories: ["hackathons"]
-tags: ["黑客松", "评委", "演示", "组队", "可复现"]
-image: "covers/hackathon.svg"
+description: 从评委视角倒推黑客松：选题、组队、技术栈、演示、安全边界、可复现材料与远程协作。不编造某场赛事奖金与截止日，方法可复用。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 评委
+  - 演示
+  - 组队
+  - 可复现
+image: covers/hackathon.svg
 cover:
-  image: "covers/hackathon.svg"
-  alt: "工欲善其事"
+  image: covers/hackathon.svg
+  alt: 工欲善其事
   hidden: false
+translations:
+  en-US:
+    title: >-
+      48 Hours Backwards from the Judging Score Sheet: Demo, Boundaries, and
+      Reproducibility Matter More Than Model Size
+    description: >-
+      Hackathons explained by working backwards from the judges' perspective:
+      topic selection, team formation, tech stack, demo, security boundaries,
+      reproducible materials, and remote collaboration. No fabricated prize
+      pools or deadlines for any specific event, the method is reusable.
+  ja-JP:
+    title: 審査員採点表から逆算する48時間：デモ、境界設定、再現性はモデルサイズよりも重要
+    description: >-
+      審査員の視点からハッカソンを逆算して解説：テーマ選定、チーム編成、技術スタック、デモ、セキュリティ境界、再現可能な資料、リモートコラボレーション。特定のイベントの賞金や締め切りを捏造せず、手法は再利用可能です。
+  ko-KR:
+    title: '심사위원 채점표 기준 48시간 역산: 시연, 경계 설정, 재현 가능성이 모델 크기보다 중요'
+    description: >-
+      심사위원의 시점에서 해커톤을 역산해 설명합니다: 주제 선정, 팀 구성, 기술 스택, 시연, 보안 경계, 재현 가능한 자료, 원격
+      협업. 특정 대회의 상금이나 마감일을 조작하지 않으며, 방법론은 재사용 가능합니다.
+  en-GB:
+    title: >-
+      48 Hours Backwards from the Judging Score Sheet: Demo, Boundaries, and
+      Reproducibility Matter More Than Model Size
+    description: >-
+      Hackathons explained by working backwards from the judges' perspective:
+      topic selection, team formation, tech stack, demo, security boundaries,
+      reproducible materials, and remote collaboration. No fabricated prize
+      pools or deadlines for any specific event, the method is reusable.
 ---
 
 四十八小时里，评委记住的往往不是模型名字，而是：问题是否具体、演示是否闭环、边界是否说清、材料是否可复现。本文从评委座位倒推参赛动作，覆盖选题、组队、技术栈、数据、安全、演示脚本、远程协作与赛后转化。不编造某场赛事的奖金与截止日，方法可复用；文中带数字的示意一律标明「假设」。

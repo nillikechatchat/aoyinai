@@ -1,15 +1,36 @@
 ---
-title: "RAG 实战：手把手搭建企业知识库问答系统"
-date: 2026-06-10T14:30:00+08:00
+title: RAG 实战：手把手搭建企业知识库问答系统
+date: 2026-06-10T06:30:00.000Z
 draft: false
-description: "用 LangChain + 向量数据库构建一个可落地的 RAG 系统。"
-categories: ["tutorials"]
-tags: ["RAG", "LangChain", "向量数据库"]
-image: "covers/rag-system.svg"
+description: 用 LangChain + 向量数据库构建一个可落地的 RAG 系统。
+categories:
+  - tutorials
+tags:
+  - RAG
+  - LangChain
+  - 向量数据库
+image: covers/rag-system.svg
 cover:
-  image: "covers/rag-system.svg"
-  alt: "RAG 架构图"
+  image: covers/rag-system.svg
+  alt: RAG 架构图
   hidden: false
+translations:
+  en-US:
+    title: >-
+      RAG in Practice: Step-by-Step Guide to Building an Enterprise Knowledge
+      Base Q&A System
+    description: Build a deployable RAG system using LangChain + vector database.
+  ja-JP:
+    title: RAG 実践：ステップバイステップで企業知識ベースQ&Aシステムを構築する
+    description: LangChain + ベクトルデータベースを用いて実運用可能なRAGシステムを構築する。
+  ko-KR:
+    title: RAG 실전：단계별로 기업 지식 베이스 Q&A 시스템 구축하기
+    description: LangChain + 벡터 데이터베이스를 활용해 실제 적용이 가능한 RAG 시스템을 구축합니다.
+  en-GB:
+    title: >-
+      RAG in Practice: Step-by-Step Guide to Building an Enterprise Knowledge
+      Base Q&A System
+    description: Build a deployable RAG system using LangChain + vector database.
 ---
 
 ## RAG 是什么

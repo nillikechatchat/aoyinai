@@ -1,11 +1,40 @@
 ---
-title: "给多智能体写一张交接单"
-date: "2026-12-17T08:00:00+08:00"
-categories: ["t-agent"]
-tags: ["T-agent", "多智能体", "交接"]
-description: "交接单要写清哪一步还没做。用一笔社团报销演练回执丢失、重复投递和人工复核。"
-image: "/images/sky-cover-3.webp"
+title: 给多智能体写一张交接单
+date: '2026-12-17T08:00:00+08:00'
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 多智能体
+  - 交接
+description: 交接单要写清哪一步还没做。用一笔社团报销演练回执丢失、重复投递和人工复核。
+image: /images/sky-cover-3.webp
 draft: false
+translations:
+  en-US:
+    title: Write a handover form for multi-agents
+    description: >-
+      The handover form must clearly indicate which steps have not yet been
+      completed. Use a single club reimbursement drill to cover receipt loss,
+      duplicate submissions, and manual review.
+    available: true
+  ja-JP:
+    title: マルチエージェント向けの引継ぎ書を作成する
+    description: >-
+      引継ぎ書には、未実施の手順を明確に記載すること。サークル経費精算の事例を1件用いて、領収書の紛失、重複提出、人手による確認の各ケースのシミュレーションを行う。
+    available: true
+  ko-KR:
+    title: 다중 에이전트용 인수인계서 작성
+    description: >-
+      인수인계서에는 미완료 단계를 명확히 적어야 합니다. 한 건의 동아리 비용 정산 연습을 통해 접수 확인서 분실, 중복 제출, 인적
+      검토를 다룹니다.
+    available: true
+  en-GB:
+    title: Write a handover form for multi-agents
+    description: >-
+      The handover form must clearly indicate which steps have not yet been
+      completed. Use a single club reimbursement drill to cover receipt loss,
+      duplicate submissions, and manual review.
 ---
 
 负责整理票据的智能体说「已处理」，负责复核的智能体却又建了一张报销草稿。翻开对话，两边都没说谎：前一个说的是识别完了，后一个以为还没人存过草稿。偏偏第一次保存时页面卡住，谁也没拿到回执。

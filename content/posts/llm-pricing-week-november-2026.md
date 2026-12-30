@@ -1,15 +1,59 @@
 ---
-title: "三大旗舰同周降价：GPT-6.1 Sol、Fable 5.2、Gemini 4 Carbon 定价对比"
-date: 2026-11-10T10:00:00+08:00
+title: 三大旗舰同周降价：GPT-6.1 Sol、Fable 5.2、Gemini 4 Carbon 定价对比
+date: 2026-11-10T02:00:00.000Z
 draft: false
-description: "11 月第一周，OpenAI GPT-6.1 Sol、Anthropic Claude Fable 5.2、Google Gemini 4 Carbon 相继公布新定价：入门档挤进 2 美元区间，缓存与批量成为隐藏杠杆。本文汇总官方口径并给采购决策三个信号；所有价格以官方最新公告为准。"
-categories: ["market"]
-tags: ["行业动态", "模型定价", "OpenAI", "Anthropic", "Google", "成本优化"]
-image: "covers/market-2026.svg"
+description: >-
+  11 月第一周，OpenAI GPT-6.1 Sol、Anthropic Claude Fable 5.2、Google Gemini 4 Carbon
+  相继公布新定价：入门档挤进 2 美元区间，缓存与批量成为隐藏杠杆。本文汇总官方口径并给采购决策三个信号；所有价格以官方最新公告为准。
+categories:
+  - market
+tags:
+  - 行业动态
+  - 模型定价
+  - OpenAI
+  - Anthropic
+  - Google
+  - 成本优化
+image: covers/market-2026.svg
 cover:
-  image: "covers/market-2026.svg"
-  alt: "观乎天文，以察时变"
+  image: covers/market-2026.svg
+  alt: 观乎天文，以察时变
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Three Flagship Models Drop Prices the Same Week: Pricing Comparison of
+      GPT-6.1 Sol, Fable 5.2, Gemini 4 Carbon
+    description: >-
+      In the first week of November, OpenAI GPT-6.1 Sol, Anthropic Claude Fable
+      5.2, and Google Gemini 4 Carbon announced new pricing one after another:
+      the entry-level tier has entered the $2 range, with caching and batch
+      processing becoming hidden levers. This article compiles official
+      information and offers three signals for procurement decisions; all prices
+      are subject to the latest official announcements.
+  ja-JP:
+    title: 3つのフラッグシップモデルが同一週に値下げ：GPT-6.1 Sol、Fable 5.2、Gemini 4 Carbonの価格比較
+    description: >-
+      11月第1週に、OpenAI GPT-6.1 Sol、Anthropic Claude Fable 5.2、Google Gemini 4
+      Carbonが相次いで新価格を発表しました。エントリーモデルが2ドル台に突入し、キャッシュとバッチ処理が隠れたレバレッジとして機能しています。本記事では公式情報をまとめ、調達判断のための3つのシグナルを提示。価格はすべて最新の公式発表に準じます。
+  ko-KR:
+    title: '3대 플래그십 모델 동시 주 가격 인하: GPT-6.1 Sol, Fable 5.2, Gemini 4 Carbon 가격 비교'
+    description: >-
+      11월 첫째 주, OpenAI GPT-6.1 Sol, Anthropic Claude Fable 5.2, Google Gemini 4
+      Carbon이 잇달아 신규 가격을 공표했습니다. 엔트리급 모델이 2달러 대에 진입했으며, 캐시와 배치 처리가 숨겨진 레버리지로
+      작용하고 있습니다. 본 문서는 공식 발표 내용을 정리해 조달 결정을 위한 3가지 시그널을 제시하며, 모든 가격은 최신 공식 발표를
+      기준으로 합니다.
+  en-GB:
+    title: >-
+      Three Flagship Models Drop Prices the Same Week: Pricing Comparison of
+      GPT-6.1 Sol, Fable 5.2, Gemini 4 Carbon
+    description: >-
+      In the first week of November, OpenAI GPT-6.1 Sol, Anthropic Claude Fable
+      5.2, and Google Gemini 4 Carbon announced new pricing one after another:
+      the entry-level tier has entered the $2 range, with caching and batch
+      processing becoming hidden levers. This article compiles official
+      information and offers three signals for procurement decisions; all prices
+      are subject to the latest official announcements.
 ---
 
 ## 一、同一周，三张价目表

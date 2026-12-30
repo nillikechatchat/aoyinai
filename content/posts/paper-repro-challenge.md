@@ -1,15 +1,47 @@
 ---
-title: "论文复现赛怎么打：先跑通，再谈超越"
-date: 2026-10-08T10:00:00+08:00
+title: 论文复现赛怎么打：先跑通，再谈超越
+date: 2026-10-08T02:00:00.000Z
 draft: false
-description: "复现赛的 implicit 规则是：能复现的人，才有资格谈改进。本文给出 14 天复现节奏、常见翻车点和提交清单。"
-categories: ["events"]
-tags: ["复现", "竞赛", "论文"]
-image: "covers/ai-competition.svg"
+description: 复现赛的 implicit 规则是：能复现的人，才有资格谈改进。本文给出 14 天复现节奏、常见翻车点和提交清单。
+categories:
+  - events
+tags:
+  - 复现
+  - 竞赛
+  - 论文
+image: covers/ai-competition.svg
 cover:
-  image: "covers/ai-competition.svg"
-  alt: "赛场历练，以赛代练"
+  image: covers/ai-competition.svg
+  alt: 赛场历练，以赛代练
   hidden: false
+translations:
+  en-US:
+    title: >-
+      How to Tackle Paper Replication Competitions: Get It Running First, Then
+      Talk About Outperforming
+    description: >-
+      The implicit rule of replication competitions is: only those who can
+      successfully replicate the work are qualified to discuss improvements.
+      This article provides a 14-day replication timeline, common pitfalls, and
+      a submission checklist.
+  ja-JP:
+    title: 論文再現コンテストの勝ち方：まず正常に動作するようにしてから、性能向上を語る
+    description: >-
+      再現コンテストの暗黙のルールは、再現できる人だけが改良を語る資格があるということだ。本記事では、14日間の再現スケジュール、よくある失敗例、提出チェックリストを紹介する。
+  ko-KR:
+    title: '논문 재현 대회 공략법: 우선 재현에 성공하고, 그 다음 성능 향상을 논하라'
+    description: >-
+      재현 대회의 암묵적 규칙은 재현할 수 있는 사람만이 개선을 이야기할 자격이 있다는 것이다. 본 글에서는 14일 재현 일정, 흔한 실수
+      포인트, 제출 체크리스트를 안내한다.
+  en-GB:
+    title: >-
+      How to Tackle Paper Replication Competitions: Get It Running First, Then
+      Talk About Outperforming
+    description: >-
+      The implicit rule of replication competitions is: only those who can
+      successfully replicate the work are qualified to discuss improvements.
+      This article provides a 14-day replication timeline, common pitfalls, and
+      a submission checklist.
 ---
 
 ## 一、分数在「一致」之后才开始算

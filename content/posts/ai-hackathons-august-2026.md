@@ -1,11 +1,47 @@
 ---
-title: "2026 下半年黑客松日历：从 AdventureX 到 MoonStone，这些活动正在招募"
-date: 2026-08-12T07:30:00+08:00
+title: 2026 下半年黑客松日历：从 AdventureX 到 MoonStone，这些活动正在招募
+date: 2026-08-11T23:30:00.000Z
 draft: false
-description: "梳理 2026 年下半年国内外重点 AI 黑客松活动的时间、地点、报名条件和参赛价值，帮你找到最值得投入的战场。"
-categories: ["hackathons"]
-tags: ["黑客松", "AdventureX", "MoonStone", "Sea", "OpenAI", "比赛", "AI应用"]
-image: "covers/hackathon.svg"
+description: 梳理 2026 年下半年国内外重点 AI 黑客松活动的时间、地点、报名条件和参赛价值，帮你找到最值得投入的战场。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - AdventureX
+  - MoonStone
+  - Sea
+  - OpenAI
+  - 比赛
+  - AI应用
+image: covers/hackathon.svg
+translations:
+  ko-KR:
+    title: '2026년 하반기 해커톤 캘린더: AdventureX부터 MoonStone까지, 현재 참가자 모집 중인 행사들'
+    description: >-
+      2026년 하반기 국내외 주요 AI 해커톤 행사의 일시, 장소, 참가 자격 및 참가 가치를 정리해 가장 투자할 만한 전장을 찾을 수
+      있도록 도와드립니다.
+  ja-JP:
+    title: 2026年下半期ハッカソンカレンダー：AdventureXからMoonStoneまで、これらのイベントは現在募集中です
+    description: >-
+      2026年下半期の国内外の主要AIハッカソンイベントの開催日時・開催地・参加条件・参加価値をまとめ、最も参加する価値のある戦いの場を見つけるお手伝いをします。
+  en-US:
+    title: >-
+      Second Half of 2026 Hackathon Calendar: From AdventureX to MoonStone,
+      These Events Are Currently Recruiting
+    description: >-
+      A roundup of key domestic and international AI hackathons in the second
+      half of 2026, covering their dates, locations, entry requirements, and
+      competitive value, to help you find the most worthwhile battles to commit
+      to.
+  en-GB:
+    title: >-
+      Second Half of 2026 Hackathon Calendar: From AdventureX to MoonStone,
+      These Events Are Currently Recruiting
+    description: >-
+      A roundup of key domestic and international AI hackathons in the second
+      half of 2026, covering their dates, locations, entry requirements, and
+      competitive value, to help you find the most worthwhile battles to commit
+      to.
 ---
 
 ## 黑客松的性价比正在上升

@@ -1,15 +1,63 @@
 ---
-title: "11 月还有 5 场 AI 赛事开放报名：30 万美元 GEMS 与千万奖池涌现奖在内"
-date: 2026-11-10T12:00:00+08:00
+title: 11 月还有 5 场 AI 赛事开放报名：30 万美元 GEMS 与千万奖池涌现奖在内
+date: 2026-11-10T04:00:00.000Z
 draft: false
-description: "经官方页面核验，2026 年 11 月仍有 5 场 AI 赛事开放报名：DOE GEMS 地热挑战（奖金 30 万美元，12 月 3 日截止）、Presage SmartSpectra SDK 挑战、支付宝 PAYATHON、智能体涌现奖首轮与恩派 AI For Good 秋季赛。截止日期与奖金以官方页面为准。"
-categories: ["events"]
-tags: ["竞赛", "Kaggle", "天池", "AI大赛", "报名", "赛事统计"]
-image: "covers/ai-competition.svg"
+description: >-
+  经官方页面核验，2026 年 11 月仍有 5 场 AI 赛事开放报名：DOE GEMS 地热挑战（奖金 30 万美元，12 月 3
+  日截止）、Presage SmartSpectra SDK 挑战、支付宝 PAYATHON、智能体涌现奖首轮与恩派 AI For Good
+  秋季赛。截止日期与奖金以官方页面为准。
+categories:
+  - events
+tags:
+  - 竞赛
+  - Kaggle
+  - 天池
+  - AI大赛
+  - 报名
+  - 赛事统计
+image: covers/ai-competition.svg
 cover:
-  image: "covers/ai-competition.svg"
-  alt: "先胜而后求战"
+  image: covers/ai-competition.svg
+  alt: 先胜而后求战
   hidden: false
+translations:
+  en-US:
+    title: >-
+      5 AI competitions are open for registration in November: including the
+      $300,000 GEMS and emerging awards with a prize pool of tens of millions
+    description: >-
+      Verified via the official page. As of November 2026, 5 AI competitions
+      remain open for registration: DOE GEMS Geothermal Challenge ($300,000
+      prize pool, registration closes December 3), Presage SmartSpectra SDK
+      Challenge, Alipay PAYATHON, First Round of the Agent Emergence Award, and
+      Enpai AI For Good Fall Competition. Deadlines and prize details are
+      subject to the official pages.
+  ja-JP:
+    title: 11月にはまだ5件のAIコンテストがエントリー受付中です：30万ドルの賞金をかけたGEMSと、賞金総額が千万円規模の湧現賞が含まれています。
+    description: >-
+      公式ページで確認したところ、2026年11月現在、申込受付中のAIコンテストが5件あります：DOE GEMS
+      地熱チャレンジ（賞金30万米ドル、締切12月3日）、Presage SmartSpectra SDKチャレンジ、アリペイ
+      PAYATHON、インテリジェントエージェント創発賞 第1ラウンド、恩派 AI For Good
+      秋季大会です。締切日と賞金は公式ページの情報を優先します。
+  ko-KR:
+    title: >-
+      11월에 아직 접수 중인 AI 대회가 5개 있습니다: 30만 달러 규모의 GEMS와 천만 달러 상금 풀의 어웨이크상(涌现奖)이
+      포함되어 있습니다
+    description: >-
+      공식 페이지에서 확인한 결과, 2026년 11월 현재 5개의 AI 대회가 참가 접수를 받고 있습니다: DOE GEMS 지열
+      챌린지（상금 30만 달러, 마감일 12월 3일）, Presage SmartSpectra SDK 챌린지, 알리페이 PAYATHON,
+      지능체 에mer전상 1차 예선, 엔파이 AI For Good 가을 대회. 마감일과 상금은 공식 페이지를 기준으로 합니다.
+  en-GB:
+    title: >-
+      5 AI competitions are open for registration in November: including the
+      $300,000 GEMS and emerging awards with a prize pool of tens of millions
+    description: >-
+      Verified via the official page. As of November 2026, 5 AI competitions
+      remain open for registration: DOE GEMS Geothermal Challenge ($300,000
+      prize pool, registration closes December 3), Presage SmartSpectra SDK
+      Challenge, Alipay PAYATHON, First Round of the Agent Emergence Award, and
+      Enpai AI For Good Fall Competition. Deadlines and prize details are
+      subject to the official pages.
 ---
 
 ## 一、11 月的报名窗口清单

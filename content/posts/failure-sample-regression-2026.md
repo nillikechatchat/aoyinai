@@ -1,11 +1,43 @@
 ---
-title: "用失败样本做回归：模型对比从感觉变成表格"
-date: 2026-09-04T09:30:00+08:00
+title: 用失败样本做回归：模型对比从感觉变成表格
+date: 2026-09-04T01:30:00.000Z
 draft: false
-description: "把线上或作业里的失败输入收成回归集，每次换模型、改提示词都先跑这批样本，避免「看起来更好」的错觉。"
-categories: ["tutorials"]
-tags: ["教程", "评测", "失败样本", "回归测试", "LLM"]
-image: "covers/llm-basics.svg"
+description: 把线上或作业里的失败输入收成回归集，每次换模型、改提示词都先跑这批样本，避免「看起来更好」的错觉。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - 评测
+  - 失败样本
+  - 回归测试
+  - LLM
+image: covers/llm-basics.svg
+translations:
+  en-US:
+    title: >-
+      Regression with Failure Samples: Model Comparison Shifts From Gut Feeling
+      to Tables
+    description: >-
+      Collect failure inputs from online services or workflows into a regression
+      set, and run this batch of samples first every time you switch models or
+      adjust prompts, to avoid the illusion of 'seemingly better performance'.
+  ja-JP:
+    title: 失敗サンプルを用いた回帰：モデル比較を感覚から表へ
+    description: >-
+      オンラインサービスや業務フローからの失敗入力を回帰セットにまとめ、モデルを変更したりプロンプトを調整したりするたびにまずこのサンプル群を実行し、「良くなったように見える」という錯覚を避ける。
+  ko-KR:
+    title: '실패 샘플을 활용한 회귀: 모델 비교를 감각에서 표로'
+    description: >-
+      온라인 서비스나 업무 프로세스의 실패 입력을 회귀 세트로 수집하고, 모델을 변경하거나 프롬프트를 수정할 때마다 먼저 해당 샘플 세트를
+      실행하여 '더 나아 보인다'는 환상을 피하세요.
+  en-GB:
+    title: >-
+      Regression with Failure Samples: Model Comparison Shifts From Gut Feeling
+      to Tables
+    description: >-
+      Collect failure inputs from online services or workflows into a regression
+      set, and run this batch of samples first every time you switch models or
+      adjust prompts, to avoid the illusion of 'seemingly better performance'.
 ---
 
 ## 成功案例会骗人，失败案例不会

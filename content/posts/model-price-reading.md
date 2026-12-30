@@ -1,11 +1,28 @@
 ---
-title: "读懂模型降价公告"
-date: "2026-12-17T08:50:00+08:00"
-categories: ["market"]
-tags: ["模型定价", "缓存", "成本"]
-description: "把两份模型报价放进同一本账。"
-image: "/images/sky-cover-2.webp"
+title: 读懂模型降价公告
+date: '2026-12-17T08:50:00+08:00'
+categories:
+  - market
+tags:
+  - 模型定价
+  - 缓存
+  - 成本
+description: 把两份模型报价放进同一本账。
+image: /images/sky-cover-2.webp
 draft: false
+translations:
+  en-US:
+    title: Understanding Model Price Cut Announcements
+    description: Put two model quotes into the same ledger.
+  ja-JP:
+    title: モデル値下げ公告を読み解く
+    description: 2つのモデル見積もりを同じ帳簿に入れる。
+  ko-KR:
+    title: 모델 가격 인하 공고 이해하기
+    description: 두 개의 모델 견적을 같은 장부에 넣는다.
+  en-GB:
+    title: Understanding Model Price Cut Announcements
+    description: Put two model quotes into the same ledger.
 ---
 
 假设你负责给客服系统选模型。甲的公告说“输入降价一半”，原来每百万个词元收四元，现在只要两元。乙的报价还停在三元。财务问，换成甲以后，这批工单能省多少钱？

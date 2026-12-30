@@ -1,15 +1,61 @@
 ---
-title: "秋招要运行证据不要模型清单：从实验室到转正的证据链"
-date: 2026-10-28T12:00:00+08:00
+title: 秋招要运行证据不要模型清单：从实验室到转正的证据链
+date: 2026-10-28T04:00:00.000Z
 draft: false
-description: "把 AI 方向的升学、科研、实习、秋招与转正写成一条可核验的证据链：选实验室、课程、项目、评测、开源与面试。招生分数、名额、薪资一律不编造，提示以学校与用人单位官方信息为准。"
-categories: ["majors"]
-tags: ["升学", "就业", "实习", "简历", "实验室"]
-image: "covers/ai-major.svg"
+description: >-
+  把 AI
+  方向的升学、科研、实习、秋招与转正写成一条可核验的证据链：选实验室、课程、项目、评测、开源与面试。招生分数、名额、薪资一律不编造，提示以学校与用人单位官方信息为准。
+categories:
+  - majors
+tags:
+  - 升学
+  - 就业
+  - 实习
+  - 简历
+  - 实验室
+image: covers/ai-major.svg
 cover:
-  image: "covers/ai-major.svg"
-  alt: "升学择业，知止而后定"
+  image: covers/ai-major.svg
+  alt: 升学择业，知止而后定
   hidden: false
+translations:
+  ko-KR:
+    title: '가을 채용에는 운영 증거가 필요하고 모델 목록은 불필요함: 실험실에서 정규직 전환까지의 증거 사슬'
+    description: >-
+      AI 분야의 진학, 연구, 인턴십, 가을 채용 및 정규직 전환 과정을 검증 가능한 증거 체인으로 구성하세요: 실험실 선택, 강의,
+      프로젝트, 평가, 오픈소스, 면접. 입학 점수, 정원, 급여는 일체 조작하지 않으며, 학교와 고용주 공식 정보를 기준으로 안내합니다.
+  ja-JP:
+    title: 秋採用では運用実績が必要でモデル一覧は不要：研究室から正社員登用までのエビデンスチェーン
+    description: >-
+      AI方向の進学、研究、インターンシップ、秋採用および正社員登用を検証可能な証拠チェーンとしてまとめる：研究室選び、授業、プロジェクト、評価、オープンソース活動、面接。
+
+      募集成績、定員、給与はいずれも捏造せず、学校と雇用元の公式情報を優先するよう明記する。
+  en-US:
+    title: >-
+      Fall Campus Recruitment: Operational Evidence Required, Not Model
+      Checklists: The Evidence Chain from Lab to Full-Time Conversion
+    description: >-
+      Build a verifiable evidence chain for AI-related further studies,
+      research, internships, autumn campus recruitment, and full-time
+      conversion: laboratory selection, coursework, projects, assessments,
+      open-source contributions, and interviews.
+
+      Admission scores, enrollment quotas, and salaries are not fabricated;
+      please refer to official information from schools and employers for
+      reference.
+  en-GB:
+    title: >-
+      Fall Campus Recruitment: Operational Evidence Required, Not Model
+      Checklists: The Evidence Chain from Lab to Full-Time Conversion
+    description: >-
+      Build a verifiable evidence chain for AI-related further studies,
+      research, internships, autumn campus recruitment, and full-time
+      conversion: laboratory selection, coursework, projects, assessments,
+      open-source contributions, and interviews.
+
+      Admission scores, enrollment quotas, and salaries are not fabricated;
+      please refer to official information from schools and employers for
+      reference.
 ---
 
 ## 一、为什么模型清单在面试里贬值

@@ -1,11 +1,39 @@
 ---
-title: "AI + 语音修复：让手术后的声音，还是你自己的"
-date: 2026-07-02T16:30:00+08:00
+title: AI + 语音修复：让手术后的声音，还是你自己的
+date: 2026-07-02T08:30:00.000Z
 draft: false
-description: "声带手术后可能永久失去原来的声音。AI 语音修复技术正在改变这个现实——用术前录音重建你的声音。"
-categories: ["inspiration"]
-tags: ["灵感", "语音修复", "医疗AI", "声带手术", "TTS"]
-image: "covers/ai-competitions-2026.svg"
+description: 声带手术后可能永久失去原来的声音。AI 语音修复技术正在改变这个现实——用术前录音重建你的声音。
+categories:
+  - inspiration
+tags:
+  - 灵感
+  - 语音修复
+  - 医疗AI
+  - 声带手术
+  - TTS
+image: covers/ai-competitions-2026.svg
+translations:
+  en-US:
+    title: 'AI + Voice Restoration: Your Post-Surgery Voice Is Still Your Own'
+    description: >-
+      Vocal cord surgery may lead to permanent loss of your original voice. AI
+      voice restoration technology is changing that reality—by rebuilding your
+      voice using pre-surgery recordings.
+  ja-JP:
+    title: AI + 音声修復：手術後の声も、あなた自身のものに
+    description: >-
+      声帯手術により、元の声を永久に失う可能性があります。AI音声修復技術がこの現実を変えようとしています——手術前の録音を使って、あなたの声を再構築します。
+  ko-KR:
+    title: 'AI + 음성 복원: 수술 후 목소리도 여전히 당신의 것'
+    description: >-
+      성대 수술 후 원래 목소리를 영구적으로 잃을 수 있습니다. AI 음성 복원 기술이 이 현실을 바꾸고 있습니다——수술 전 녹음을 활용해
+      당신의 목소리를 재구성합니다.
+  en-GB:
+    title: 'AI + Voice Restoration: Your Post-Surgery Voice Is Still Your Own'
+    description: >-
+      Vocal cord surgery may lead to permanent loss of your original voice. AI
+      voice restoration technology is changing that reality—by rebuilding your
+      voice using pre-surgery recordings.
 ---
 
 ## 手术成功了，但声音没了

@@ -1,11 +1,47 @@
 ---
-title: "欧莱雅黑客松还有 46 天：现在组队比现在写模型更重要"
-date: 2026-09-04T11:40:00+08:00
+title: 欧莱雅黑客松还有 46 天：现在组队比现在写模型更重要
+date: 2026-09-04T03:40:00.000Z
 draft: false
-description: "天池「欧莱雅第二届美妆科技黑客松」报名与作品提交截止 10 月 20 日 23:59（UTC+8），单题奖金 20 万元。9 月应先定赛题、用户和评测，而不是堆模型。"
-categories: ["hackathons"]
-tags: ["黑客松", "欧莱雅", "天池", "组队", "美妆科技"]
-image: "covers/hackathon.svg"
+description: >-
+  天池「欧莱雅第二届美妆科技黑客松」报名与作品提交截止 10 月 20 日 23:59（UTC+8），单题奖金 20 万元。9
+  月应先定赛题、用户和评测，而不是堆模型。
+categories:
+  - hackathons
+tags:
+  - 黑客松
+  - 欧莱雅
+  - 天池
+  - 组队
+  - 美妆科技
+image: covers/hackathon.svg
+translations:
+  en-US:
+    title: >-
+      L'Oréal Hackathon is 46 days away: Forming a team now is more important
+      than building models now
+    description: >-
+      Tianchi "L'Oréal 2nd Beauty Tech Hackathon" registration and submission
+      deadline is October 20, 23:59 (UTC+8), with a prize of 200,000 yuan per
+      problem. In September, you should first determine the competition topic,
+      target users, and evaluation criteria instead of stacking models.
+  ja-JP:
+    title: L'Oréalハッカソンまであと46日：今チームを組むことは今モデルを作るよりも重要です
+    description: >-
+      天池「L'Oréal第2回ビューティーテックハッカソン」の登録・作品提出締切は10月20日23:59（UTC+8）、1問あたりの賞金は20万元です。9月はモデルを積み上げるよりも、まず課題・ユーザー・評価基準を決めるべきです。
+  ko-KR:
+    title: 'L''Oréal 해커톤 D-46: 지금 팀을 구성하는 것이 지금 모델을 만드는 것보다 중요합니다'
+    description: >-
+      천지「L'Oréal 제2회 뷰티테크 해커톤」등록 및 작품 제출 마감은 10월 20일 23:59(UTC+8)이며, 문제당 상금은 20만
+      위안입니다. 9월에는 모델을 쌓는 것보다 먼저 과제, 사용자, 평가 기준을 정해야 합니다.
+  en-GB:
+    title: >-
+      L'Oréal Hackathon is 46 days away: Forming a team now is more important
+      than building models now
+    description: >-
+      Tianchi "L'Oréal 2nd Beauty Tech Hackathon" registration and submission
+      deadline is October 20, 23:59 (UTC+8), with a prize of 200,000 yuan per
+      problem. In September, you should first determine the competition topic,
+      target users, and evaluation criteria instead of stacking models.
 ---
 
 ## 窗口长，容易拖

@@ -1,15 +1,45 @@
 ---
-title: "T-agent 设计笔记（六）：人在回路——何时打断，如何恢复"
-date: 2026-10-08T10:00:00+08:00
+title: T-agent 设计笔记（六）：人在回路——何时打断，如何恢复
+date: 2026-10-08T02:00:00.000Z
 draft: false
-description: "全自动很好卖，关键步骤仍需要人点头。本文给出 T-agent 的打断点设计、恢复协议，以及如何避免人变成新的单点瓶颈。"
-categories: ["t-agent"]
-tags: ["T-agent", "人在回路", "审核"]
-image: "covers/t-agent.svg"
+description: 全自动很好卖，关键步骤仍需要人点头。本文给出 T-agent 的打断点设计、恢复协议，以及如何避免人变成新的单点瓶颈。
+categories:
+  - t-agent
+tags:
+  - T-agent
+  - 人在回路
+  - 审核
+image: covers/t-agent.svg
 cover:
-  image: "covers/t-agent.svg"
-  alt: "智能体协作，工具在环"
+  image: covers/t-agent.svg
+  alt: 智能体协作，工具在环
   hidden: false
+translations:
+  en-US:
+    title: >-
+      T-agent Design Notes (6): Human-in-the-Loop — When to Interrupt, How to
+      Resume
+    description: >-
+      Full automation sells well, but key steps still require human approval.
+      This article presents T-agent's interrupt point design, recovery protocol,
+      and how to avoid turning humans into the new single point of bottleneck.
+  ja-JP:
+    title: T-agent 設計ノート（6）：ヒューマン・イン・ザ・ループ — いつ割り込むか、どう復旧するか
+    description: >-
+      全自動は需要が高いが、重要な工程では依然として人間の承認が必要だ。本記事では、T-agentの割り込みポイント設計、復旧プロトコル、そして人間を新たな単一ボトルネックにしない方法について解説する。
+  ko-KR:
+    title: 'T-agent 디자인 노트 (6): 휴먼 인 더 루프 — 언제 중단할지, 어떻게 복구할지'
+    description: >-
+      완전 자동화는 인기가 좋지만, 핵심 단계에는 여전히 인간의 동의가 필요하다. 본 글에서는 T-agent의 중단점 설계, 복구
+      프로토콜, 그리고 인간이 새로운 단일 병목점이 되지 않도록 하는 방법을 소개한다.
+  en-GB:
+    title: >-
+      T-agent Design Notes (6): Human-in-the-Loop — When to Interrupt, How to
+      Resume
+    description: >-
+      Full automation sells well, but key steps still require human approval.
+      This article presents T-agent's interrupt point design, recovery protocol,
+      and how to avoid turning humans into the new single point of bottleneck.
 ---
 
 ## 一、回路不是失败，是产品

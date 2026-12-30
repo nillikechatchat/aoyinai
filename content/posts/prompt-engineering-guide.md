@@ -1,15 +1,42 @@
 ---
-title: "Prompt Engineering 入门：如何写出高质量的提示词"
-date: 2026-07-02T10:00:00+08:00
+title: Prompt Engineering 入门：如何写出高质量的提示词
+date: 2026-07-02T02:00:00.000Z
 draft: false
-description: "系统讲解 Prompt Engineering 的核心技巧，从基础原则到高级模式，帮助你更好地使用大语言模型。"
-categories: ["tutorials"]
-tags: ["Prompt", "LLM", "入门", "教程"]
-image: "covers/prompt-engineering.svg"
+description: 系统讲解 Prompt Engineering 的核心技巧，从基础原则到高级模式，帮助你更好地使用大语言模型。
+categories:
+  - tutorials
+tags:
+  - Prompt
+  - LLM
+  - 入门
+  - 教程
+image: covers/prompt-engineering.svg
 cover:
-  image: "covers/prompt-engineering.svg"
-  alt: "Prompt Engineering"
+  image: covers/prompt-engineering.svg
+  alt: Prompt Engineering
   hidden: false
+translations:
+  en-US:
+    title: 'Introduction to Prompt Engineering: How to Write High-Quality Prompts'
+    description: >-
+      A systematic explanation of core Prompt Engineering techniques, covering
+      basic principles to advanced patterns to help you better use large
+      language models.
+  ja-JP:
+    title: プロンプトエンジニアリング入門：高品質なプロンプトの書き方
+    description: >-
+      プロンプトエンジニアリングの核心的なテクニックを体系的に解説。基本原則から高度なパターンまで網羅し、大規模言語モデルをより効果的に活用できるようサポートします。
+  ko-KR:
+    title: '프롬프트 엔지니어링 입문: 고품질 프롬프트 작성 방법'
+    description: >-
+      프롬프트 엔지니어링의 핵심 기법을 체계적으로 설명합니다. 기초 원칙부터 고급 패턴까지 다루어 대규모 언어 모델을 더 효과적으로 사용할
+      수 있도록 도와줍니다.
+  en-GB:
+    title: 'Introduction to Prompt Engineering: How to Write High-Quality Prompts'
+    description: >-
+      A systematic explanation of core Prompt Engineering techniques, covering
+      basic principles to advanced patterns to help you better use large
+      language models.
 ---
 
 ## 什么是 Prompt Engineering

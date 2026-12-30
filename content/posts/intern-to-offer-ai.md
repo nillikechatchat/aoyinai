@@ -1,15 +1,43 @@
 ---
-title: "AI 实习转正：组里真正看的四件事"
-date: 2026-10-08T10:00:00+08:00
+title: AI 实习转正：组里真正看的四件事
+date: 2026-10-08T02:00:00.000Z
 draft: false
-description: "转正材料里的项目名，往往不是决定因素。本文根据若干组的实习评价口径，归纳四件会被反复提到的事，以及三件容易被高估的事。"
-categories: ["majors"]
-tags: ["实习", "转正", "就业"]
-image: "covers/ai-major.svg"
+description: 转正材料里的项目名，往往不是决定因素。本文根据若干组的实习评价口径，归纳四件会被反复提到的事，以及三件容易被高估的事。
+categories:
+  - majors
+tags:
+  - 实习
+  - 转正
+  - 就业
+image: covers/ai-major.svg
 cover:
-  image: "covers/ai-major.svg"
-  alt: "升学择业，知止而后定"
+  image: covers/ai-major.svg
+  alt: 升学择业，知止而后定
   hidden: false
+translations:
+  en-US:
+    title: 'AI Intern Conversion: The 4 Things Teams Actually Look For'
+    description: >-
+      The project name in your conversion materials is rarely the deciding
+      factor. This article summarizes the four items repeatedly mentioned in
+      internship evaluation criteria across multiple teams, as well as three
+      items that are often overestimated.
+  ja-JP:
+    title: AIインターン正社員化：チームが実際に重視する4つのこと
+    description: >-
+      正社員化申請書類のプロジェクト名は、多くの場合決定要因ではありません。本記事は複数のチームのインターン評価基準に基づき、繰り返し言及される4つのこと、および過大評価されがちな3つのことをまとめました。
+  ko-KR:
+    title: 'AI 인턴 정규직 전환: 팀이 실제로 중점적으로 보는 4가지'
+    description: >-
+      정규직 전환 서류의 프로젝트 명은 대부분 결정 요인이 아닙니다. 본 글은 여러 팀의 인턴 평가 기준에 따라 반복적으로 언급되는 4가지
+      사항과 과대 평가되기 쉬운 3가지 사항을 정리했습니다.
+  en-GB:
+    title: 'AI Intern Conversion: The 4 Things Teams Actually Look For'
+    description: >-
+      The project name in your conversion materials is rarely the deciding
+      factor. This article summarizes the four items repeatedly mentioned in
+      internship evaluation criteria across multiple teams, as well as three
+      items that are often overestimated.
 ---
 
 ## 一、组里缺的是可托付的人

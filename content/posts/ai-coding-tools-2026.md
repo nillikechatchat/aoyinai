@@ -1,11 +1,39 @@
 ---
-title: "AI 编程工具 2026：Cursor、Windsurf、TRAE 谁更强？"
-date: 2026-07-11T14:30:00+08:00
+title: AI 编程工具 2026：Cursor、Windsurf、TRAE 谁更强？
+date: 2026-07-11T06:30:00.000Z
 draft: false
-description: "AI 编程工具从辅助补全进化到全栈 Agent。2026 年主流 AI 编程工具的功能对比和选型建议。"
-categories: ["market"]
-tags: ["市场", "AI编程", "Cursor", "Windsurf", "TRAE", "IDE"]
-image: "covers/agent-market-2026.svg"
+description: AI 编程工具从辅助补全进化到全栈 Agent。2026 年主流 AI 编程工具的功能对比和选型建议。
+categories:
+  - market
+tags:
+  - 市场
+  - AI编程
+  - Cursor
+  - Windsurf
+  - TRAE
+  - IDE
+image: covers/agent-market-2026.svg
+translations:
+  ja-JP:
+    title: AIプログラミングツール 2026：Cursor、Windsurf、TRAE どちらが優れている？
+    description: AIプログラミングツールは補完機能からフルスタックエージェントへ進化した。2026年主要AIプログラミングツールの機能比較と選定提案。
+  en-US:
+    title: 'AI Programming Tools 2026: Which is Better, Cursor, Windsurf, or TRAE?'
+    description: >-
+      AI programming tools have evolved from auxiliary code completion to
+      full-stack Agents. 2026 Mainstream AI Programming Tool Feature Comparison
+      and Selection Recommendations.
+  ko-KR:
+    title: 'AI 프로그래밍 도구 2026: Cursor, Windsurf, TRAE 중 어느 게 더 강할까?'
+    description: >-
+      AI 프로그래밍 도구가 보조 자동 완성에서 풀스택 Agent로 진화했다. 2026년 주류 AI 프로그래밍 도구 기능 비교 및 선정
+      가이드.
+  en-GB:
+    title: 'AI Programming Tools 2026: Which is Better, Cursor, Windsurf, or TRAE?'
+    description: >-
+      AI programming tools have evolved from auxiliary code completion to
+      full-stack Agents. 2026 Mainstream AI Programming Tool Feature Comparison
+      and Selection Recommendations.
 ---
 
 ## 从补全到 Agent

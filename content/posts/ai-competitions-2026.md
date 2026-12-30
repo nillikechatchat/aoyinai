@@ -1,16 +1,65 @@
 ---
-title: "2026 年 AI 赛事活动汇总：12 场仍可报名比赛，8 月前把握 500 万开源大奖"
-date: 2026-07-11T15:00:00+08:00
-updated: 2026-07-23T12:00:00+08:00
+title: 2026 年 AI 赛事活动汇总：12 场仍可报名比赛，8 月前把握 500 万开源大奖
+date: 2026-07-11T07:00:00.000Z
+updated: 2026-07-23T04:00:00.000Z
 draft: false
-description: "整理截至 2026 年 7 月 23 日仍可报名的 12 场 AI 赛事，涵盖 GOAI 世界人工智能开源大赛、中国研究生人工智能创新大赛、全民 AI 创作大赛、AI+信息素养大赛、CCF BDCI 与 DataFountain 竞赛，附报名截止、奖金与赛道详情。"
-categories: ["events"]
-tags: ["赛事", "Hackathon", "Agent", "开源", "奖金", "B站", "AI创造", "DataFountain", "多模态", "CCF", "阿里云", "小浣熊"]
-image: "covers/ai-competitions-2026.svg"
+description: >-
+  整理截至 2026 年 7 月 23 日仍可报名的 12 场 AI 赛事，涵盖 GOAI 世界人工智能开源大赛、中国研究生人工智能创新大赛、全民 AI
+  创作大赛、AI+信息素养大赛、CCF BDCI 与 DataFountain 竞赛，附报名截止、奖金与赛道详情。
+categories:
+  - events
+tags:
+  - 赛事
+  - Hackathon
+  - Agent
+  - 开源
+  - 奖金
+  - B站
+  - AI创造
+  - DataFountain
+  - 多模态
+  - CCF
+  - 阿里云
+  - 小浣熊
+image: covers/ai-competitions-2026.svg
 cover:
-  image: "covers/ai-competitions-2026.svg"
-  alt: "AI 赛事"
+  image: covers/ai-competitions-2026.svg
+  alt: AI 赛事
   hidden: false
+translations:
+  ja-JP:
+    title: 2026年 AIコンテスト・イベントまとめ：まだエントリー可能な12の大会、8月までに500万円のオープンソース賞を狙おう
+    description: >-
+      2026年7月23日現在、申込可能な12件のAIコンテストをまとめました。GOAI世界人工知能オープンソースコンテスト、中国大学院生人工知能イノベーションコンテスト、全民AI創作コンテスト、AI+情報リテラシーコンテスト、CCF
+      BDCIおよびDataFountainコンテストを含み、申込締切、賞金、トラック詳細を掲載しています。
+  en-US:
+    title: >-
+      2026 AI Competition and Event Summary: 12 competitions still open for
+      registration, seize the 5 million open source grand prize before August
+    description: >-
+      A compilation of 12 AI competitions still open for registration as of July
+      23, 2026, covering the GOAI World Artificial Intelligence Open Source
+      Competition, China Graduate AI Innovation Competition, National AI
+      Creation Competition, AI + Information Literacy Competition, CCF BDCI and
+      DataFountain competitions, with details on registration deadlines, prize
+      pools, and tracks.
+  ko-KR:
+    title: '2026년 AI 대회·행사 총정리: 아직 접수 가능한 12개 대회, 8월 전 500만 개방형 상금을 놓치지 마세요'
+    description: >-
+      2026년 7월 23일 기준 아직 신청이 가능한 12개의 AI 대회를 정리했으며, GOAI 세계인공지능오픈소스대회, 중국 대학원생
+      인공지능 혁신 대회, 전국 AI 창작 대회, AI+정보소양 대회, CCF BDCI 및 DataFountain 대회를 포함해 신청
+      마감일, 상금 및 트랙 상세 내용을 함께 담았습니다.
+  en-GB:
+    title: >-
+      2026 AI Competition and Event Summary: 12 competitions still open for
+      registration, seize the 5 million open source grand prize before August
+    description: >-
+      A compilation of 12 AI competitions still open for registration as of July
+      23, 2026, covering the GOAI World Artificial Intelligence Open Source
+      Competition, China Graduate AI Innovation Competition, National AI
+      Creation Competition, AI + Information Literacy Competition, CCF BDCI and
+      DataFountain competitions, with details on registration deadlines, prize
+      pools, and tracks.
 ---
 
 ## 进行中 & 即将截止

@@ -1,11 +1,44 @@
 ---
-title: "2026 年 8 月大模型 API 免费额度与优惠盘点：开发者的低成本启动方案"
-date: 2026-08-17T10:00:00+08:00
+title: 2026 年 8 月大模型 API 免费额度与优惠盘点：开发者的低成本启动方案
+date: 2026-08-17T02:00:00.000Z
 draft: false
-description: "汇总 2026 年 8 月各云厂商与模型平台的大模型 API 免费额度、限时优惠与 Token 补贴，整理一份零成本启动组合。"
-categories: ["cloud-deals"]
-tags: ["云厂商", "API 优惠", "免费额度", "大模型", "Token 补贴", "2026"]
-image: "covers/cloud-deals.svg"
+description: 汇总 2026 年 8 月各云厂商与模型平台的大模型 API 免费额度、限时优惠与 Token 补贴，整理一份零成本启动组合。
+categories:
+  - cloud-deals
+tags:
+  - 云厂商
+  - API 优惠
+  - 免费额度
+  - 大模型
+  - Token 补贴
+  - '2026'
+image: covers/cloud-deals.svg
+translations:
+  en-US:
+    title: >-
+      August 2026 Large Model API Free Quota & Discount Roundup: Low-Cost Launch
+      Solution for Developers
+    description: >-
+      Compiling free quotas, limited-time discounts, and token subsidies for
+      large model APIs from cloud vendors and model platforms as of August 2026,
+      to put together a zero-cost launch combination.
+  ja-JP:
+    title: 2026年8月 大規模モデルAPI無料枠・割引まとめ：開発者の低コスト導入方案
+    description: >-
+      2026年8月時点の各クラウドベンダー・モデルプラットフォームの大規模モデルAPI無料枠、期間限定割引、トークン補助をまとめ、ゼロコストで導入できる組み合わせを整理しました。
+  ko-KR:
+    title: '2026년 8월 대규모 모델 API 무료 할당량·할인 정리: 개발자의 저비용 시작 솔루션'
+    description: >-
+      2026년 8월 기준 각 클라우드 벤더 및 모델 플랫폼의 대규모 모델 API 무료 할당량, 기간 한정 할인, 토큰 보조금을 정리하여
+      제로 비용 시작 조합을 구성했습니다.
+  en-GB:
+    title: >-
+      August 2026 Large Model API Free Quota & Discount Roundup: Low-Cost Launch
+      Solution for Developers
+    description: >-
+      Compiling free quotas, limited-time discounts, and token subsidies for
+      large model APIs from cloud vendors and model platforms as of August 2026,
+      to put together a zero-cost launch combination.
 ---
 
 ## 免费算力的黄金期

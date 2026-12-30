@@ -1,15 +1,47 @@
 ---
-title: "企业 AI 预算三道坎：POC 很漂亮，生产很骨感"
-date: 2026-10-08T10:00:00+08:00
+title: 企业 AI 预算三道坎：POC 很漂亮，生产很骨感
+date: 2026-10-08T02:00:00.000Z
 draft: false
-description: "很多项目死在「演示满分、上线零分」。本文按立项、试点、生产三道坎，拆企业 AI 预算真正花到哪里，以及怎样避免把 POC 当成交付。"
-categories: ["market"]
-tags: ["企业服务", "POC", "预算"]
-image: "covers/market-2026.svg"
+description: 很多项目死在「演示满分、上线零分」。本文按立项、试点、生产三道坎，拆企业 AI 预算真正花到哪里，以及怎样避免把 POC 当成交付。
+categories:
+  - market
+tags:
+  - 企业服务
+  - POC
+  - 预算
+image: covers/market-2026.svg
 cover:
-  image: "covers/market-2026.svg"
-  alt: "行业风向，观澜而动"
+  image: covers/market-2026.svg
+  alt: 行业风向，观澜而动
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Enterprise AI Budget: Three Hurdles, Where Promising POCs Fall Flat in
+      Production
+    description: >-
+      Many projects fail at the 'perfect demo, zero score at launch' stage. This
+      article breaks down where enterprise AI budgets actually go, and how to
+      avoid treating POCs as final deliverables, following the three hurdles of
+      project initiation, pilot testing, and production.
+  ja-JP:
+    title: 企業AI予算の3つの関門：POCは華やかでも、本番運用は厳しい現実が待つ
+    description: >-
+      「デモは満点、リリースは0点」で失敗するプロジェクトは多い。本記事では、プロジェクト立ち上げ、パイロット運用、本番運用という3つの関門に沿って、企業AI予算の実際の使われ方を解説し、POCを納品物と誤認しないための方法を紹介する。
+  ko-KR:
+    title: '기업 AI 예산의 3가지 장벽: POC는 화려하지만 생산 단계는 현실적인 한계를 마주한다'
+    description: >-
+      데모는 완벽하지만 출시 후 성과가 전혀 나오지 않는 프로젝트가 많다. 본 글은 프로젝트 기획, 파일럿 테스트, 생산 단계의 3가지
+      장벽을 따라 기업 AI 예산이 실제로 어디에 사용되는지 분석하고, POC를 최종 납품물로 오해하지 않는 방법을 소개한다.
+  en-GB:
+    title: >-
+      Enterprise AI Budget: Three Hurdles, Where Promising POCs Fall Flat in
+      Production
+    description: >-
+      Many projects fail at the 'perfect demo, zero score at launch' stage. This
+      article breaks down where enterprise AI budgets actually go, and how to
+      avoid treating POCs as final deliverables, following the three hurdles of
+      project initiation, pilot testing, and production.
 ---
 
 ## 一、演示环境是温室

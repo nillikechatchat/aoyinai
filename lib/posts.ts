@@ -1,12 +1,11 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
-import { remark } from 'remark'
-import remarkGfm from 'remark-gfm'
-import remarkRehype from 'remark-rehype'
-import rehypePrettyCode from 'rehype-pretty-code'
-import rehypeStringify from 'rehype-stringify'
 import { extractTableOfContents } from './toc'
+import { getPostTranslation } from './post-localization'
+
+export { markdownToHtml } from './markdown'
+export { getLocalizedPost, localizePosts } from './post-localization'
 
 const postsDirectory = path.join(process.cwd(), 'content/posts')
 
@@ -20,8 +19,32 @@ export interface Post {
   tags: string[]
   image?: string
   cover?: { image?: string; alt?: string }
+  translations?: Partial<Record<string, { title?: string; description?: string; content?: string; available?: boolean }>>
   draft: boolean
   content: string
+}
+
+type LocalizedPost = Partial<Record<string, { title?: string; description?: string; content?: string; available?: boolean }>>
+
+function getPostTranslations(data: Record<string, unknown>): Post['translations'] {
+  const translations: LocalizedPost = {}
+  for (const [locale, value] of Object.entries(data.translations ?? {})) {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) continue
+    const translation = value as Record<string, unknown>
+    translations[locale] = {
+      title: typeof translation.title === 'string' ? translation.title : undefined,
+      description: typeof translation.description === 'string' ? translation.description : undefined,
+      content: typeof translation.content === 'string' ? translation.content : undefined,
+      available: translation.available === true,
+    }
+  }
+  return Object.keys(translations).length ? translations : undefined
+}
+
+function normalizeDate(value: unknown): string {
+  if (typeof value === 'string') return value
+  if (value instanceof Date) return value.toISOString()
+  return new Date().toISOString()
 }
 
 function availableImage(src?: string) {
@@ -53,10 +76,11 @@ export function getSortedPosts(): Post[] {
         id,
         title: data.title || '',
         description: data.description || '',
-        date: data.date || new Date().toISOString(),
-        updated: data.updated,
+        date: normalizeDate(data.date),
+        updated: data.updated ? normalizeDate(data.updated) : undefined,
         categories: data.categories || [],
         tags: data.tags || [],
+        translations: getPostTranslations(data),
         ...resolvePostImages(data.image, data.cover),
         draft: data.draft || false,
         content
@@ -74,35 +98,34 @@ export function getPostById(id: string): Post | null {
     id,
     title: data.title || '',
     description: data.description || '',
-    date: data.date || new Date().toISOString(),
-    updated: data.updated,
+    date: normalizeDate(data.date),
+    updated: data.updated ? normalizeDate(data.updated) : undefined,
     categories: data.categories || [],
     tags: data.tags || [],
+    translations: getPostTranslations(data),
     ...resolvePostImages(data.image, data.cover),
     draft: data.draft || false,
     content
   }
 }
 
-export async function markdownToHtml(markdown: string): Promise<string> {
-  const headings = extractTableOfContents(markdown)
-  const result = await remark()
-    .use(remarkGfm)
-    .use(remarkRehype, { allowDangerousHtml: true })
-    .use(rehypePrettyCode, {
-      theme: 'github-dark-dimmed',
-      keepBackground: false,
-      defaultLang: 'plaintext'
-    })
-    .use(rehypeStringify, { allowDangerousHtml: true })
-    .process(markdown)
-  let headingIndex = 0
-  return result.toString().replace(/<h([23])>/g, (tag, level) => {
-    const heading = headings[headingIndex]
-    if (!heading || heading.level !== Number(level)) return tag
-    headingIndex += 1
-    return `<h${level} id="${heading.id}">`
-  })
+export function getPostForLocale(post: Post, locale: string): Post {
+  if (locale === 'zh-CN') return post
+  const translation = getPostTranslation(post, locale)
+  if (!translation) return post
+  if (translation.content) return { ...post, ...translation }
+  if (!translation.available) return { ...post, title: translation.title || post.title, description: translation.description || post.description }
+  const resourceLocale = locale.startsWith('en-') ? 'en-US' : locale
+  const file = path.join(process.cwd(), 'public', 'translations', resourceLocale, `${post.id}.json`)
+  if (!fs.existsSync(file)) {
+    return { ...post, title: translation.title || post.title, description: translation.description || post.description }
+  }
+  try {
+    const translated = JSON.parse(fs.readFileSync(file, 'utf8')) as { title?: string; description?: string; content?: string }
+    return { ...post, ...translated }
+  } catch {
+    return post
+  }
 }
 
 export function getAllCategories(): string[] {

@@ -1,11 +1,45 @@
 ---
-title: "2026 年国产大模型免费额度汇总：零成本跑通你的 AI 项目"
-date: 2026-07-11T12:30:00+08:00
+title: 2026 年国产大模型免费额度汇总：零成本跑通你的 AI 项目
+date: 2026-07-11T04:30:00.000Z
 draft: false
-description: "汇总 2026 年主流国产大模型平台的免费额度、限时免费和学生优惠，帮你零成本开始 AI 开发。"
-categories: ["cloud-deals"]
-tags: ["算力", "免费", "API", "DeepSeek", "Qwen", "Kimi", "火山引擎"]
-image: "covers/agent-market-2026.svg"
+description: 汇总 2026 年主流国产大模型平台的免费额度、限时免费和学生优惠，帮你零成本开始 AI 开发。
+categories:
+  - cloud-deals
+tags:
+  - 算力
+  - 免费
+  - API
+  - DeepSeek
+  - Qwen
+  - Kimi
+  - 火山引擎
+image: covers/agent-market-2026.svg
+translations:
+  en-US:
+    title: >-
+      2026 Domestic Large Model Free Quota Summary: Run Your AI Projects at Zero
+      Cost
+    description: >-
+      Summary of free quotas, limited-time free offers and student discounts
+      from mainstream domestic large model platforms in 2026, helping you start
+      AI development at zero cost.
+  ja-JP:
+    title: 2026年 国産大規模モデル無料利用枠まとめ：ゼロコストでAIプロジェクトを完走できる
+    description: >-
+      2026年の主流な国産大規模モデルプラットフォームの無料利用枠、期間限定無料特典、学生向け割引をまとめ、AI開発をゼロコストで始められるようにサポートします。
+  ko-KR:
+    title: '2026년 국산 대형 모델 무료 할당량 정리: 제로 비용으로 AI 프로젝트를 구동하세요'
+    description: >-
+      2026년 주요 국산 대형 모델 플랫폼의 무료 할당량, 기간 한정 무료 혜택, 학생 할인을 정리하여 AI 개발을 제로 비용으로 시작할
+      수 있도록 도와드립니다.
+  en-GB:
+    title: >-
+      2026 Domestic Large Model Free Quota Summary: Run Your AI Projects at Zero
+      Cost
+    description: >-
+      Summary of free quotas, limited-time free offers and student discounts
+      from mainstream domestic large model platforms in 2026, helping you start
+      AI development at zero cost.
 ---
 
 ## 免费额度的时代

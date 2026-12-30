@@ -1,11 +1,44 @@
 ---
-title: "AI 应用评测入门：用评估集把模型效果变成可量化的工程"
-date: 2026-08-17T10:00:00+08:00
+title: AI 应用评测入门：用评估集把模型效果变成可量化的工程
+date: 2026-08-17T02:00:00.000Z
 draft: false
-description: "模型换一个、提示词改一句，效果到底变好还是变坏？建立一份属于你的评估集和回归基线，让 AI 应用的效果决策有据可依。"
-categories: ["tutorials"]
-tags: ["教程", "评测", "LLM", "Evals", "工程化", "回归测试"]
-image: "covers/rag-system.svg"
+description: 模型换一个、提示词改一句，效果到底变好还是变坏？建立一份属于你的评估集和回归基线，让 AI 应用的效果决策有据可依。
+categories:
+  - tutorials
+tags:
+  - 教程
+  - 评测
+  - LLM
+  - Evals
+  - 工程化
+  - 回归测试
+image: covers/rag-system.svg
+translations:
+  en-US:
+    title: >-
+      Getting Started with AI Application Evaluation: Turn Model Performance
+      into Quantifiable Engineering with Evaluation Datasets
+    description: >-
+      Swap out a model, tweak a prompt—did performance improve or get worse?
+      Build your own evaluation dataset and regression baseline to make
+      data-driven decisions about your AI application's performance.
+  ja-JP:
+    title: AIアプリケーション評価入門：評価セットを用いてモデルの性能を定量化可能な形に変える
+    description: >-
+      モデルを入れ替え、プロンプトを1行変更するだけで、性能は向上したのか悪化したのか？自分だけの評価セットと回帰ベースラインを構築し、AIアプリケーションの性能に関する意思決定を根拠に基づいて行えるようにしましょう。
+  ko-KR:
+    title: 'AI 애플리케이션 평가 입문: 평가 세트를 활용해 모델 성능을 정량화 가능한 공학으로 전환하기'
+    description: >-
+      모델을 교체하고 프롬프트를 한 줄만 수정해도 성능이 좋아졌는지 나빠졌는지 알 수 있을까? 나만의 평가 세트와 회귀 기준선을 구축해
+      AI 애플리케이션의 성능 관련 의사결정을 근거에 기반해 내릴 수 있도록 하세요.
+  en-GB:
+    title: >-
+      Getting Started with AI Application Evaluation: Turn Model Performance
+      into Quantifiable Engineering with Evaluation Datasets
+    description: >-
+      Swap out a model, tweak a prompt—did performance improve or get worse?
+      Build your own evaluation dataset and regression baseline to make
+      data-driven decisions about your AI application's performance.
 ---
 
 ## 为什么"感觉不错"会害了项目

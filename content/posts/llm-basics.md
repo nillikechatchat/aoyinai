@@ -1,15 +1,43 @@
 ---
-title: "大模型入门：从零认识 GPT 与 Transformer"
-date: 2026-06-15T10:00:00+08:00
+title: 大模型入门：从零认识 GPT 与 Transformer
+date: 2026-06-15T02:00:00.000Z
 draft: false
-description: "用最通俗的方式讲清楚大语言模型的工作原理。"
-categories: ["tutorials"]
-tags: ["LLM", "Transformer", "入门"]
-image: "covers/llm-basics.svg"
+description: 用最通俗的方式讲清楚大语言模型的工作原理。
+categories:
+  - tutorials
+tags:
+  - LLM
+  - Transformer
+  - 入门
+image: covers/llm-basics.svg
 cover:
-  image: "covers/llm-basics.svg"
-  alt: "Transformer 架构图"
+  image: covers/llm-basics.svg
+  alt: Transformer 架构图
   hidden: false
+translations:
+  en-US:
+    title: >-
+      Getting Started with Large Language Models: Getting to Know GPT and
+      Transformer from Scratch
+    description: >-
+      Clearly explain the working principles of large language models in plain,
+      easy-to-understand terms.
+    available: true
+  ja-JP:
+    title: 大規模言語モデル入門：ゼロから知るGPTとTransformer
+    description: 大規模言語モデルの動作原理を、最も分かりやすい方法で明確に説明する。
+    available: true
+  ko-KR:
+    title: '대형 모델 입문: 처음부터 알아보는 GPT와 Transformer'
+    description: 가장 쉬운 방식으로 대규모 언어 모델의 작동 원리를 명확히 설명합니다.
+    available: true
+  en-GB:
+    title: >-
+      Getting Started with Large Language Models: Getting to Know GPT and
+      Transformer from Scratch
+    description: >-
+      Clearly explain the working principles of large language models in plain,
+      easy-to-understand terms.
 ---
 
 ## 什么是大语言模型
